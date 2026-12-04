@@ -53,7 +53,7 @@
   <nav class="enlaces"><a href="./">ApocalypSO</a> · <a href="soporte.html">Ayuda y soporte</a></nav>
 
   <div class="card">
-    <p><strong>Resumen:</strong> ApocalypSO es una app para comunicarse y orientarse sin internet. No tiene cuentas ni registro. Tus mensajes, SOS, contactos, grupos y posiciones viajan de móvil a móvil por Bluetooth, wifi directo o radio LoRa, sin pasar por ningún servidor nuestro, y los mensajes privados van cifrados de extremo a extremo. Tu posición solo se envía cuando mandas un SOS o decides compartirla. Las estadísticas de uso y los anuncios de Google solo funcionan con tu consentimiento y solo cuando hay internet. La información médica de la app es orientativa y no sustituye a un profesional.</p>
+    <p><strong>Resumen:</strong> ApocalypSO es una app para comunicarse sin internet. No tiene cuentas ni registro. Tus mensajes, SOS, contactos, grupos y posiciones viajan de móvil a móvil por Bluetooth, wifi directo o radio LoRa, sin pasar por ningún servidor nuestro, y los mensajes privados van cifrados de extremo a extremo. Tu posición solo se envía cuando mandas un SOS o decides compartirla. Las estadísticas de uso y los anuncios de Google solo funcionan con tu consentimiento y solo cuando hay internet.</p>
   </div>
 
   <h2>Quién es el responsable</h2>
@@ -68,7 +68,7 @@
     <li><strong>Mensajes directos y de grupo:</strong> cifrados de extremo a extremo (XChaCha20-Poly1305). Solo los pueden leer su destinatario o los miembros del grupo, y los aparatos que los reenvían no pueden leerlos.</li>
     <li><strong>Canal general, SOS, pines y posiciones compartidas:</strong> van firmados (para comprobar quién los envía) pero <strong>no cifrados</strong>: están pensados para que los reciba cualquiera que esté en la malla. Cualquier aparato cercano con ApocalypSO, o una radio Meshtastic en alcance, puede verlos. No escribas en el canal general nada que no quieras que lea todo el mundo.</li>
     <li><strong>Reenvío:</strong> para que la malla llegue lejos, tu aparato guarda y reenvía durante un tiempo los paquetes de otros, y los de otros pasan por el tuyo. Todo se guarda solo en el aparato, en una base de datos local; si desinstalas la app, desaparece.</li>
-    <li><strong>Tu posición</strong> solo se envía cuando <strong>mandas un SOS</strong> con tu ubicación o <strong>compartes tu posición</strong> tú mismo. El GPS se usa también para el mapa, la brújula y la guía para buscar un SOS, pero en esos casos la posición se queda en el aparato.</li>
+    <li><strong>Tu posición</strong> solo se envía cuando <strong>mandas un SOS</strong> con tu ubicación o <strong>compartes tu posición</strong> tú mismo. El GPS se usa también para el mapa, la brújula, el radar de Cerca y la guía para buscar un SOS, pero en esos casos la posición se queda en el aparato.</li>
   </ul>
 
   <h2>SOS por SMS, llamada de emergencias y modo sigilo</h2>
@@ -81,12 +81,12 @@
 
   <h2>Permisos que pide la app</h2>
   <ul>
-    <li><strong>Bluetooth y red local:</strong> para encontrar y hablar con los aparatos cercanos y formar la malla, y, si lo activas, para compartir la app y la enciclopedia con otro dispositivo cercano. No envía nada a internet.</li>
-    <li><strong>Ubicación (solo con la app en uso):</strong> para el mapa, el GPS, la brújula, el tiempo, la altitud, el SOS y la guía para buscar a quien pide ayuda.</li>
+    <li><strong>Bluetooth y red local:</strong> para encontrar y hablar con los aparatos cercanos y formar la malla, y, si lo activas, para compartir la app con otro dispositivo cercano. No envía nada a internet.</li>
+    <li><strong>Ubicación (solo con la app en uso):</strong> para el mapa, la brújula, el sol, el SOS, el radar de Cerca y la guía para buscar a quien pide ayuda.</li>
     <li><strong>Cámara:</strong> solo para leer el código QR de un contacto o de un grupo. No se guarda ninguna foto ni vídeo y no se envía nada a ninguna parte.</li>
     <li><strong>Contactos y SMS:</strong> la app no pide permiso para leer tu agenda ni para enviar SMS: usa el selector de contactos y la hoja de SMS del sistema, donde decides tú.</li>
     <li><strong>Linterna:</strong> para emitir Morse (y el SOS en Morse).</li>
-    <li><strong>Movimiento y sensores:</strong> para la brújula y el barómetro (altitud y aviso de tormenta). Los datos no salen del aparato.</li>
+    <li><strong>Movimiento y sensores:</strong> para la brújula. Los datos no salen del aparato.</li>
     <li><strong>Seguimiento (solo iPhone y iPad, versión gratuita):</strong> el aviso de Apple (ATT), explicado más abajo.</li>
   </ul>
 
@@ -95,37 +95,31 @@
   <ul>
     <li><strong>Solo con tu consentimiento.</strong> La app te lo pregunta antes de medir nada, en cualquier país. Si no contestas o dices que no, no se recoge ningún dato de uso.</li>
     <li><strong>Qué se recoge:</strong> uso anónimo de la app, es decir, pantallas vistas y eventos de una lista cerrada (por ejemplo, «se abrió una herramienta», «se envió un mensaje» o «se envió un SOS», sin más), un identificador de la instalación, y datos técnicos básicos como país aproximado, sistema operativo y versión de la app.</li>
-    <li><strong>Qué nunca se recoge:</strong> ni el texto de los mensajes, ni posiciones, ni nombres de personas o de nodos, ni contactos, ni lo que buscas en la biblioteca. Ningún evento lleva datos personales.</li>
+    <li><strong>Qué nunca se recoge:</strong> ni el texto de los mensajes, ni posiciones, ni nombres de personas o de nodos, ni contactos. Ningún evento lleva datos personales.</li>
     <li><strong>Con quién:</strong> los procesa Google como encargado de tratamiento. Solo se envían cuando hay internet; sin red, la app funciona igual y no se manda nada.</li>
   </ul>
 
   <h2>Anuncios (versión gratuita)</h2>
-  <p>La versión gratuita para iPhone y iPad muestra anuncios de <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a>: un banner, algún anuncio a pantalla completa y un vídeo opcional que se ve para descargar un mapa detallado. <strong>Sin internet no hay anuncios</strong>, y nunca se muestran encima de un SOS en marcha. <strong>Pro quita todos los anuncios.</strong> Las versiones de Mac y Windows no llevan anuncios.</p>
+  <p>La versión gratuita para iPhone y iPad muestra anuncios de <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a>: un banner, un anuncio al abrir la app (1 de cada 4 aperturas) y uno a pantalla completa tras añadir un contacto. <strong>Sin internet no hay anuncios</strong>, y nunca se muestran encima de un SOS en marcha. <strong>Pro quita todos los anuncios.</strong> Las versiones de Mac y Windows no llevan anuncios.</p>
   <p><strong>Consentimiento.</strong> Antes de pedir ningún anuncio, la app muestra el formulario de consentimiento de Google (UMP, que cumple el RGPD) y, en iPhone y iPad, el aviso de seguimiento de Apple (ATT). <strong>Si das tu consentimiento</strong>, Google puede mostrar anuncios personalizados y usar el identificador publicitario del dispositivo, junto con datos técnicos como la dirección IP y el modelo del aparato, según la <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">política de Google</a>. <strong>Si no lo das</strong>, los anuncios siguen apareciendo, pero sin personalizar. Google no recibe nada de tus mensajes, posiciones ni contactos.</p>
   <p>Puedes cambiar tu elección cuando quieras: en iPhone, en Ajustes → Privacidad y seguridad → Rastreo; y en la propia app, en «Privacidad de los anuncios».</p>
 
-  <h2>Compras: Pro y la biblioteca ampliada</h2>
-  <p>Lo esencial de la app es gratis. Se pueden comprar, con un pago único (no es una suscripción), Pro y los grupos de la biblioteca ampliada. El pago lo gestiona Apple (App Store) con tu cuenta de Apple: nosotros nunca vemos datos de pago. Las compras están en la versión de iPhone y iPad; las versiones de Mac y Windows no venden nada por ahora. <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> comprueba la compra con la tienda; para ello usa un <strong>identificador anónimo de cliente</strong> y sabe lo que has comprado. No lo vinculamos a tu nombre ni a tu correo, que no tenemos. En la tienda de la app está «Restaurar compras».</p>
+  <h2>Compras: Pro</h2>
+  <p>Lo esencial de la app es gratis. La única compra es <strong>Pro</strong>, de pago único (no es una suscripción): quita los anuncios (en iPhone y iPad) y te deja conectar tu propia radio LoRa. El pago lo gestiona la tienda de tu aparato (App Store, Mac App Store o Microsoft Store) con tu cuenta: nosotros nunca vemos datos de pago. En iPhone, iPad y Mac, <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> comprueba la compra con la tienda; para ello usa un <strong>identificador anónimo de cliente</strong> y sabe lo que has comprado. En Windows la compra se comprueba con la Microsoft Store en tu propio PC. No lo vinculamos a tu nombre ni a tu correo, que no tenemos. En la pantalla de Pro está «Restaurar compras».</p>
 
-  <h2>Descargas de la biblioteca ampliada</h2>
-  <p>En iPhone y iPad, los paquetes y mapas que no vienen incluidos se descargan solo cuando tú pulsas «Descargar». Para comprobar la compra y evitar abusos, esa petición pasa por un servidor nuestro alojado en <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a>, que devuelve un enlace temporal. Los archivos se sirven desde GitHub con ese enlace, así que GitHub (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">su política</a>) ve la dirección IP de tu móvil durante la descarga, como cualquier servidor web.</p>
+  <h2>Descargas de mapas</h2>
+  <p>El mapa del mundo viene incluido; las zonas, el satélite y el relieve se descargan solo cuando tú pulsas «Descargar». Son gratis y no hace falta cuenta. La app lee un catálogo firmado, alojado en <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a>, y comprueba que cada archivo es el que dice el catálogo. Para evitar abusos, la petición de cada descarga pasa por un servidor nuestro en Supabase, que devuelve un enlace temporal; los archivos se sirven desde GitHub con ese enlace, así que GitHub (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">su política</a>) ve la dirección IP de tu aparato durante la descarga, como cualquier servidor web.</p>
   <ul>
-    <li><strong>Qué se registra:</strong> el identificador anónimo de compras, el paquete pedido, la plataforma, la fecha y el resultado (por ejemplo, correcto o sin compra). <strong>Se conserva 30 días</strong>, para comprobar la compra y evitar abusos.</li>
+    <li><strong>Qué se registra:</strong> el identificador anónimo de cliente, el archivo pedido, la plataforma, la fecha y el resultado (por ejemplo, correcto o error). <strong>Se conserva 30 días</strong>, para evitar abusos.</li>
     <li><strong>Dirección IP:</strong> se usa solo para limitar abusos (un cupo de descargas por día). No se guarda junto a la descarga más allá de ese cupo, que se conserva <strong>2 días</strong>.</li>
-    <li>Los paquetes que recibes de otro móvil por la malla no pasan por este servidor.</li>
+    <li>Los mapas que recibes de otro móvil por la malla no pasan por este servidor.</li>
   </ul>
 
-  <h2>Previsión del tiempo</h2>
-  <p>Con internet, la pantalla Tiempo baja la previsión de tu lugar de <a href="https://api.met.no/" target="_blank" rel="noopener">MET Norway</a>, un servicio público de tiempo que no pide cuenta. La petición lleva tu posición redondeada a unos 1 km (dos decimales) y la web de la app como identificación. No lleva nombre, correo ni ningún identificador tuyo. La previsión se guarda en el móvil para verla sin internet. El sol, la luna y la tendencia del barómetro se calculan en el móvil y no necesitan internet. Como cualquier servidor web, MET Norway ve la dirección IP de tu móvil. Datos de MET Norway, con licencia CC BY 4.0.</p>
-
-  <h2>Información médica</h2>
-  <p>Los artículos de medicina y primeros auxilios son <strong>orientativos y no sustituyen a un profesional sanitario</strong> ni a los servicios de emergencia. Ante una urgencia, llama al número de emergencias de tu país si puedes.</p>
-
   <h2>Dónde se guardan tus datos y cómo borrarlos</h2>
-  <p>Casi todo se guarda <strong>solo en tu aparato</strong>: tu identidad, los mensajes, los contactos, los grupos, los pines y lo que has descargado. No hay copia en ningún servidor nuestro. Para borrarlo todo, desinstala la app; para empezar de cero con otra identidad, regénerala desde la app. Los mensajes que ya han llegado a otros aparatos quedan en ellos y no podemos borrarlos desde aquí. Los justificantes de compra los conserva Apple en tu cuenta, según sus políticas.</p>
+  <p>Casi todo se guarda <strong>solo en tu aparato</strong>: tu identidad, los mensajes, los contactos, los grupos, los pines y lo que has descargado. No hay copia en ningún servidor nuestro. Para borrarlo todo, desinstala la app; para empezar de cero con otra identidad, regénerala desde la app. Los mensajes que ya han llegado a otros aparatos quedan en ellos y no podemos borrarlos desde aquí. Los justificantes de compra los conserva la tienda en tu cuenta, según sus políticas.</p>
 
   <h2>Derechos</h2>
-  <p>Puedes pedir en cualquier momento ver, corregir o borrar los datos que tengamos de ti (en la práctica, el registro de descargas de 30 días ligado a tu identificador anónimo de compras) y ejercer el resto de derechos del RGPD (acceso, rectificación, supresión, oposición, limitación y portabilidad) escribiendo a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+  <p>Puedes pedir en cualquier momento ver, corregir o borrar los datos que tengamos de ti (en la práctica, el registro de descargas de 30 días ligado a tu identificador anónimo de cliente) y ejercer el resto de derechos del RGPD (acceso, rectificación, supresión, oposición, limitación y portabilidad) escribiendo a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
   <p>Base legal: los datos necesarios para las descargas y las compras se tratan para prestar el servicio que has pedido; la analítica y los anuncios personalizados, con tu consentimiento, que puedes retirar cuando quieras; y los anuncios no personalizados, por interés legítimo en financiar la versión gratuita.</p>
 
   <h2>Seguridad</h2>
@@ -134,7 +128,7 @@
   <h2>Cambios</h2>
   <p>Si la app cambia lo que hace con los datos, esta página se actualiza antes y cambia la fecha de abajo.</p>
 
-  <div class="foot">ApocalypSO · Vigente desde 2026-11-23 · Gabriel Micó Victoria</div>
+  <div class="foot">ApocalypSO · Vigente desde 2026-12-04 · Gabriel Micó Victoria</div>
 </div>
 </body>
 </html>
