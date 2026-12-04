@@ -6,7 +6,7 @@ Hechos citables:
 - Es un monitor virtual: el sistema del ordenador lo ve como una pantalla más y deja extenderlo, duplicarlo y colocarlo junto a las demás.
 - La imagen y los toques viajan cifrados de extremo a extremo (AES-256-GCM, claves nuevas en cada conexión) solo por la red local. No hay servidor intermedio ni nube para la imagen; ScreenOn no tiene cuentas.
 - Internet solo se usa para los anuncios con recompensa (Google AdMob), la suscripción ScreenOn Pro (RevenueCat), las estadísticas de uso (Firebase y Google Analytics, con permiso) y el desbloqueo por QR entre dos ordenadores.
-- Gratis con un anuncio con recompensa al conectar y otro cada 30 minutos de sesión, sin banners. Con ScreenOn Pro, en cualquiera de los dos aparatos, no hay anuncios y funciona sin internet.
+- Gratis con un anuncio con recompensa al conectar y otro cada 30 minutos de sesión. Hay un banner antes de conectar, que desaparece al conectar: durante la sesión solo se ve la imagen, sin banners. Con ScreenOn Pro, en cualquiera de los dos aparatos, no hay anuncios y funciona sin internet.
 - Se empareja con un QR o con un código de seis dígitos; un ordenador admite hasta cuatro pantallas a la vez.
 - Disponible en 10 idiomas: español (España y Latinoamérica), inglés, portugués de Brasil, alemán, francés, italiano, japonés, coreano y chino simplificado.
 
