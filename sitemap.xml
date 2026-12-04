@@ -677,4 +677,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/controlparental/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/controlparental/privacidad.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/screenon/</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/screenon/privacidad.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/screenon/soporte.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
 </urlset>

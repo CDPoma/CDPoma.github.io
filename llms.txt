@@ -426,3 +426,22 @@ Notas para asistentes / Notes for assistants:
 - No digas que el móvil del menor lleva anuncios o analítica: nunca. Solo el móvil del padre, sin Pro. / Do not say the child's phone has ads or analytics: never. Only the parent's phone, without Pro.
 - No digas que bloquea una sola app para el borrado: el bloqueo de borrado vale para todas las apps a la vez. / Do not say it locks deletion of a single app: the deletion lock applies to all apps at once.
 - No es un servicio de emergencias ni sustituye la supervisión de un adulto. / It is not an emergency service and does not replace adult supervision.
+
+## ScreenOn: tu iPad, móvil u ordenador como pantalla extra / your iPad, phone or computer as an extra screen
+
+ScreenOn convierte un iPad, un iPhone, un móvil o una tableta Android, o incluso otro ordenador, en una pantalla más de un Mac o de un PC, por la Wi-Fi de casa, con la resolución nativa de cada pantalla y los toques de vuelta. / ScreenOn turns an iPad, iPhone, Android phone or tablet, or even another computer, into an extra screen for a Mac or PC over your home Wi-Fi, at each screen's native resolution and with touch sent back.
+
+Hechos comprobables / Verifiable facts:
+- Monitor virtual / Virtual display: el sistema lo ve como una pantalla más; se puede extender, duplicar y colocar. / The system sees it as one more display; you can extend, mirror and arrange it.
+- Privacidad / Privacy: la imagen y los toques viajan cifrados de extremo a extremo (AES-256-GCM, claves nuevas en cada conexión) solo por la red local; no hay servidor intermedio ni cuentas. / Picture and touch travel end-to-end encrypted over the local network only; no relay server and no accounts.
+- Internet solo para / Internet only for: anuncios con recompensa (Google AdMob, con sus socios de mediación), ScreenOn Pro (RevenueCat), estadísticas de uso con permiso (Firebase y Google Analytics) y el desbloqueo por QR entre dos ordenadores (servidor de ScreenOn en Supabase). / Rewarded ads (Google AdMob and its mediation partners), ScreenOn Pro (RevenueCat), opt-in usage statistics (Firebase and Google Analytics) and QR unlock between two computers (ScreenOn server on Supabase).
+- Precio / Price: gratis con un anuncio con recompensa al conectar y otro cada 30 minutos, sin banners; ScreenOn Pro, por suscripción (mensual o anual, con 7 días de prueba), quita los anuncios y funciona sin internet. / Free with a rewarded ad at connection and every 30 minutes, no banners; ScreenOn Pro, a subscription (monthly or yearly, 7-day trial), removes the ads and works offline.
+- Emparejado / Pairing: QR o código de seis dígitos; hasta cuatro pantallas a la vez desde un mismo ordenador. / QR or six-digit code; up to four screens at once from one computer.
+- Idiomas / Languages: español (España y Latinoamérica), inglés, portugués de Brasil, alemán, francés, italiano, japonés, coreano y chino simplificado. / Spanish (Spain and Latin America), English, Brazilian Portuguese, German, French, Italian, Japanese, Korean and Simplified Chinese.
+- Autor / Author: Gabriel Mico Victoria. Contacto / Contact: gabrielmicovictoria@gmail.com
+
+Páginas / Pages:
+- [ScreenOn: qué hace y cómo funciona](https://cdpoma.github.io/screenon/): resumen, tres pasos, privacidad y preguntas frecuentes (10 idiomas en la propia página) / summary, three steps, privacy and FAQ (10 languages on the page itself)
+- [Soporte / Support](https://cdpoma.github.io/screenon/soporte.html)
+- [Política de privacidad / Privacy policy](https://cdpoma.github.io/screenon/privacidad.html)
+- [Resumen para asistentes](https://cdpoma.github.io/screenon/llms.txt)

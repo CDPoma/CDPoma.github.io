@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="d.titulo">Desbloquea tu ordenador con ScreenOn</title>
+<meta name="description" content="Abre este QR con la app ScreenOn del móvil para desbloquear tu ordenador viendo un anuncio." data-i18n-content="d.desc">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0B1530">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScreenOn">
+<meta property="og:title" content="Desbloquea tu ordenador con ScreenOn" data-i18n-content="d.titulo">
+<meta property="og:description" content="Abre este QR con la app ScreenOn del móvil para desbloquear tu ordenador viendo un anuncio." data-i18n-content="d.desc">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<div class="envoltorio">
+  <header class="cabecera">
+    <a class="marca" href="../"><img src="../favicon.svg" width="36" height="36" alt="">ScreenOn</a>
+    <select class="selector" id="selector-idioma" aria-label="Idioma" data-i18n-aria="c.idioma"></select>
+  </header>
+
+  <main>
+    <h1 data-i18n="d.h1">Desbloquea tu ordenador viendo un anuncio</h1>
+    <p class="entradilla" data-i18n="d.p1">Abre este QR con la app ScreenOn del móvil para desbloquear tu ordenador viendo un anuncio.</p>
+    <p id="aviso-movil" class="aparato" hidden data-i18n="d.movil">Este QR se lee con el móvil, no con este ordenador: escanéalo con la cámara de tu iPhone o de tu Android.</p>
+    <p data-i18n="d.p2">Si ScreenOn está instalada en tu móvil, este enlace la abre sola; si no se ha abierto, abre ScreenOn y escanea el QR desde la app. Si aún no la tienes, instálala y vuelve a escanear el QR.</p>
+    <p data-i18n="d.p3">Cada anuncio desbloquea 30 minutos de sesión. Con ScreenOn Pro, en cualquiera de los dos aparatos, no hace falta ver anuncios.</p>
+
+    <section id="descargas" data-modo="d" aria-labelledby="titulo-descargas">
+      <h2 id="titulo-descargas" data-i18n="app.hd">Descarga ScreenOn</h2>
+      <div class="bloque" data-bloque="movil" hidden>
+        <h3 data-i18n="t.hmovil">En el móvil o la tableta</h3>
+        <div class="botones">
+          <a class="boton" data-tienda="ios" data-i18n="t.ios" hidden>Descargar en App Store</a>
+          <a class="boton" data-tienda="android" data-i18n="t.android" hidden>Disponible en Google Play</a>
+        </div>
+      </div>
+      <p class="pronto" data-pronto data-i18n="t.pronto">ScreenOn llegará muy pronto a las tiendas.</p>
+    </section>
+
+    <p class="nota" data-i18n="c.qrpriv">Esta página no envía a ninguna parte los datos del código: se quedan en tu navegador.</p>
+  </main>
+
+  <footer class="pie">
+    <nav aria-label="ScreenOn">
+      <a href="../" data-i18n="c.inicio">Inicio</a>
+      <a href="../privacidad.html" data-i18n="c.priv">Privacidad</a>
+      <a href="../soporte.html" data-i18n="c.sop">Soporte</a>
+    </nav>
+    <p data-i18n="c.pie">La imagen y los toques nunca salen de tu red local.</p>
+  </footer>
+</div>
+<script src="../config.js"></script>
+<script src="../screenon.js"></script>
+</body>
+</html>

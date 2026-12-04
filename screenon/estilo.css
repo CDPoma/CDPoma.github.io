@@ -1,0 +1,229 @@
+/* Estilo común de las páginas de ScreenOn: marino #0B1530, cian #2EC5FF, violeta #7B5CFF, fuentes del sistema, móvil primero. */
+:root {
+  color-scheme: dark;
+  --marino: #0B1530;
+  --marino-2: #111e42;
+  --marino-3: #18285a;
+  --cian: #2EC5FF;
+  --violeta: #7B5CFF;
+  --texto: #EAF0FF;
+  --apagado: #A4B3D9;
+  --linea: #243566;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--marino);
+  background-image:
+    radial-gradient(60rem 30rem at 85% -10%, rgba(123, 92, 255, 0.22), transparent 60%),
+    radial-gradient(50rem 28rem at 0% 0%, rgba(46, 197, 255, 0.14), transparent 55%);
+  background-repeat: no-repeat;
+  color: var(--texto);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+.envoltorio {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 1.2rem 1.25rem 4rem;
+}
+
+/* Cabecera: marca a la izquierda, selector de idioma a la derecha. */
+.cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--texto);
+  font-weight: 800;
+  font-size: 1.2rem;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+.marca img { border-radius: 22%; }
+
+.selector {
+  max-width: 12rem;
+  padding: 0.45rem 0.6rem;
+  background: var(--marino-2);
+  color: var(--texto);
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+h1 {
+  margin: 0 0 0.8rem;
+  font-size: clamp(1.9rem, 6.5vw, 2.8rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+h1.realce {
+  background: linear-gradient(90deg, var(--cian), var(--violeta));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+h2 { margin: 2.4rem 0 0.7rem; font-size: 1.35rem; line-height: 1.25; }
+
+p { margin: 0 0 1rem; }
+
+.entradilla { font-size: 1.15rem; color: var(--apagado); }
+
+a { color: var(--cian); }
+
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--violeta);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Tarjetas */
+.tarjeta {
+  background: var(--marino-2);
+  border: 1px solid var(--linea);
+  border-radius: 16px;
+  padding: 1.2rem 1.3rem;
+  margin: 0 0 1.2rem;
+}
+
+.tarjeta > :last-child { margin-bottom: 0; }
+
+.aparato {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid var(--cian);
+  border-radius: 999px;
+  color: var(--texto);
+  background: rgba(46, 197, 255, 0.1);
+  overflow-wrap: anywhere;
+}
+
+.aparato strong { color: var(--cian); }
+
+/* Listas de funciones y pasos */
+.lista {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.lista li {
+  position: relative;
+  margin: 0 0 0.6rem;
+  padding-left: 1.5rem;
+}
+
+.lista li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.62em;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cian), var(--violeta));
+}
+
+ol.pasos {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: paso;
+}
+
+ol.pasos li {
+  position: relative;
+  margin: 0 0 0.8rem;
+  padding-left: 3rem;
+  counter-increment: paso;
+}
+
+ol.pasos li::before {
+  content: counter(paso);
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cian), var(--violeta));
+  color: var(--marino);
+  font-weight: 800;
+}
+
+/* Botones de descarga */
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 0 0 1rem;
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.75rem 1.2rem;
+  border-radius: 12px;
+  background: var(--cian);
+  color: var(--marino);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.boton:hover { filter: brightness(1.08); }
+
+.bloque h3 { margin-top: 1.2rem; font-size: 1.05rem; color: var(--apagado); }
+
+.pronto { color: var(--apagado); font-style: italic; }
+
+/* Preguntas desplegables (FAQ y soporte) */
+details {
+  border-bottom: 1px solid var(--linea);
+  padding: 0.75rem 0;
+}
+
+summary { cursor: pointer; font-weight: 700; }
+
+details p { margin: 0.6rem 0 0; color: var(--apagado); }
+
+.nota { color: var(--apagado); font-size: 0.92rem; }
+
+.pie {
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--linea);
+  color: var(--apagado);
+  font-size: 0.92rem;
+}
+
+.pie nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; margin-bottom: 0.6rem; }
+
+[hidden] { display: none !important; }
+
+@media (min-width: 640px) {
+  body { font-size: 18px; }
+  .envoltorio { padding-top: 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior: auto !important; transition: none !important; }
+}

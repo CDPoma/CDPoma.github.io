@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="so.titulo">Soporte de ScreenOn</title>
+<meta name="description" content="Ayuda de ScreenOn: cómo emparejar, qué hacer si no encuentras tu ordenador o la imagen va a saltos, permisos, anuncios, Pro y contacto." data-i18n-content="so.desc">
+<link rel="canonical" href="https://cdpoma.github.io/screenon/soporte.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B1530">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScreenOn">
+<meta property="og:url" content="https://cdpoma.github.io/screenon/soporte.html">
+<meta property="og:title" content="Soporte de ScreenOn" data-i18n-content="so.titulo">
+<meta property="og:description" content="Ayuda de ScreenOn: cómo emparejar, qué hacer si no encuentras tu ordenador o la imagen va a saltos, permisos, anuncios, Pro y contacto." data-i18n-content="so.desc">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="envoltorio">
+  <header class="cabecera">
+    <a class="marca" href="./"><img src="favicon.svg" width="36" height="36" alt="">ScreenOn</a>
+    <select class="selector" id="selector-idioma" aria-label="Idioma" data-i18n-aria="c.idioma"></select>
+  </header>
+
+  <main>
+    <h1 data-i18n="so.titulo">Soporte de ScreenOn</h1>
+    <p class="entradilla" data-i18n="so.sub">Ayuda para emparejar, conectar y resolver problemas</p>
+    <details>
+      <summary data-i18n="so.q1">¿Cómo emparejo un aparato?</summary>
+      <p data-i18n="so.a1">Abre ScreenOn en el ordenador: verás un QR y un código de seis dígitos. En la otra pantalla, escanea el QR o escribe el código. Después se reconectan solos.</p>
+    </details>
+    <details>
+      <summary data-i18n="so.q2">No veo mi ordenador en la lista</summary>
+      <p data-i18n="so.a2">Comprueba que los dos aparatos están en la misma Wi-Fi, que ScreenOn está abierta en el ordenador y que el cortafuegos la deja pasar en redes privadas. Algunas redes (hoteles, oficinas, routers con «aislamiento de clientes») impiden que los aparatos se encuentren: empareja con el QR, que lleva la dirección del ordenador, o conecta los dos a otra red.</p>
+    </details>
+    <details>
+      <summary data-i18n="so.q3">La imagen va con retraso o a saltos</summary>
+      <p data-i18n="so.a3">Usa una Wi-Fi de 5 GHz o 6 GHz y acércate al router; si puedes, conecta el ordenador por cable. ScreenOn baja la calidad solo cuando la red se satura. En el móvil, un toque con tres dedos abre el panel con la latencia y los fotogramas por segundo.</p>
+    </details>
+    <details>
+      <summary data-i18n="so.q4">El ordenador me pide permisos</summary>
+      <p data-i18n="so.a4">En Mac, ScreenOn necesita los permisos de Grabación de pantalla y de Accesibilidad (Ajustes del Sistema &gt; Privacidad y seguridad) para capturar el monitor virtual y mover el ratón. En Windows, el instalador de ScreenOn añade el controlador de monitor virtual y pide permiso de administrador una vez.</p>
+    </details>
+    <details>
+      <summary data-i18n="so.q5">Anuncios y Pro</summary>
+      <p data-i18n="so.a5">En iPhone, iPad y Android sin Pro ves un anuncio con recompensa al conectar y otro cada 30 minutos. Si no se puede mostrar (sin internet, sin consentimiento o un fallo), no se envía imagen: pulsa Reintentar, hazte Pro o revisa tu consentimiento de anuncios en la app. Con Pro, en cualquiera de los dos aparatos, no hay anuncios. Para restaurar la compra o cancelar la suscripción, usa tu tienda: Suscripciones en App Store, Pagos y suscripciones en Google Play, o tu cuenta de Microsoft.</p>
+    </details>
+    <details>
+      <summary data-i18n="so.q6">Desbloquear un ordenador con el móvil</summary>
+      <p data-i18n="so.a6">Entre dos ordenadores y sin Pro, el ordenador que comparte su pantalla enseña un QR. Ábrelo con la app ScreenOn del móvil, mira el anuncio hasta el final y la sesión se desbloquea 30 minutos.</p>
+    </details>
+    <details>
+      <summary data-i18n="so.q7">¿Cómo olvido un aparato emparejado?</summary>
+      <p data-i18n="so.a7">En ScreenOn, abre la lista de aparatos emparejados y elige «Olvidar». Para volver a usarlo, empareja de nuevo.</p>
+    </details>
+    <h2 data-i18n="so.h">Contacto</h2>
+    <p><span data-i18n="so.p">Escribe con el asunto «ScreenOn», di qué aparatos usas y qué ocurre, con los pasos que hiciste. Correo:</span> <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a></p>
+  </main>
+
+  <footer class="pie">
+    <nav aria-label="ScreenOn">
+      <a href="./" data-i18n="c.inicio">Inicio</a>
+      <a href="privacidad.html" data-i18n="c.priv">Privacidad</a>
+      <a href="soporte.html" data-i18n="c.sop">Soporte</a>
+    </nav>
+    <p data-i18n="c.pie">La imagen y los toques nunca salen de tu red local.</p>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="screenon.js"></script>
+</body>
+</html>

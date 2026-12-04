@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="e.titulo">Empareja tu pantalla con ScreenOn</title>
+<meta name="description" content="Empareja tu iPad, móvil u ordenador con otro ordenador usando ScreenOn: abre este código con la app o descárgala para iPhone, iPad, Android, Mac o Windows." data-i18n-content="e.desc">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0B1530">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScreenOn">
+<meta property="og:title" content="Empareja tu pantalla con ScreenOn" data-i18n-content="e.titulo">
+<meta property="og:description" content="Empareja tu iPad, móvil u ordenador con otro ordenador usando ScreenOn: abre este código con la app o descárgala para iPhone, iPad, Android, Mac o Windows." data-i18n-content="e.desc">
+<link rel="stylesheet" href="../estilo.css">
+</head>
+<body>
+<div class="envoltorio">
+  <header class="cabecera">
+    <a class="marca" href="../"><img src="../favicon.svg" width="36" height="36" alt="">ScreenOn</a>
+    <select class="selector" id="selector-idioma" aria-label="Idioma" data-i18n-aria="c.idioma"></select>
+  </header>
+
+  <main>
+    <h1 data-i18n="e.h1">Abre este código con la app ScreenOn</h1>
+    <p class="aparato" id="fila-aparato" hidden><span data-i18n="e.con">Ordenador que quiere emparejarse:</span> <strong id="nombre-aparato"></strong></p>
+    <p data-i18n="e.p1">Has leído el código de un ordenador que quiere compartir su pantalla contigo. Si ScreenOn está instalada, este enlace la abre sola; si no se ha abierto, abre ScreenOn y escanea el código desde la app.</p>
+    <p data-i18n="e.p2">¿Aún no tienes ScreenOn? Convierte un iPad, un móvil, una tableta o incluso otro ordenador en una pantalla más de tu Mac o de tu PC, por la Wi-Fi de casa. Instálala y vuelve a escanear el código.</p>
+
+    <section id="descargas" data-modo="e" aria-labelledby="titulo-descargas">
+      <h2 id="titulo-descargas" data-i18n="app.hd">Descarga ScreenOn</h2>
+      <div class="bloque" data-bloque="movil" hidden>
+        <h3 data-i18n="t.hmovil">En el móvil o la tableta</h3>
+        <div class="botones">
+          <a class="boton" data-tienda="ios" data-i18n="t.ios" hidden>Descargar en App Store</a>
+          <a class="boton" data-tienda="android" data-i18n="t.android" hidden>Disponible en Google Play</a>
+        </div>
+      </div>
+      <div class="bloque" data-bloque="pc" hidden>
+        <h3 data-i18n="t.hpc">En el ordenador</h3>
+        <div class="botones">
+          <a class="boton" data-tienda="mac" data-i18n="t.mac" hidden>Descargar para Mac</a>
+          <a class="boton" data-tienda="win" data-i18n="t.win" hidden>Descargar para Windows</a>
+        </div>
+      </div>
+      <p class="pronto" data-pronto data-i18n="t.pronto">ScreenOn llegará muy pronto a las tiendas.</p>
+    </section>
+
+    <p class="nota" data-i18n="c.qrpriv">Esta página no envía a ninguna parte los datos del código: se quedan en tu navegador.</p>
+  </main>
+
+  <footer class="pie">
+    <nav aria-label="ScreenOn">
+      <a href="../" data-i18n="c.inicio">Inicio</a>
+      <a href="../privacidad.html" data-i18n="c.priv">Privacidad</a>
+      <a href="../soporte.html" data-i18n="c.sop">Soporte</a>
+    </nav>
+    <p data-i18n="c.pie">La imagen y los toques nunca salen de tu red local.</p>
+  </footer>
+</div>
+<script src="../config.js"></script>
+<script src="../screenon.js"></script>
+</body>
+</html>

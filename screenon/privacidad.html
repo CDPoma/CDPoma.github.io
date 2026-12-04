@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-i18n="pr.titulo">Privacidad de ScreenOn</title>
+<meta name="description" content="Qué datos toca ScreenOn y para qué: la imagen y los toques no salen de tu red local; anuncios de AdMob, RevenueCat, Firebase y desbloqueo por QR." data-i18n-content="pr.desc">
+<link rel="canonical" href="https://cdpoma.github.io/screenon/privacidad.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B1530">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScreenOn">
+<meta property="og:url" content="https://cdpoma.github.io/screenon/privacidad.html">
+<meta property="og:title" content="Privacidad de ScreenOn" data-i18n-content="pr.titulo">
+<meta property="og:description" content="Qué datos toca ScreenOn y para qué: la imagen y los toques no salen de tu red local; anuncios de AdMob, RevenueCat, Firebase y desbloqueo por QR." data-i18n-content="pr.desc">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="envoltorio">
+  <header class="cabecera">
+    <a class="marca" href="./"><img src="favicon.svg" width="36" height="36" alt="">ScreenOn</a>
+    <select class="selector" id="selector-idioma" aria-label="Idioma" data-i18n-aria="c.idioma"></select>
+  </header>
+
+  <main>
+    <h1 data-i18n="pr.titulo">Privacidad de ScreenOn</h1>
+    <p class="nota"><time datetime="2026-12-04" data-i18n="pr.act">Actualizada el 4 de diciembre de 2026</time></p>
+    <h2 data-i18n="pr.h1">Resumen</h2>
+    <p data-i18n="pr.p1">ScreenOn no tiene cuentas. La imagen de tu pantalla y tus toques viajan cifrados solo por tu red local y no pasan por ningún servidor, ni nuestro ni de nadie. Internet se usa únicamente para los anuncios, la suscripción Pro, las estadísticas de uso y el desbloqueo por QR entre ordenadores.</p>
+    <h2 data-i18n="pr.h2">Imagen, toques y emparejamiento</h2>
+    <p data-i18n="pr.p2">El vídeo del monitor virtual, los toques, el ratón y el teclado van directos del ordenador a la otra pantalla por tu red local, cifrados de extremo a extremo con claves nuevas en cada conexión. Nada de eso se envía a internet ni a nosotros. Para encontrarse, los aparatos se anuncian en la red local con su nombre y un identificador al azar. La clave de cada aparato emparejado se guarda en el almacén seguro de tu sistema, y «Olvidar» la borra.</p>
+    <h2 data-i18n="pr.h3">Anuncios (Google AdMob)</h2>
+    <p data-i18n="pr.p3">En iPhone, iPad y Android sin Pro, ScreenOn muestra anuncios de Google AdMob: un anuncio con recompensa al empezar cada conexión y cada 30 minutos, y un anuncio de apertura al abrir la app. No hay banners. Antes de pedirlos, la app muestra el formulario de consentimiento de Google (UMP) cuando la ley de tu zona lo exige y, en iPhone y iPad, pide el permiso de seguimiento del sistema; lo que contestes decide qué anuncios ves. Google trata los datos que recoge según su propia política de privacidad. AdMob puede servir los anuncios a través de socios de mediación y anunciantes (entre ellos Unity Ads, Liftoff, Meta Audience Network, Mintegral y Moloco), que pueden tratar el identificador de publicidad (en iPhone y iPad, solo si lo permites), la dirección IP, el modelo del aparato y datos de interacción con los anuncios, cada uno según su propia política de privacidad. Con ScreenOn Pro no hay anuncios, y en Mac y Windows la app no muestra anuncios propios. Si no es posible mostrar un anuncio (sin internet o sin consentimiento), no se envía imagen a la pantalla: puedes reintentar, hacerte Pro o revisar tu consentimiento.</p>
+    <h2 data-i18n="pr.h4">Suscripción Pro (RevenueCat)</h2>
+    <p data-i18n="pr.p4">ScreenOn Pro es una suscripción que cobra la tienda de tu sistema. Para saber si tienes Pro, la app usa RevenueCat, que recibe un identificador anónimo de la instalación y el estado de tu compra. ScreenOn no recibe tu tarjeta ni tus datos de pago. Con Pro puedes usar ScreenOn sin internet.</p>
+    <h2 data-i18n="pr.h5">Estadísticas de uso (Firebase y Google Analytics)</h2>
+    <p data-i18n="pr.p5">Para saber qué funciones se usan, ScreenOn envía, solo si lo permites, eventos de uso sin datos personales a Firebase Analytics y Google Analytics (GA4): que se abre la app, que empieza una sesión o un emparejamiento, que se ve un anuncio o la pantalla de Pro, la latencia media y las compras. Nunca se envían la imagen, los toques, los nombres de tus aparatos ni las claves. El identificador es un número al azar que no está ligado a tu nombre ni a tu cuenta de la tienda.</p>
+    <h2 data-i18n="pr.h6">Desbloqueo por QR entre ordenadores</h2>
+    <p data-i18n="pr.p6">Si conectas un ordenador con otro y no tienes Pro, el ordenador enseña un QR y lo desbloqueas viendo un anuncio con recompensa en la app del móvil. Para ello el ordenador pide un código a un servidor de ScreenOn (alojado en Supabase) con un identificador al azar del ordenador: el servidor solo guarda su huella SHA-256, nunca el identificador ni tu nombre. Se guarda:</p>
+    <ul class="lista">
+      <li data-i18n="pr.l1">la petición, con su hora y su caducidad (10 minutos), que se borra un día después de caducar;</li>
+      <li data-i18n="pr.l2">hasta cuándo está desbloqueado ese ordenador (30 minutos por cada anuncio), que se borra un día después de acabar;</li>
+      <li data-i18n="pr.l3">la confirmación que envía Google AdMob al ver el anuncio entero (un identificador de la transacción y la petición a la que corresponde), que se borra a los 7 días.</li>
+    </ul>
+    <p data-i18n="pr.p6b">El código del servidor no registra tu dirección IP; la plataforma que lo aloja puede guardar sus propios registros técnicos. Para frenar abusos, junto a cada petición se guarda un código irreversible calculado con tu conexión y una clave secreta que cambia cada día (no es tu IP y no permite reconocerte de un día a otro); se borra con la petición.</p>
+    <h2 data-i18n="pr.h7">Esta web</h2>
+    <p data-i18n="pr.p7">Esta web no usa cookies, rastreadores ni recursos de terceros. Está alojada en GitHub Pages, que puede guardar sus propios registros técnicos. Los datos de los códigos QR (lo que va detrás de #) se quedan en tu navegador y no se envían.</p>
+    <h2 data-i18n="pr.h8">Cuentas y borrado</h2>
+    <p data-i18n="pr.p8">No hay cuentas ni inicio de sesión. Para borrar los datos de la app, desinstálala: los aparatos emparejados y sus claves se van con ella. Las compras y la suscripción se gestionan en tu tienda.</p>
+    <h2 data-i18n="pr.h9">Contacto</h2>
+    <p><span data-i18n="pr.p9">Responsable: Gabriel Micó Victoria. Para cualquier duda sobre esta política, escribe a:</span> <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a></p>
+  </main>
+
+  <footer class="pie">
+    <nav aria-label="ScreenOn">
+      <a href="./" data-i18n="c.inicio">Inicio</a>
+      <a href="privacidad.html" data-i18n="c.priv">Privacidad</a>
+      <a href="soporte.html" data-i18n="c.sop">Soporte</a>
+    </nav>
+    <p data-i18n="c.pie">La imagen y los toques nunca salen de tu red local.</p>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="screenon.js"></script>
+</body>
+</html>

@@ -25,6 +25,13 @@
           { "/": "/purevibecode/v", "comment": "Ver en tu iPhone: abrir el proyecto del ordenador en la misma wifi (QR de SimOs y de PureVibeCode)" },
           { "/": "/purevibecode/v/*" }
         ]
+      },
+      {
+        "appIDs": ["56Z75Y893Q.com.screenon.app"],
+        "components": [
+          { "/": "/screenon/e*", "comment": "ScreenOn, emparejar: QR del ordenador anfitrión (los datos van en el fragmento #…)" },
+          { "/": "/screenon/d*", "comment": "ScreenOn, desbloquear un ordenador con el móvil: QR d#<peticion>" }
+        ]
       }
     ]
   }
