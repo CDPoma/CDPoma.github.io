@@ -183,3 +183,8 @@ zmaticoo.com, 5135195, RESELLER
 
 # Liftoff Monetize (mediación AdMob, 04/12/2026)
 vungle.com, 6b11f814773d8c98a711db75, DIRECT, c107d686becd2d77
+
+# PubMatic - Open Bidding (aprobado 03/12/2026, correo de PubMatic)
+pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
+# Magnite (Rubicon) - Open Bidding (correo de Magnite, en revisión)
+rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
