@@ -17,32 +17,33 @@
 
 <div id="es">
 <h1>PC Monitor · Soporte</h1>
-<p>Última actualización: 14 de noviembre de 2026. Contacto: <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> (respondo en español e inglés).</p>
+<p>Última actualización: 4 de diciembre de 2026. Contacto: <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> (respondo en español e inglés).</p>
 
 <h2>Qué es PC Monitor</h2>
-<p>PC Monitor son dos piezas que trabajan juntas: el <strong>agente</strong> gratuito para Windows (en la Microsoft Store: «PC Monitor: Sensores en el móvil»), que vive en la bandeja del sistema y lee los sensores del PC, y la <strong>app del iPhone</strong>, que te los enseña cada segundo mientras juegas o trabajas. Todo va por tu red local (WiFi de casa): no hay nube ni cuenta. Solo si activas el modo estación y alguien mira en remoto, los datos pasan por Firebase (ver «Modo estación y modo remoto»).</p>
+<p>PC Monitor son dos piezas que trabajan juntas: el <strong>agente</strong> gratuito para Windows (en la Microsoft Store: «PC Monitor: Sensores en el móvil»), que vive en la bandeja del sistema y lee los sensores del PC, y la <strong>app del móvil</strong> (iPhone, iPad y Android), que te los enseña cada segundo mientras juegas o trabajas. Todo va por tu red local (WiFi de casa): no hay nube ni cuenta. Solo si activas el modo estación y alguien mira en remoto, los datos pasan por Firebase (ver «Modo estación y modo remoto»).</p>
 <p>Gratis: Resumen, Favoritos, CPU, GPU, Memoria y Sistema. Bloques de información de pago (compra única, 0,49 € cada uno): CPU por núcleo, GPU avanzada, FPS y juego, Temperaturas, Ventiladores, Energía, Placa base, Voltajes, Memoria avanzada, Almacenamiento, Red y Procesos. También puedes elegir 3 bloques por 1,00 €. En Favoritos te diseñas tus páginas de Resumen, cada una con su skin. Skins gaming de pago: 0,49 € cada uno o 3 por 0,99 €. La app muestra anuncios (un banner abajo y, a veces, uno a pantalla completa al abrirla); las compras únicas no los quitan. <strong>Pro</strong> (14,99 €/año o 1,99 €/mes, con 7 días gratis para quien aún no haya usado una prueba de la suscripción) abre todos los bloques y quita todos los anuncios, también el banner; los skins se compran aparte. Agente gratis para Windows (Microsoft Store) y para Mac (Mac App Store, «PC Monitor para Mac»).</p>
 
-<h2>Descargas</h2>
+<h2 id="descargas">Descargas</h2>
 <ul>
-<li><strong>App del iPhone</strong> (App Store): <a href="https://apps.apple.com/app/id6831380821">apps.apple.com/app/id6831380821</a></li>
+<li><strong>App para iPhone y iPad</strong> (App Store): <a href="https://apps.apple.com/app/id6831380821">apps.apple.com/app/id6831380821</a></li>
+<li><strong>App para Android</strong> (Google Play): <a href="https://play.google.com/store/apps/details?id=com.pcmonitor.app">play.google.com/store/apps/details?id=com.pcmonitor.app</a></li>
 <li><strong>Agente gratuito para Windows</strong> (Microsoft Store): <a href="https://apps.microsoft.com/detail/9MVP3WQTWZXF">apps.microsoft.com/detail/9MVP3WQTWZXF</a></li>
 </ul>
-<h2>Cómo emparejar el iPhone con el PC</h2>
+<h2>Cómo emparejar el móvil con el PC</h2>
 <ol>
 <li>Instala el agente en el PC con Windows (Microsoft Store) y ábrelo: aparece un icono junto al reloj.</li>
 <li>Con el botón derecho en ese icono, pulsa «Emparejar un móvil (QR y código)…». Se abre una ventana con un código QR y un código de 6 cifras.</li>
-<li>En la app del iPhone, escanea el QR (la cámara solo se usa para eso) o escribe las 6 cifras. La app encuentra tu PC sola, sin escribir direcciones IP.</li>
+<li>En la app del móvil, escanea el QR (la cámara solo se usa para eso) o escribe las 6 cifras. La app encuentra tu PC sola, sin escribir direcciones IP.</li>
 <li>Si usas el código de 6 cifras, el PC te pide confirmar en pantalla. Los códigos caducan a los pocos minutos: si caduca, genera otro.</li>
-<li>La primera vez, el iPhone pregunta si PC Monitor puede buscar dispositivos en tu red local: pulsa «Permitir».</li>
+<li>En iPhone y iPad, la primera vez la app pregunta si PC Monitor puede buscar dispositivos en tu red local: pulsa «Permitir». En Android no hace falta ningún permiso de red.</li>
 </ol>
 <p>Puedes emparejar varios PCs y cambiar entre ellos desde Ajustes → «Mis PCs».</p>
 
 <h2>Problemas comunes</h2>
 <h3>La app no encuentra mi PC o se queda en «Reconectando»</h3>
 <ul>
-<li>El PC tiene que estar encendido, con el agente abierto (icono junto al reloj) y en <strong>la misma red WiFi</strong> que el iPhone. Las redes de invitados o con «aislamiento de clientes» (AP isolation) impiden que los dispositivos se vean entre sí; las VPN también pueden estorbar.</li>
-<li>En el iPhone: Ajustes → PC Monitor → activa «Red local». Si lo negaste la primera vez, aquí se vuelve a activar.</li>
+<li>El PC tiene que estar encendido, con el agente abierto (icono junto al reloj) y en <strong>la misma red WiFi</strong> que el móvil. Las redes de invitados o con «aislamiento de clientes» (AP isolation) impiden que los dispositivos se vean entre sí; las VPN también pueden estorbar.</li>
+<li>En iPhone o iPad: Ajustes → PC Monitor → activa «Red local». Si lo negaste la primera vez, aquí se vuelve a activar. En Android no hay ese ajuste: si no encuentra el PC, apaga la VPN y comprueba que el móvil esté en la misma WiFi (no en los datos móviles).</li>
 <li>En el PC: si Windows pregunta por el cortafuegos, permite el acceso en redes privadas. El agente solo acepta conexiones de tu red local.</li>
 <li>Si el PC ha cambiado de dirección, la app prueba las demás direcciones que el agente le dio. Si sigue sin conectar, quita el PC en la app («Quitar este PC») y vuelve a emparejarlo.</li>
 <li>En el icono del agente, «Abrir registro» muestra qué falla.</li>
@@ -60,17 +61,17 @@
 <h3>¿Cómo funciona la prueba gratis?</h3>
 <ul>
 <li><strong>Qué es:</strong> 7 días gratis de Pro (todos los bloques y sin anuncios; los skins se compran aparte), en el plan anual o en el mensual. La app te enseña antes de suscribirte la duración, que es gratis, la fecha del primer cobro y el precio después.</li>
-<li><strong>Quién puede:</strong> quien aún no haya usado una oferta de prueba de esta suscripción con su ID de Apple. Apple permite una por persona; si ya la usaste, la app muestra el precio normal, sin «gratis».</li>
-<li><strong>Cuándo se cobra:</strong> al acabar los 7 días, si no has cancelado, Apple cobra el plan que elegiste (14,99 €/año o 1,99 €/mes) y se renueva sola.</li>
-<li><strong>Cómo cancelar:</strong> en Ajustes del iPhone → tu nombre → Suscripciones → PC Monitor Pro, o desde la app en Ajustes → «Gestionar o cancelar la suscripción». Hazlo al menos 24 horas antes de que acabe la prueba y no se cobra nada. Tienes Pro hasta que acabe la prueba.</li>
-<li><strong>Si activaste la prueba de la versión 1.0</strong> (la antigua, de 0 €), la conservas hasta que acabe sus 14 días; «Restaurar compras» la recupera si cambias de iPhone.</li>
+<li><strong>Quién puede:</strong> quien aún no haya usado una oferta de prueba de esta suscripción con su ID de Apple (iPhone y iPad) o con su cuenta de Google (Android). Cada tienda permite una por persona; si ya la usaste, la app muestra el precio normal, sin «gratis».</li>
+<li><strong>Cuándo se cobra:</strong> al acabar los 7 días, si no has cancelado, la tienda (Apple o Google Play) cobra el plan que elegiste (14,99 €/año o 1,99 €/mes) y se renueva sola.</li>
+<li><strong>Cómo cancelar:</strong> en iPhone o iPad, en Ajustes → tu nombre → Suscripciones → PC Monitor Pro; en Android, en Google Play → tu perfil → Pagos y suscripciones → Suscripciones → PC Monitor Pro (o en play.google.com/store/account/subscriptions); o desde la app en Ajustes → «Gestionar o cancelar la suscripción». Hazlo al menos 24 horas antes de que acabe la prueba y no se cobra nada. Tienes Pro hasta que acabe la prueba.</li>
+<li><strong>Si activaste la prueba de la versión 1.0</strong> (la antigua, de 0 €), la conservas hasta que acabe sus 14 días; «Restaurar compras» la recupera si cambias de móvil (esa prueba antigua solo existió en iPhone).</li>
 </ul>
 
 <h3>Cómo restaurar compras</h3>
-<p>Abre la app, pulsa el engranaje (Ajustes) y «Restaurar compras». Usa el mismo ID de Apple con el que compraste. Si compraste «Elige 3 bloques» y cambiaste de iPhone, la app te pedirá volver a marcar qué bloques eran los tuyos (los huecos que ya pagaste siguen siendo tuyos).</p>
+<p>Abre la app, pulsa el engranaje (Ajustes) y «Restaurar compras». Usa la misma cuenta con la que compraste (el ID de Apple en iPhone y iPad, tu cuenta de Google en Android). Si compraste «Elige 3 bloques» y cambiaste de móvil, la app te pedirá volver a marcar qué bloques eran los tuyos (los huecos que ya pagaste siguen siendo tuyos).</p>
 
 <h3>Anuncios y privacidad de los anuncios</h3>
-<p>La app muestra un banner y, una de cada cinco aperturas (nunca el día de la instalación), un anuncio a pantalla completa. Si quieres ver un bloque que no has comprado, puedes ver un anuncio con recompensa (opcional) y se abre esa vez; guardar una página también pide uno (7 días sin ellos tras comprar un bloque o un pack). Con Pro, ninguno, salvo el banner con la estación puesta. Donde la ley lo exige (por ejemplo, el Espacio Económico Europeo), en Ajustes → «Privacidad de los anuncios» puedes revisar tu consentimiento. Más información en la <a href="privacidad.html">política de privacidad</a>.</p>
+<p>La app muestra un banner y, una de cada cuatro aperturas (la primera vez que abres la app no sale ninguno; cada vuelta desde segundo plano cuenta como apertura), un anuncio a pantalla completa. Si quieres ver un bloque que no has comprado, puedes ver un anuncio con recompensa (opcional) y se abre esa vez; guardar una página también pide uno (7 días sin ellos tras comprar un bloque o un pack), y emparejar con el código QR pide dos, que hay que ver enteros: uno antes de abrir la cámara y otro al terminar de emparejar (escribiendo el código de 6 cifras, ninguno). Activar el modo estación, entrar en el modo remoto y cambiar a otro de tus PC emparejados piden también uno, que hay que ver entero (parar la estación, salir del remoto o elegir el PC que ya miras, ninguno). Tras comprar un bloque o un pack, ninguno de estos anuncios sale durante 7 días. Con Pro, ninguno, salvo el banner con la estación puesta. Donde la ley lo exige (por ejemplo, el Espacio Económico Europeo), en Ajustes → «Privacidad de los anuncios» puedes revisar tu consentimiento. En iPhone y iPad la app también pregunta si permites el seguimiento; en Android no hay aviso de seguimiento y puedes borrar o restablecer tu ID de publicidad en Ajustes → Google → Anuncios. Más información en la <a href="privacidad.html">política de privacidad</a>.</p>
 
 <h3>Modo estación y modo remoto: ver tu PC desde fuera de casa</h3>
 <p>Gratis. Necesitas el PC con el agente y un móvil de casa emparejado con él. Para verlo desde fuera, otro móvil con Internet.</p>
@@ -86,37 +87,38 @@
 <p>Es a propósito: el móvil se suele dejar junto al teclado, y la app mantiene la pantalla encendida mientras está abierta.</p>
 
 <h2>Contacto</h2>
-<p>Escríbeme a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> contando el modelo de iPhone, la versión de Windows y, si puedes, lo que dice «Abrir registro» en el icono del agente.</p>
+<p>Escríbeme a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> contando el modelo de móvil (iPhone o Android), la versión de Windows y, si puedes, lo que dice «Abrir registro» en el icono del agente.</p>
 </div>
 
 <div class="en" id="en">
 <h1>PC Monitor · Support</h1>
-<p>Last updated: 14 November 2026. Contact: <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> (I reply in Spanish and English).</p>
+<p>Last updated: 4 December 2026. Contact: <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> (I reply in Spanish and English).</p>
 
 <h2>What PC Monitor is</h2>
-<p>PC Monitor is two parts working together: the free <strong>Windows agent</strong> (on the Microsoft Store as "PC Monitor: Sensores en el móvil"), which lives in the system tray and reads your PC's sensors, and the <strong>iPhone app</strong>, which shows them every second while you game or work. Everything goes over your local network (home Wi-Fi): no cloud and no account. Only if you turn on station mode and someone watches remotely does the data go through Firebase (see "Station and remote mode").</p>
+<p>PC Monitor is two parts working together: the free <strong>Windows agent</strong> (on the Microsoft Store as "PC Monitor: Sensores en el móvil"), which lives in the system tray and reads your PC's sensors, and the <strong>mobile app</strong> (iPhone, iPad and Android), which shows them every second while you game or work. Everything goes over your local network (home Wi-Fi): no cloud and no account. Only if you turn on station mode and someone watches remotely does the data go through Firebase (see "Station and remote mode").</p>
 <p>Free: Overview, Favorites, CPU, GPU, Memory and System. Paid information blocks (one-time purchase, 0.49 EUR each): CPU per core, Advanced GPU, FPS &amp; game, Temperatures, Fans, Power, Motherboard, Voltages, Advanced memory, Storage, Network and Processes. You can also pick 3 blocks for 1.00 EUR. In Favorites you design your own Overview pages, each with its own skin. Paid gaming skins: 0.49 EUR each or 3 for 0.99 EUR. The app shows ads (a bottom banner and, sometimes, a full-screen ad when you open it); one-time purchases do not remove them. <strong>Pro</strong> (14.99 EUR/year or 1.99 EUR/month, with 7 days free for anyone who has not used a trial of the subscription before) unlocks every block and removes all ads, banner included; skins are sold separately. Free agent for Windows (Microsoft Store) and for Mac (Mac App Store, “PC Monitor for Mac”).</p>
 
-<h2>Downloads</h2>
+<h2 id="downloads">Downloads</h2>
 <ul>
-<li><strong>iPhone app</strong> (App Store): <a href="https://apps.apple.com/app/id6831380821">apps.apple.com/app/id6831380821</a></li>
+<li><strong>iPhone and iPad app</strong> (App Store): <a href="https://apps.apple.com/app/id6831380821">apps.apple.com/app/id6831380821</a></li>
+<li><strong>Android app</strong> (Google Play): <a href="https://play.google.com/store/apps/details?id=com.pcmonitor.app">play.google.com/store/apps/details?id=com.pcmonitor.app</a></li>
 <li><strong>Free Windows agent</strong> (Microsoft Store): <a href="https://apps.microsoft.com/detail/9MVP3WQTWZXF">apps.microsoft.com/detail/9MVP3WQTWZXF</a></li>
 </ul>
-<h2>How to pair your iPhone with your PC</h2>
+<h2>How to pair your phone with your PC</h2>
 <ol>
 <li>Install the agent on your Windows PC (Microsoft Store) and open it: an icon appears next to the clock.</li>
 <li>Right-click that icon and choose "Emparejar un móvil (QR y código)…" (pair a phone). A window shows a QR code and a 6-digit code.</li>
-<li>In the iPhone app, scan the QR (the camera is used only for this) or type the 6 digits. The app finds your PC on its own, no IP addresses needed.</li>
+<li>In the phone app, scan the QR (the camera is used only for this) or type the 6 digits. The app finds your PC on its own, no IP addresses needed.</li>
 <li>If you use the 6-digit code, the PC asks you to confirm on screen. Codes expire after a few minutes: generate a new one if needed.</li>
-<li>The first time, the iPhone asks whether PC Monitor may find devices on your local network: tap "Allow".</li>
+<li>On iPhone and iPad, the first time the app asks whether PC Monitor may find devices on your local network: tap "Allow". Android needs no network permission.</li>
 </ol>
 <p>You can pair several PCs and switch between them from Settings → "My PCs".</p>
 
 <h2>Common problems</h2>
 <h3>The app cannot find my PC or stays on "Reconnecting"</h3>
 <ul>
-<li>The PC must be on, with the agent running (icon next to the clock) and on <strong>the same Wi-Fi network</strong> as the iPhone. Guest networks or routers with "client isolation" (AP isolation) stop devices from seeing each other; VPNs can interfere too.</li>
-<li>On the iPhone: Settings → PC Monitor → turn on "Local Network". If you denied it the first time, you can enable it again there.</li>
+<li>The PC must be on, with the agent running (icon next to the clock) and on <strong>the same Wi-Fi network</strong> as the phone. Guest networks or routers with "client isolation" (AP isolation) stop devices from seeing each other; VPNs can interfere too.</li>
+<li>On iPhone or iPad: Settings → PC Monitor → turn on "Local Network". If you denied it the first time, you can enable it again there. Android has no such setting: if it cannot find the PC, turn off any VPN and check that the phone is on the same Wi-Fi (not on mobile data).</li>
 <li>On the PC: if Windows asks about the firewall, allow access on private networks. The agent only accepts connections from your local network.</li>
 <li>If your PC changed address, the app tries the other addresses the agent gave it. If it still fails, remove the PC in the app ("Remove this PC") and pair it again.</li>
 <li>In the agent's tray menu, "Abrir registro" (open log) shows what is failing.</li>
@@ -134,17 +136,17 @@
 <h3>How does the free trial work?</h3>
 <ul>
 <li><strong>What it is:</strong> 7 days of Pro for free (every block and no ads; skins are sold separately), on the yearly or the monthly plan. Before you subscribe, the app shows the length, that it is free, the date of the first charge and the price after.</li>
-<li><strong>Who can use it:</strong> anyone who has not yet used an introductory offer for this subscription with their Apple ID. Apple allows one per person; if you already used it, the app shows the normal price, not "free".</li>
-<li><strong>When you are charged:</strong> when the 7 days end, if you have not cancelled, Apple charges the plan you chose (14.99 EUR/year or 1.99 EUR/month) and it renews automatically.</li>
-<li><strong>How to cancel:</strong> in the iPhone's Settings → your name → Subscriptions → PC Monitor Pro, or in the app under Settings → "Manage or cancel subscription". Do it at least 24 hours before the trial ends and you are not charged. You keep Pro until the trial ends.</li>
-<li><strong>If you started the version 1.0 trial</strong> (the old 0 EUR one), you keep it until its 14 days end; "Restore purchases" brings it back if you change iPhone.</li>
+<li><strong>Who can use it:</strong> anyone who has not yet used an introductory offer for this subscription with their Apple ID (iPhone and iPad) or their Google account (Android). Each store allows one per person; if you already used it, the app shows the normal price, not "free".</li>
+<li><strong>When you are charged:</strong> when the 7 days end, if you have not cancelled, the store (Apple or Google Play) charges the plan you chose (14.99 EUR/year or 1.99 EUR/month) and it renews automatically.</li>
+<li><strong>How to cancel:</strong> on iPhone or iPad, in Settings → your name → Subscriptions → PC Monitor Pro; on Android, in Google Play → your profile → Payments &amp; subscriptions → Subscriptions → PC Monitor Pro (or at play.google.com/store/account/subscriptions); or in the app under Settings → "Manage or cancel subscription". Do it at least 24 hours before the trial ends and you are not charged. You keep Pro until the trial ends.</li>
+<li><strong>If you started the version 1.0 trial</strong> (the old 0 EUR one), you keep it until its 14 days end; "Restore purchases" brings it back if you change phone (that old trial only existed on iPhone).</li>
 </ul>
 
 <h3>How to restore purchases</h3>
-<p>Open the app, tap the gear (Settings) and "Restore purchases". Use the same Apple ID you bought with. If you bought "Pick 3 blocks" and changed iPhone, the app will ask you to mark which blocks were yours again (the slots you already paid for stay yours).</p>
+<p>Open the app, tap the gear (Settings) and "Restore purchases". Use the same account you bought with (your Apple ID on iPhone and iPad, your Google account on Android). If you bought "Pick 3 blocks" and changed phone, the app will ask you to mark which blocks were yours again (the slots you already paid for stay yours).</p>
 
 <h3>Ads and ad privacy</h3>
-<p>The app shows a banner and, one in every five launches (never on install day), a full-screen ad. To see a block you have not bought, you can watch an optional rewarded ad and it opens that one time. With Pro there are no ads, except the banner while the station is on. Where the law requires it (for example, the European Economic Area), you can review your consent in Settings → "Ad privacy". More in the <a href="privacidad.html">privacy policy</a>.</p>
+<p>The app shows a banner and, one in every four launches (the very first time you open the app none is shown; each return from the background counts as a launch), a full-screen ad. To see a block you have not bought, you can watch an optional rewarded ad and it opens that one time; saving a page also asks for one (7 days without them after buying a block or a pack), and pairing with the QR code asks for two, which must be watched in full: one before the camera opens and one when pairing finishes (none if you type the 6-digit code). Turning on station mode, entering remote mode and switching to another of your paired PCs also ask for one, to be watched in full (stopping the station, leaving remote mode or choosing the PC you already watch, none). After buying a block or a pack, none of these ads appear for 7 days. With Pro, none, except the banner while the station is on. Where the law requires it (for example, the European Economic Area), you can review your consent in Settings → "Ad privacy". On iPhone and iPad the app also asks whether you allow tracking; on Android there is no tracking prompt and you can delete or reset your advertising ID in Settings → Google → Ads. More in the <a href="privacidad.html">privacy policy</a>.</p>
 
 <h3>Station and remote mode: see your PC from outside home</h3>
 <p>Free. You need the PC with the agent and a phone at home paired with it. To watch from outside, another phone with Internet.</p>
@@ -160,7 +162,7 @@
 <p>That is intentional: the phone usually sits next to the keyboard, and the app keeps the screen on while it is open.</p>
 
 <h2>Contact</h2>
-<p>Write to <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> with your iPhone model, your Windows version and, if you can, what "Abrir registro" shows in the agent's tray menu.</p>
+<p>Write to <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> with your phone model (iPhone or Android), your Windows version and, if you can, what "Abrir registro" shows in the agent's tray menu.</p>
 </div>
 </body>
 </html>
