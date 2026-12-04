@@ -105,14 +105,14 @@
   <div class="card">
     <p><strong>Resumen:</strong> Pro Plus analiza matrículas y personas con IA <strong>dentro del móvil de la cámara</strong>. El análisis es local: ni las imágenes, ni las matrículas, ni el registro salen de ese móvil hacia ningún servidor, ni se usan para publicidad ni para estadísticas. Solo sale de él lo que tú exportes a mano.</p>
   </div>
-  <p>Pro Plus es una suscripción opcional (6,99 € al mes o 56 € al año, con 7 días de prueba gratis; precios de España, en otros países los que muestre la tienda) que incluye lo de Pro y se activa <strong>en el móvil que se queda fijo haciendo de cámara</strong>, no en tu móvil personal. Con ella la cámara, además de detectar movimiento, analiza matrículas y personas con IA local, graba en bucle con el espacio que elijas y apunta un registro de entradas y salidas. Sin ella, la app sigue funcionando como cámara y visor.</p>
+  <p>Pro Plus es una suscripción opcional (6,99 € al mes o 56 € al año, con 7 días de prueba gratis; precios de España, en otros países los que muestre la tienda) que incluye lo de Pro y se activa <strong>en el móvil que se queda fijo haciendo de cámara</strong>, no en tu móvil personal. Con ella la cámara, además de detectar movimiento, analiza matrículas y personas con IA local, graba en bucle con el espacio que elijas y apunta un registro de lecturas de matrícula y sus horas. Sin ella, la app sigue funcionando como cámara y visor.</p>
 
   <h3>Cómo se analiza</h3>
   <p>Con <a href="https://developer.apple.com/documentation/vision" target="_blank" rel="noopener">Vision</a>, el framework de Apple (personas y candidatas a texto de matrícula), y un modelo de código abierto de lectura de matrículas (<a href="https://github.com/ankandrew/fast-plate-ocr" target="_blank" rel="noopener">fast-plate-ocr</a>, licencia MIT) que viene dentro de la app: no se descarga nada ni se usa ningún servidor. Las imágenes se analizan en la memoria del móvil de la cámara y se descartan: <strong>no se guarda ninguna imagen de las matrículas</strong>. No hay reconocimiento facial: no se identifica a nadie ni se guardan rasgos de personas. La lectura puede fallar (distancia, luz, ángulo, suciedad, lluvia) y no sustituye a una alarma ni a un sistema de seguridad certificado.</p>
 
   <h3>Qué se guarda, y solo en el móvil de la cámara</h3>
   <ul>
-    <li><strong>Registro de matrículas:</strong> el texto de cada matrícula leída, la hora de entrada y de salida (la primera y la última vez que se vio), cuántas veces se leyó, la confianza de la lectura, el país elegido y el enlace al vídeo, si lo hay. Va en archivos de la propia app.</li>
+    <li><strong>Registro de matrículas:</strong> el texto de cada matrícula leída, la primera y la última vez que se vio, cuántas veces se leyó, la confianza de la lectura, el país elegido y el enlace al vídeo, si lo hay. Va en archivos de la propia app.</li>
     <li><strong>Avisos de personas:</strong> la hora de cada aviso y el enlace al vídeo; el clip lleva marcas de tiempo de cuándo se vio a una persona. No se guarda nada que la identifique.</li>
     <li><strong>Zona de lectura:</strong> es opcional. Si la dibujas se guarda en el móvil de la cámara; si no, se analiza el cuadro entero.</li>
     <li>Todo esto queda <strong>fuera de la copia de seguridad de iCloud</strong>.</li>

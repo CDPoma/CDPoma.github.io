@@ -105,14 +105,14 @@
   <div class="card">
     <p><strong>Summary:</strong> Pro Plus analyses license plates and people with AI <strong>inside the camera phone</strong>. The analysis is local: neither the images, nor the plates, nor the log leave that phone for any server, and none of it is used for advertising or statistics. Only what you export by hand leaves it.</p>
   </div>
-  <p>Pro Plus is an optional subscription (€6.99 a month or €56 a year, with a 7-day free trial; Spanish prices, elsewhere whatever the store shows) that includes everything in Pro and that you switch on <strong>on the phone that stays fixed as the camera</strong>, not on your personal phone. With it the camera, besides detecting motion, analyses license plates and people with on-device AI, records in a loop in the space you choose and keeps a log of entries and exits. Without it, the app keeps working as a camera and viewer.</p>
+  <p>Pro Plus is an optional subscription (€6.99 a month or €56 a year, with a 7-day free trial; Spanish prices, elsewhere whatever the store shows) that includes everything in Pro and that you switch on <strong>on the phone that stays fixed as the camera</strong>, not on your personal phone. With it the camera, besides detecting motion, analyses license plates and people with on-device AI, records in a loop in the space you choose and keeps a log of plate reads and their times. Without it, the app keeps working as a camera and viewer.</p>
 
   <h3>How it is analysed</h3>
   <p>With Apple's <a href="https://developer.apple.com/documentation/vision" target="_blank" rel="noopener">Vision</a> framework (people and plate-text candidates) and an open-source plate-reading model (<a href="https://github.com/ankandrew/fast-plate-ocr" target="_blank" rel="noopener">fast-plate-ocr</a>, MIT license) that ships inside the app: nothing is downloaded and no server is used. Images are analysed in the camera phone's memory and discarded: <strong>no image of any plate is stored</strong>. There is no face recognition: nobody is identified and no features of people are stored. Reading can fail (distance, light, angle, dirt, rain) and it is not a substitute for an alarm or a certified security system.</p>
 
   <h3>What is stored, and only on the camera phone</h3>
   <ul>
-    <li><strong>Plate log:</strong> the text of each plate read, the entry and exit time (the first and last time it was seen), how many times it was read, the reading's confidence, the chosen country and the link to the video, if any. It goes in the app's own files.</li>
+    <li><strong>Plate log:</strong> the text of each plate read, the first and last time it was seen, how many times it was read, the reading's confidence, the chosen country and the link to the video, if any. It goes in the app's own files.</li>
     <li><strong>People alerts:</strong> the time of each alert and the link to the video; the clip carries time marks for when a person was seen. Nothing that identifies them is stored.</li>
     <li><strong>Reading zone:</strong> optional. If you draw it, it is stored on the camera phone; if not, the whole frame is analysed.</li>
     <li>All of this stays <strong>out of the iCloud backup</strong>.</li>

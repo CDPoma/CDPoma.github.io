@@ -70,7 +70,7 @@
         "width": 1024,
         "height": 1024
       },
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-04",
       "significantLink": [
         "https://cdpoma.github.io/camphone/privacy.html",
         "https://cdpoma.github.io/camphone/support.html"
@@ -93,7 +93,7 @@
       "softwareVersion": "1.0",
       "releaseNotes": "Includes motion detection with LiDAR (iPhone 12 Pro or later Pro models and iPad Pro 2020 or later), based on distances rather than the picture, and “Ignore pets”, which doesn't save the clip or alert when it recognizes a dog or a cat and no person.",
       "inLanguage": "en",
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-04",
       "description": "CamPhone is an iPhone and iPad app that turns a device you no longer use into a security camera that detects motion, records clips and notifies the viewer, and lets you watch it live from another iPhone or iPad. On iPhones and iPads with LiDAR it can watch with that depth sensor, and with “Ignore pets” it doesn't save a clip or alert when it recognizes a dog or a cat and no person. The two devices are linked with a 10-character code, with no accounts or sign-up. Picture and sound go directly from one device to the other, encrypted, and recordings are stored on the camera.",
       "keywords": "old phone security camera, motion detection, LiDAR, ignore pets, baby monitor, nanny cam, pet camera, no account, iPhone, iPad",
       "audience": {
@@ -107,7 +107,7 @@
         "With LiDAR, detection is based on distances, not the picture; when it detects motion the regular camera turns on and records the clip",
         "“Ignore pets” (on by default): recognizes people, dogs and cats with Apple's Vision framework, on the device; if it recognizes a dog or a cat and no person, it doesn't save the clip or alert",
         "Optional notification to the viewer when the camera has saved a clip (system notification, no picture or video)",
-        "Turn surveillance on and off from the viewer, without touching the camera device or closing its app",
+        "Turn motion watch on and off from the viewer, without touching the camera device or closing its app",
         "Live video and sound whenever you want, device to device over WebRTC (DTLS-SRTP); encrypted relay if the network blocks a direct connection",
         "Works on Wi-Fi and on mobile data (4G and 5G): the camera only needs a phone with a SIM",
         "No accounts: a 10-character link code; camera, viewer and notifications are free, with Pro and Pro Plus as optional subscriptions",
@@ -159,21 +159,21 @@
           "@type": "HowToStep",
           "position": 1,
           "name": "Choose “Camera” on the old device",
-          "text": "On the old iPhone or iPad choose “Camera”: it shows a 10-character code. Leave it plugged in with the app open.",
+          "text": "On the old iPhone or iPad choose “Use this phone as the camera”: it shows a 10-character code. Leave it plugged in with the app open.",
           "url": "https://cdpoma.github.io/camphone/en.html#how-it-works"
         },
         {
           "@type": "HowToStep",
           "position": 2,
           "name": "Choose “Viewer” on your other device",
-          "text": "On your other iPhone or iPad choose “Viewer” and type the code once.",
+          "text": "On your other iPhone or iPad choose “Use this phone as the viewer” and type the code once.",
           "url": "https://cdpoma.github.io/camphone/en.html#how-it-works"
         },
         {
           "@type": "HowToStep",
           "position": 3,
           "name": "Watch, look and review",
-          "text": "The camera records a clip on its own when it detects motion; you watch it live whenever you want, turn its surveillance on or off from the viewer and review the recordings, which stay on the camera.",
+          "text": "The camera records a clip on its own when it detects motion; you watch it live whenever you want, turn its motion watch on or off from the viewer and review the recordings, which stay on the camera.",
           "url": "https://cdpoma.github.io/camphone/en.html#how-it-works"
         }
       ]
@@ -188,7 +188,7 @@
           "name": "How do I use an old phone as a security camera?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Install CamPhone on the old phone and choose “Camera”: it shows a 10-character code. On your own phone choose “Viewer” and type the code. The old phone must be plugged in with the app open in front; from the viewer you watch it live and manage surveillance."
+            "text": "Install CamPhone on the old phone and choose “Use this phone as the camera”: it shows a 10-character code. On your own phone choose “Use this phone as the viewer” and type the code. The old phone must be plugged in with the app open in front; from the viewer you watch it live and manage motion watch."
           }
         },
         {
@@ -204,7 +204,7 @@
           "name": "Does the camera record on its own when it detects motion?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. With surveillance on, the camera records a clip when it detects motion and stops when the motion stops; then it keeps watching. Clips are saved on the camera's device, never on the viewer or in a cloud. Detection and automatic recording have been tested on a real iPhone."
+            "text": "Yes. With motion watch on, the camera records a clip when it detects motion and stops when the motion stops; then it keeps watching. Clips are saved on the camera's device, never on the viewer or in a cloud. Detection and automatic recording have been tested on a real iPhone."
           }
         },
         {
@@ -217,10 +217,10 @@
         },
         {
           "@type": "Question",
-          "name": "Can I turn surveillance off when I get home without touching the camera phone?",
+          "name": "Can I turn motion watch off when I get home without touching the camera phone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. From the viewer you turn surveillance off and on again when you leave. The camera's app doesn't close: it stays open and connected. The viewer shows the camera's real state, not the last command sent. You can also turn it off on the camera itself."
+            "text": "Yes. From the viewer you turn motion watch off and on again when you leave. The camera's app doesn't close: it stays open and connected. The viewer shows the camera's real state, not the last command sent. You can also turn it off on the camera itself."
           }
         },
         {
@@ -260,7 +260,7 @@
           "name": "Does it drain the battery? Must it stay plugged in?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "With surveillance on, the device's camera is on all the time (the microphone only while recording or watching live), so it should be plugged in. With surveillance off, the sensor stays closed until you watch live or record."
+            "text": "With motion watch on, the device's camera is on all the time (the microphone only while recording or watching live), so it should be plugged in. With motion watch off, the sensor stays closed until you watch live or record."
           }
         },
         {
@@ -384,7 +384,7 @@
 
   <a class="idioma" href="index.html" hreflang="es" lang="es">Español</a>
   <h1>CamPhone: your old phone as a security camera that detects motion</h1>
-  <p class="sub">One device is the camera and another is the viewer, linked with a code<br><small>Updated <time datetime="2026-10-30">October 30, 2026</time></small></p>
+  <p class="sub">One device is the camera and another is the viewer, linked with a code<br><small>Updated <time datetime="2026-12-04">December 4, 2026</time></small></p>
   <nav class="enlaces"><a href="privacy.html">Privacy policy</a> · <a href="support.html">Help &amp; support</a></nav>
   <nav class="toc" aria-label="On this page">On this page: <a href="#who-for">Who it's for</a> · <a href="#how-it-works">How it works</a> · <a href="#motion">Motion</a> · <a href="#lidar-pets">LiDAR and pets</a> · <a href="#limits">Limits</a> · <a href="#price">Price</a> · <a href="#faq">FAQ</a></nav>
 
@@ -406,7 +406,7 @@
     <li><strong>Accounts:</strong> none. They are linked with a 10-character code.</li>
     <li><strong>Cloud:</strong> none. Video goes directly between the two devices and recordings stay on the camera.</li>
     <li><strong>Alerts:</strong> system notification, optional and off by default, when the camera saves a clip.</li>
-    <li><strong>Languages:</strong> Spanish and English.</li>
+    <li><strong>Languages:</strong> Spanish (Spain and Latin America), English, Brazilian Portuguese, German, French and Italian.</li>
     <li><strong>Detection:</strong> of motion, on the camera device itself. Optional with LiDAR (iPhone 12 Pro or later Pro models and iPad Pro 2020 or later) and “Ignore pets” (dogs and cats, with Vision), without sending images to any server.</li>
     <li><strong>Requirements:</strong> iOS or iPadOS 15 or later; LiDAR only on iPhone Pro (12 Pro or later) and iPad Pro (2020 or later).</li>
   </ul>
@@ -415,11 +415,11 @@
   <ol>
     <li><strong>Choose “Camera”</strong> on the old iPhone or iPad: it shows a 10-character code. Leave it plugged in with the app open.</li>
     <li><strong>Choose “Viewer”</strong> on your other iPhone or iPad and type the code once.</li>
-    <li><strong>Watch, look and review</strong>: the camera records a clip on its own when it detects motion, you watch it live whenever you want, you turn its surveillance on or off from the viewer and you review the recordings, which stay on the camera.</li>
+    <li><strong>Watch, look and review</strong>: the camera records a clip on its own when it detects motion, you watch it live whenever you want, you turn its motion watch on or off from the viewer and you review the recordings, which stay on the camera.</li>
   </ol>
 
-  <h2 id="motion">Surveillance with motion detection</h2>
-  <p>With surveillance on, the camera watches all the time. If it detects motion it records a clip; when the motion stops, it stops recording and keeps watching. You can adjust the sensitivity (Low, Medium or High) on the camera.</p>
+  <h2 id="motion">Motion watch: recording when something moves</h2>
+  <p>With motion watch on, the camera watches all the time. If it detects motion it records a clip; when the motion stops, it stops recording and keeps watching. You can adjust the sensitivity (Low, Medium or High) on the camera.</p>
   <p>Detection happens inside the camera device: no image is sent to a server to be analysed. On its own it only detects motion, without telling what causes it, and it may give extra alerts or miss some movement (see ignoring pets below). Motion detection and automatic recording have been tested on a real iPhone.</p>
   <p>If you switch on “Notify me when the camera records” on the viewer (it is off by default) and allow iOS notifications, you get an alert each time the camera saves a clip, even with the viewer's app closed, at most one every 30 seconds. The alert carries no picture or video. It has been checked on a real iPhone with the viewer's app in the background; alerts depend on iOS and your connection.</p>
 
@@ -428,8 +428,8 @@
   <p><strong>Distances, not the picture.</strong> LiDAR detects motion by measuring distances instead of comparing the picture. The range can be set to 2, 3.5 or 5 m (5 by default). The clip is recorded by the regular camera, which turns on when motion is detected, so it starts a moment after the motion. CamPhone has no night vision or infrared.</p>
   <p><strong>Ignore pets.</strong> On by default on iPhone and iPad. When there is motion, the camera looks at images with Vision, Apple's image-recognition framework, which looks for people, dogs and cats. If it recognizes a dog or a cat and no person, it doesn't save the clip and doesn't alert the viewer; if a person appears at any point, or it can't tell what it is, it records and alerts as usual. Recognition happens on the device, with no servers: images are neither stored nor sent. The camera and the viewer show how many pet motions were ignored today. It can be wrong; it is switched off on the camera or from the viewer.</p>
 
-  <h2 id="viewer">Turn surveillance on and off from the viewer</h2>
-  <p>From the viewer you turn surveillance off and on without touching the camera: for example, switch it off when you get home and on when you leave. The camera's app doesn't close: it stays open and connected. The viewer shows the camera's real state, not the last command sent. With surveillance off, the sensor stays closed and only opens if you watch live or tap “Record”.</p>
+  <h2 id="viewer">Turn motion watch on and off from the viewer</h2>
+  <p>From the viewer you turn motion watch off and on without touching the camera: for example, switch it off when you get home and on when you leave. The camera's app doesn't close: it stays open and connected. The viewer shows the camera's real state, not the last command sent. With motion watch off, the sensor stays closed and only opens if you watch live or tap “Record”.</p>
 
   <h2 id="live">Watch live whenever you want</h2>
   <p>Picture and sound go straight from the camera to the viewer over WebRTC (encrypted), with a choice of quality (Low, Medium or High). Works on Wi-Fi and on mobile data (4G and 5G): the camera only needs a phone with a SIM, no Wi-Fi. On mobile data the video uses your plan's data; the “Low” quality saves data. If your network doesn't allow a direct connection, a Cloudflare relay server forwards the already-encrypted packets without being able to see them.</p>
@@ -443,7 +443,7 @@
   <h2 id="limits">What it does and doesn't do (limits)</h2>
   <ul>
     <li><strong>Camera:</strong> leave it plugged in with the app open. It watches, records a clip when there is motion and always shows on screen what it is doing (watching, recording or off).</li>
-    <li><strong>Viewer:</strong> type the code once and watch live, with sound, pick the quality, switch between the rear and front camera, turn surveillance on or off and switch alerts on.</li>
+    <li><strong>Viewer:</strong> type the code once and watch live, with sound, pick the quality, switch between the rear and front camera, turn motion watch on or off and switch alerts on.</li>
     <li><strong>Secure code:</strong> 10 random symbols; “Change code” locks the viewer out instantly.</li>
     <li>It is not a substitute for an alarm, a professional security system or supervision by a person.</li>
     <li>It does not upload video to any cloud: recordings stay on the camera.</li>
@@ -455,7 +455,7 @@
   <h2 id="requirements">Requirements</h2>
   <ul>
     <li>One iPhone or iPad as the camera and another as the viewer, in any combination.</li>
-    <li>iOS does not allow the camera to be used with the app closed or in the background: the camera device must be <strong>plugged in, with the screen on and CamPhone open in front</strong>. With surveillance on, its camera is on (iOS shows the usage indicator); the microphone is only used while recording or watching live.</li>
+    <li>iOS does not allow the camera to be used with the app closed or in the background: the camera device must be <strong>plugged in, with the screen on and CamPhone open in front</strong>. With motion watch on, its camera is on (iOS shows the usage indicator); the microphone is only used while recording or watching live.</li>
     <li>The camera screen never turns off: after 20 seconds without a touch it drops to a low but visible brightness, and a touch brings it back. The camera's banner always stays in view, even with “No Banner”.</li>
     <li>Internet on both devices (Wi-Fi or mobile data; the camera only needs a phone with a SIM). Only one viewer can be connected to each camera.</li>
   </ul>
@@ -464,15 +464,15 @@
   <p>Meant to be used at your home, business or with your pets, informing anyone who may appear, not for recording people without their knowledge. How CamPhone handles data is in the <a href="privacy.html">privacy policy</a>, and usage questions are answered in <a href="support.html">help &amp; support</a>. The camera shows its status on screen; the brightness dims after a few seconds without touch, but the screen never turns off.</p>
 
   <h2 id="price">Free, Pro and Pro Plus</h2>
-  <p>Free with ads; watching, recording and notifications are not paid features. <strong>Free:</strong> a banner on the home screen and in the viewer, an ad when you choose “Camera” or “Viewer”, an ad from time to time when the app opens (never when it goes straight to the camera screen) and the camera screen's ad. <strong>Pro</strong> (a subscription of €1.99 a month or €14.99 a year) removes the ads on the home screen and in the viewer. <strong>Pro Plus</strong> (€6.99 a month or €56 a year) includes everything in Pro and adds on-device AI analysis (people and license plates), the log and loop recording. Both subscriptions have a 7-day free trial and renew by themselves unless you cancel at least 24 hours before the period ends, in iOS settings. The camera screen keeps its ad on every plan, and no ad appears when you stop a recording. Anyone who already bought “No Banner” keeps Pro.</p>
+  <p>Free with ads; watching, recording and notifications are not paid features. <strong>Free:</strong> a banner on the home screen and in the viewer, an ad when you choose “Use this phone as the camera” or “Viewer”, an ad from time to time when the app opens (never when it goes straight to the camera screen) and the camera screen's ad. <strong>Pro</strong> (a subscription of €1.99 a month or €14.99 a year) removes the ads on the home screen and in the viewer. <strong>Pro Plus</strong> (€6.99 a month or €56 a year) includes everything in Pro and adds on-device AI analysis (people and license plates), the log and loop recording. Both subscriptions have a 7-day free trial and renew by themselves unless you cancel at least 24 hours before the period ends, in iOS settings. The camera screen keeps its ad on every plan, and no ad appears when you stop a recording. Anyone who already bought “No Banner” keeps Pro.</p>
 
   <h2 id="quick-answers">Quick answers</h2>
   <h3>How do I use an old phone as a security camera?</h3>
-  <p>You can use an old iPhone or iPad as a camera with the CamPhone app: install it, choose “Camera” and note the 10-character code it shows. On your own phone choose “Viewer” and type the code. Leave the old phone plugged in, with the app open and online.</p>
+  <p>You can use an old iPhone or iPad as a camera with the CamPhone app: install it, choose “Use this phone as the camera” and note the 10-character code it shows. On your own phone choose “Use this phone as the viewer” and type the code. Leave the old phone plugged in, with the app open and online.</p>
   <h3>Are there motion-detection cameras without a subscription?</h3>
   <p>Yes, there are options. CamPhone, for iPhone and iPad, detects motion, records a clip and notifies the viewer for free, with ads, without paying a subscription. Pro and Pro Plus are optional subscriptions (the trial lasts 7 days). It isn't the only app of its kind; compare features and limits.</p>
   <h3>How can an old phone record only when there is motion?</h3>
-  <p>With a surveillance app like CamPhone, the old phone compares reduced images and records a clip when it detects motion; when the motion stops, it stops recording and keeps watching. Detection runs on the device itself, sending no images to a server, and it can miss motion or raise false alerts.</p>
+  <p>With a motion-detecting camera app like CamPhone, the old phone compares reduced images and records a clip when it detects motion; when the motion stops, it stops recording and keeps watching. Detection runs on the device itself, sending no images to a server, and it can miss motion or raise false alerts.</p>
   <h3>How do I get a notification when the camera records something?</h3>
   <p>In CamPhone, the viewer phone can alert you when the camera saves a clip if you switch on “Notify me when the camera records” and allow iOS notifications. The alert carries no picture or video, works with the viewer's app closed or in the background, and isn't guaranteed to arrive every time.</p>
   <h3>Can I use an old iPhone as a baby monitor?</h3>
@@ -486,7 +486,7 @@
   <h3>Is there a security camera that uses the iPhone's LiDAR to detect motion?</h3>
   <p>Yes: CamPhone can watch with the LiDAR of an iPhone Pro (12 Pro or later) or an iPad Pro (2020 or later). It detects motion by measuring distances instead of comparing the picture and, when it does, turns on the regular camera, which records the clip. It isn't the only app that uses LiDAR.</p>
   <h3>Can I switch off a security camera when I get home without touching it?</h3>
-  <p>With CamPhone, yes: from the viewer phone you turn surveillance off and on again without touching the camera device, which keeps its app open. The viewer shows the camera's real state, not just the last command you sent, and the camera stays connected so you can switch it on again later.</p>
+  <p>With CamPhone, yes: from the viewer phone you turn motion watch off and on again without touching the camera device, which keeps its app open. The viewer shows the camera's real state, not just the last command you sent, and the camera stays connected so you can switch it on again later.</p>
   <h3>Does a security camera app work with the screen off on an iPhone?</h3>
   <p>No. iOS doesn't allow using the camera in the background, so the iPhone or iPad doing the watching must be plugged in with the app open and the screen on. CamPhone keeps the screen on and only dims the brightness after a few seconds without a touch.</p>
   <h3>What happens if the network doesn't let two phones connect directly?</h3>
@@ -500,15 +500,15 @@
 
   <h2 id="faq">Frequently asked questions</h2>
   <h3>How do I use an old phone as a security camera?</h3>
-  <p>Install CamPhone on the old phone and choose “Camera”: it shows a 10-character code. On your own phone choose “Viewer” and type the code. The old phone must be plugged in with the app open in front; from the viewer you watch it live and manage surveillance.</p>
+  <p>Install CamPhone on the old phone and choose “Use this phone as the camera”: it shows a 10-character code. On your own phone choose “Use this phone as the viewer” and type the code. The old phone must be plugged in with the app open in front; from the viewer you watch it live and manage motion watch.</p>
   <h3>Is there a motion-detection camera app without a subscription?</h3>
   <p>CamPhone detects motion, records clips and notifies the viewer for free, with ads. Pro (€1.99 a month or €14.99 a year) removes the ads on the home screen and in the viewer, and Pro Plus (€6.99 a month or €56 a year) adds on-device AI analysis; both are optional subscriptions with a 7-day free trial. We don't claim it's the only one: compare before choosing.</p>
   <h3>Does the camera record on its own when it detects motion?</h3>
-  <p>Yes. With surveillance on, the camera records a clip when it detects motion and stops when the motion stops; then it keeps watching. Clips are saved on the camera's device, never on the viewer or in a cloud. Detection and automatic recording have been tested on a real iPhone.</p>
+  <p>Yes. With motion watch on, the camera records a clip when it detects motion and stops when the motion stops; then it keeps watching. Clips are saved on the camera's device, never on the viewer or in a cloud. Detection and automatic recording have been tested on a real iPhone.</p>
   <h3>Do I get a notification on my phone when motion is detected?</h3>
   <p>Yes, if you switch it on: on the viewer, the “Notify me when the camera records” switch (off by default) plus iOS permission. You get one alert per saved clip, even with the viewer's app closed, at most one every 30 s; no picture or video. It has been checked on a real iPhone with the app in the background. It depends on iOS and your connection.</p>
-  <h3>Can I turn surveillance off when I get home without touching the camera phone?</h3>
-  <p>Yes. From the viewer you turn surveillance off and on again when you leave. The camera's app doesn't close: it stays open and connected. The viewer shows the camera's real state, not the last command sent. You can also turn it off on the camera itself.</p>
+  <h3>Can I turn motion watch off when I get home without touching the camera phone?</h3>
+  <p>Yes. From the viewer you turn motion watch off and on again when you leave. The camera's app doesn't close: it stays open and connected. The viewer shows the camera's real state, not the last command sent. You can also turn it off on the camera itself.</p>
   <h3>Does it work with the app closed or the screen off?</h3>
   <p>No. iOS doesn't allow using the camera in the background, so the iPhone or iPad acting as the camera must be plugged in with CamPhone open in front. Its screen never turns off: the brightness dims after a few seconds without a touch.</p>
   <h3>Do I need an account or sign-up?</h3>
@@ -518,7 +518,7 @@
   <h3>Does it work without Wi-Fi, on mobile data (4G/5G)?</h3>
   <p>Yes. CamPhone works on Wi-Fi and on mobile data (4G and 5G), so the camera can sit somewhere without Wi-Fi if the phone has a SIM with data. Both devices need internet, but not the same Wi-Fi. On mobile data the video uses your plan's data; the “Low” quality saves data. Video goes directly between the two; if your network prevents that, a Cloudflare relay server forwards the already-encrypted packets without being able to see them (in a test with the camera on 5G and the viewer on Wi-Fi, the video went through the relay).</p>
   <h3>Does it drain the battery? Must it stay plugged in?</h3>
-  <p>With surveillance on, the device's camera is on all the time (the microphone only while recording or watching live), so it should be plugged in. With surveillance off, the sensor stays closed until you watch live or record.</p>
+  <p>With motion watch on, the device's camera is on all the time (the microphone only while recording or watching live), so it should be plugged in. With motion watch off, the sensor stays closed until you watch live or record.</p>
   <h3>Can it be a baby monitor or a pet cam?</h3>
   <p>Yes, that's a common use: leave the old device in the room and watch it live, with sound, from the viewer. It detects motion, not sound or crying, and it doesn't replace supervision by a person.</p>
   <h3>Does it detect people or only motion?</h3>
