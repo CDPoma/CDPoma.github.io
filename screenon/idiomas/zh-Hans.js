@@ -69,7 +69,7 @@
   "pr.h2": "画面、触控与配对",
   "pr.p2": "虚拟显示器的视频、触控、鼠标和键盘，通过你的本地网络直接从电脑传到另一块屏幕，每次连接都使用新的密钥进行端到端加密。这些内容都不会发送到互联网，也不会发送给我们。为了互相找到对方，设备会在本地网络中公布自己的名称和一个随机标识符。每台已配对设备的密钥保存在你系统的安全存储中，“忘记”会将其删除。",
   "pr.h3": "广告（Google AdMob）",
-  "pr.p3": "在未使用 Pro 的 iPhone、iPad 和 Android 上，ScreenOn 会显示 Google AdMob 广告：每次连接开始时以及每 30 分钟显示一次激励广告，并在打开应用时显示开屏广告。连接前的界面（电脑列表、配对、设置和帮助）还会显示 Google AdMob 横幅广告；连接后横幅消失，会话期间只显示画面。在请求广告之前，如果你所在地区的法律有要求，应用会显示 Google 的同意表单（UMP），在 iPhone 和 iPad 上还会请求系统的跟踪权限；你的选择决定你看到哪些广告。Google 按照其自身的隐私政策处理其收集的数据。AdMob 可能通过聚合平台合作伙伴和广告主（包括 Unity Ads、Liftoff、Meta Audience Network、Mintegral 和 Moloco）投放广告，它们可能处理广告标识符（在 iPhone 和 iPad 上仅在你允许时）、IP 地址、设备型号和广告互动数据，各自遵循其自身的隐私政策。使用 ScreenOn Pro 时没有广告，在 Mac 和 Windows 上应用本身不显示广告。如果无法显示广告（没有网络或没有同意），就不会向屏幕发送画面：你可以重试、升级 Pro 或重新检查你的同意设置。",
+  "pr.p3": "在未使用 Pro 的 iPhone、iPad 和 Android 上，ScreenOn 会显示 Google AdMob 广告：每次连接开始时以及每 30 分钟显示一次激励广告，并在打开应用时显示开屏广告。连接前的界面（电脑列表、二维码扫描和断开连接后的界面）还会显示 Google AdMob 横幅广告；连接后横幅消失，会话期间只显示画面。在请求广告之前，如果你所在地区的法律有要求，应用会显示 Google 的同意表单（UMP），在 iPhone 和 iPad 上还会请求系统的跟踪权限；你的选择决定你看到哪些广告。Google 按照其自身的隐私政策处理其收集的数据。AdMob 可能通过聚合平台合作伙伴和广告主（包括 Unity Ads、Liftoff、Meta Audience Network、Mintegral 和 Moloco）投放广告，它们可能处理广告标识符（在 iPhone 和 iPad 上仅在你允许时）、IP 地址、设备型号和广告互动数据，各自遵循其自身的隐私政策。使用 ScreenOn Pro 时没有广告，在 Mac 和 Windows 上应用本身不显示广告。如果无法显示广告（没有网络或没有同意），就不会向屏幕发送画面：你可以重试、升级 Pro 或重新检查你的同意设置。",
   "pr.h4": "Pro 订阅（RevenueCat）",
   "pr.p4": "ScreenOn Pro 是由你系统的应用商店收费的订阅。为了判断你是否拥有 Pro，应用使用 RevenueCat，它会收到本次安装的匿名标识符和你的购买状态。ScreenOn 不会收到你的银行卡或支付信息。拥有 Pro 后，无需联网也能使用 ScreenOn。",
   "pr.h5": "使用统计（Firebase 与 Google Analytics）",
