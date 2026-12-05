@@ -188,3 +188,6 @@ vungle.com, 6b11f814773d8c98a711db75, DIRECT, c107d686becd2d77
 pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
 # Magnite (Rubicon) - Open Bidding (correo de Magnite, en revisión)
 rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
+
+# InMobi - Open Bidding (publisher.inmobi.com, app-ads.txt «Only InMobi», 05/12/2026)
+inmobi.com, c6ae2e20060d45c4822f7648d727d35f, DIRECT, 83e75a7ae333ca9d
