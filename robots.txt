@@ -7,6 +7,8 @@ Allow: /simos/
 Allow: /3dplanthealth/
 # ScreenOn: web, privacidad y soporte en /screenon/ (e/ y d/ son destinos de QR y llevan noindex; las páginas indexables, en el sitemap de la raíz).
 Allow: /screenon/
+# Dashcam: web, privacidad, soporte y llms.txt en /dashcam/ (todo permitido por Allow: /; sus páginas, en el sitemap de la raíz).
+Allow: /dashcam/
 
 Sitemap: https://cdpoma.github.io/sitemap.xml
 Sitemap: https://cdpoma.github.io/camphone/sitemap.xml
