@@ -191,3 +191,6 @@ rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
 
 # InMobi - Open Bidding (publisher.inmobi.com, app-ads.txt «Only InMobi», 05/12/2026)
 inmobi.com, c6ae2e20060d45c4822f7648d727d35f, DIRECT, 83e75a7ae333ca9d
+
+# Meta Audience Network (05/12/2026, ID de empresa del Gestor de monetización)
+facebook.com, 1757148719167095, DIRECT, c3e20eee3f780d68
