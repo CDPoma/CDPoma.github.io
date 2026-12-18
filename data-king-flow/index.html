@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Axpert King Flow Monitor: inversor solar por Bluetooth y WiFi</title>
+<meta name="description" content="App no oficial para ver tu inversor Axpert, MPP Solar, EASUN y compatibles por Bluetooth o WiFi, y en remoto con un móvil viejo como estación.">
+<link rel="canonical" href="https://cdpoma.github.io/data-king-flow/">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/data-king-flow/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/data-king-flow/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/data-king-flow/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6806656771">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Axpert King Flow Monitor">
+<meta property="og:url" content="https://cdpoma.github.io/data-king-flow/">
+<meta property="og:title" content="Axpert King Flow Monitor: inversor solar por Bluetooth y WiFi">
+<meta property="og:description" content="App no oficial para ver tu inversor Axpert, MPP Solar, EASUN y compatibles por Bluetooth o WiFi, y en remoto con un móvil viejo como estación.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://cdpoma.github.io/data-king-flow/og-es.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Axpert King Flow Monitor: datos en directo de un inversor solar en un iPhone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Axpert King Flow Monitor: inversor solar por Bluetooth y WiFi">
+<meta name="twitter:description" content="App no oficial para ver tu inversor Axpert, MPP Solar, EASUN y compatibles por Bluetooth o WiFi, y en remoto con un móvil viejo como estación.">
+<meta name="twitter:image" content="https://cdpoma.github.io/data-king-flow/og-es.jpg">
+<meta name="twitter:image:alt" content="Axpert King Flow Monitor: datos en directo de un inversor solar en un iPhone">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/data-king-flow/#pagina",
+      "url": "https://cdpoma.github.io/data-king-flow/",
+      "name": "Axpert King Flow Monitor: inversor solar por Bluetooth y WiFi",
+      "description": "App no oficial para ver tu inversor Axpert, MPP Solar, EASUN y compatibles por Bluetooth o WiFi, y en remoto con un móvil viejo como estación.",
+      "inLanguage": "es",
+      "dateModified": "2026-12-17",
+      "about": {
+        "@id": "https://cdpoma.github.io/data-king-flow/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/data-king-flow/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/data-king-flow/og-es.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/data-king-flow/soporte.html",
+        "https://cdpoma.github.io/data-king-flow/soporte.html#privacidad",
+        "https://apps.apple.com/app/id6806656771",
+        "https://play.google.com/store/apps/details?id=com.datakingflow.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/data-king-flow/#app",
+      "name": "Axpert King Flow Monitor",
+      "url": "https://cdpoma.github.io/data-king-flow/",
+      "image": "https://cdpoma.github.io/data-king-flow/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/data-king-flow/img/data-king-flow-es-1.webp",
+        "https://cdpoma.github.io/data-king-flow/img/data-king-flow-es-2.webp",
+        "https://cdpoma.github.io/data-king-flow/img/data-king-flow-es-3.webp",
+        "https://cdpoma.github.io/data-king-flow/img/data-king-flow-es-4.webp",
+        "https://cdpoma.github.io/data-king-flow/img/data-king-flow-es-5.webp",
+        "https://cdpoma.github.io/data-king-flow/img/data-king-flow-es-6.webp"
+      ],
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Monitor de inversor solar",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "softwareRequirements": "iOS / iPadOS 15.0 o posterior, o Android 7.0 o posterior; Bluetooth Low Energy o WiFi de casa; un inversor o regulador compatible",
+      "softwareVersion": "1.2.9",
+      "inLanguage": [
+        "es",
+        "es-419",
+        "en",
+        "pt-BR",
+        "de",
+        "fr",
+        "it"
+      ],
+      "dateModified": "2026-12-17",
+      "description": "Axpert King Flow Monitor es una app para iPhone, iPad y Android que se conecta a tu inversor solar o a tu regulador de carga y enseña en directo cuatro fichas: generación solar, estado del pack de baterías, consumo de la vivienda y red o generador. Un diagrama animado dibuja hacia dónde va la energía en cada momento. Se conecta por Bluetooth Low Energy (con el Bluetooth de fábrica del inversor o con un adaptador Bluetooth serie tipo HM-10 o JDY) o por WiFi, a través de una pasarela serie-WiFi (Elfin EW11, eBox de EPEVER o similar) o de un Victron GX en tu red local. Es de solo lectura: pregunta datos y nunca envía ajustes al aparato. Con dos móviles puedes verlo todo desde cualquier sitio: el móvil que se queda junto al inversor hace de estación y el que llevas encima hace de monitor remoto con un código de 6 caracteres. No hace falta cuenta ni registro. Es una app independiente y no oficial: no está hecha, patrocinada ni avalada por ningún fabricante, y las marcas citadas pertenecen a sus propietarios.",
+      "keywords": "monitor inversor solar, app Axpert, Axpert King Bluetooth, Inverter King, MPP Solar app, EASUN, PowMr, Voltronic PI30, inversor híbrido, ver inversor solar en remoto, monitorizar placas solares sin WiFi, batería solar, Renogy, EPEVER, SRNE, Victron",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Propietarios de instalaciones solares con inversor híbrido o regulador de carga (vivienda, finca, autocaravana, barco)"
+      },
+      "featureList": [
+        "Generación solar: vatios en directo, voltaje y corriente de las placas, hora de inicio y fin del sol y horas de sol del día; con tu ubicación aproximada, las horas de sol directo que se esperan hoy (Apple Weather).",
+        "Batería: porcentaje, voltaje, corriente y potencia de carga o descarga, máximos del día, amperios-hora que quedan y autonomía en horas con el consumo de ahora. El porcentaje lo calcula la app contando los amperios-hora que entran y salen.",
+        "Consumo de la vivienda: vatios, carga del inversor, voltaje y frecuencia de salida y temperatura del inversor.",
+        "Red o generador: voltaje, corriente y frecuencia de entrada y el diésel que queda en el depósito, estimado por el tiempo de funcionamiento.",
+        "Conexión: por Bluetooth o por WiFi (pasarela serie-WiFi o Victron GX); se vuelve a enganchar sola si se corta, hasta que pulsas Desconectar.",
+        "Estación y monitor remoto: un móvil junto al inversor publica los datos y otro los ve desde cualquier sitio con un código de 6 caracteres, también el histórico.",
+        "Historial y diagrama de flujo: gráficas por día, semana, mes y año y el diagrama animado de la energía; se abren siempre con Pro o, sin Pro, tras ver un anuncio con recompensa cada vez. El histórico se guarda en el móvil con Pro o sin él.",
+        "Ahorro: con el precio de la luz y la moneda (€, $ o £) que pones en Ajustes, la ficha solar desplegada calcula cuánto te ahorra el sol; se abre con Pro o, sin Pro, tras un anuncio con recompensa.",
+        "Skins: cambian colores, letras, formas e iconos; los datos son los mismos."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Axpert King Flow Monitor (gratis con anuncios)",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Fichas en directo, Bluetooth y WiFi, estación y remoto; con anuncios.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro mensual",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "Quita todos los anuncios menos el de la pantalla de estación y abre siempre gráficas y diagrama de flujo. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro anual",
+          "price": "14.99",
+          "priceCurrency": "EUR",
+          "description": "Lo mismo que el mensual, pagado por año. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "14.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Skin",
+          "price": "0.49",
+          "priceCurrency": "EUR",
+          "description": "Una skin (aspecto de la app), compra suelta. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pack de 3 skins a elegir",
+          "price": "0.99",
+          "priceCurrency": "EUR",
+          "description": "Tres skins a elegir, compra suelta. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6806656771",
+        "https://play.google.com/store/apps/details?id=com.datakingflow.app"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6806656771",
+        "https://play.google.com/store/apps/details?id=com.datakingflow.app"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/data-king-flow/soporte.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/data-king-flow/#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/data-king-flow/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo veo mi inversor Axpert y su batería en remoto si el inversor no tiene WiFi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con dos móviles y la app en los dos. Deja un móvil viejo junto al inversor, enchufado y con internet, conéctalo al inversor por Bluetooth y elige «Este móvil será la ESTACIÓN». En tu móvil de siempre elige «Este móvil será el MONITOR REMOTO» y escribe el código de 6 caracteres que sale en la estación. La estación lee el inversor y publica los datos y el histórico; tú los ves desde cualquier sitio. No necesitas la tarjeta WiFi del inversor ni ninguna cuenta. No cuesta dinero: sin Pro, para hacer de un móvil la estación o el remoto hay que ver un anuncio con recompensa, y la pantalla de estación lleva un anuncio también con Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Con qué inversores es compatible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con los Voltronic y compatibles (Axpert, Axpert King, Inverter King, MPP Solar, EASUN, PowMr, Must, Effekta, Infini-Solar, Sorotec Revo) en sus protocolos PI30, PI30 MAX, REVO, PI16, PI17 y PI18, y con el Bluetooth de fábrica del Axpert King. Además lee reguladores y equipos de Renogy, SRNE, EPEVER, Lumiax, Victron (por Bluetooth o con un GX por WiFi), Bluetti y Anker SOLIX. Probado con aparato real solo el Axpert King con Bluetooth de fábrica; el resto está escrito con documentación y tramas publicadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La app cambia ajustes del inversor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es de solo lectura: solo manda consultas de datos (QPIGS y similares en los Voltronic, lecturas Modbus 0x03/0x04 en el resto) y nunca escribe ajustes. Para cambiar la configuración usa la pantalla del inversor o la herramienta de su fabricante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué el porcentaje de batería no coincide con el del inversor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El del inversor sale de una fórmula de voltaje y en baterías de litio se equivoca mucho (puede marcar 0 % con la batería a media carga). La app cuenta los amperios-hora que entran y salen y aprende la curva de tu batería. Para que acierte, pon en Ajustes la capacidad real de tu banco: la suma de los amperios-hora de las baterías conectadas en paralelo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito la tarjeta WiFi del fabricante o una cuenta en su nube?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La app habla directamente con el aparato por Bluetooth o por tu red local, sin servidores del fabricante. Al revés: no sabe leer esas tarjetas WiFi propias. Por WiFi entra con una pasarela serie-WiFi conectada al puerto del inversor o con un Victron GX."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es gratis? ¿Qué quita Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La app es gratis con anuncios: un banner abajo, un anuncio al abrir (1 de cada 4 aperturas) y anuncios con recompensa que tú eliges ver para abrir las gráficas o el diagrama de flujo, para enlazar la estación o el remoto y tras enlazar a mano por Bluetooth. Pro (en España 1,99 €/mes o 14,99 €/año) quita todos los anuncios menos el de la pantalla de estación y deja siempre abiertas las gráficas y el diagrama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo conecto mi inversor por WiFi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con una pasarela serie-WiFi (por ejemplo una Elfin EW11) en el puerto RS232 o RS485 del inversor, configurada a su velocidad (2400 o 9600 baudios en los Voltronic, 9600 en Renogy, SRNE y Lumiax, 115200 en EPEVER). En la app pulsa Inversor, elige WiFi y busca en tu red o escribe la IP y el puerto (8899 u 8088). Un Victron GX se lee por Modbus TCP en el puerto 502 tras activar Modbus TCP en el GX. El móvil y la pasarela tienen que estar en la misma WiFi."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#ffc443;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#b45309;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="en.html" hreflang="en" lang="en">English</a>
+  <div class="marca"><img src="icon.png" alt="Axpert King Flow Monitor" width="64" height="64"></div>
+  <h1>Axpert King Flow Monitor: tu inversor solar en el móvil</h1>
+  <p class="sub">Placas, batería, consumo y red o generador en directo, por Bluetooth o por la WiFi de casa, y desde fuera sin WiFi en el inversor.<br><small>Actualizado el <time datetime="2026-12-17">17 de diciembre de 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6806656771"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.datakingflow.app"><img class="play" src="img/google-play-es.png" alt="Disponible en Google Play" width="168" height="65"></a>
+  </div>
+  <p class="nota">Gratis en el App Store (iPhone y iPad) y en Google Play (Android), con anuncios y suscripción Pro opcional. App no oficial: no la hace ni la avala ningún fabricante de inversores.</p>
+  <nav class="enlaces"><a href="#support">Ayuda y soporte</a> · <a href="#privacy">Política de privacidad</a></nav>
+  <nav class="toc" aria-label="En esta página">En esta página: <a href="#resumen">El problema</a> · <a href="#what">Qué es</a> · <a href="#screenshots">Capturas</a> · <a href="#features">Funciones</a> · <a href="#compat">Compatibilidad</a> · <a href="#pricing">Precio</a> · <a href="#platforms">Plataformas</a> · <a href="#privacy">Privacidad</a> · <a href="#support">Soporte</a> · <a href="#no">Qué no hace</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">En resumen</h2>
+  <div class="card"><dl class="resumen">
+    <dt>Qué problema resuelve</dt><dd>Muchos inversores híbridos (Axpert, MPP Solar, EASUN, PowMr y otros Voltronic) solo enseñan sus datos en una pantalla pequeña o en la nube del fabricante, y la tarjeta WiFi propia se compra aparte. Axpert King Flow Monitor lee el inversor directamente y te enseña en el móvil lo que dan las placas, cómo carga o descarga la batería, lo que gasta la casa y lo que entra de la red o del generador.</dd>
+    <dt>Para quién</dt><dd>Para quien tiene una instalación solar con inversor híbrido o regulador de carga, en casa, en una finca, una casa de campo, una autocaravana o un barco, y quiere ver sus datos en directo y desde fuera sin depender de la app del fabricante.</dd>
+    <dt>Qué la diferencia</dt><dd>Habla con el aparato sin servidores del fabricante: por Bluetooth o por la WiFi de casa (con una pasarela serie-WiFi o un Victron GX). Y para verlo en remoto sin WiFi en el inversor basta un móvil viejo junto a él como estación: lo lee por Bluetooth y lo envía a tu móvil de siempre. La estación y el remoto no cuestan dinero.</dd>
+  </dl></div>
+
+  <h2 id="what">Qué es Axpert King Flow Monitor</h2>
+  <div class="card">
+    <p>Axpert King Flow Monitor es una app para iPhone, iPad y Android que se conecta a tu inversor solar o a tu regulador de carga y enseña en directo cuatro fichas: generación solar, estado del pack de baterías, consumo de la vivienda y red o generador. Un diagrama animado dibuja hacia dónde va la energía en cada momento.</p>
+    <p>Se conecta por Bluetooth Low Energy (con el Bluetooth de fábrica del inversor o con un adaptador Bluetooth serie tipo HM-10 o JDY) o por WiFi, a través de una pasarela serie-WiFi (Elfin EW11, eBox de EPEVER o similar) o de un Victron GX en tu red local. Es de solo lectura: pregunta datos y nunca envía ajustes al aparato.</p>
+    <p>Con dos móviles puedes verlo todo desde cualquier sitio: el móvil que se queda junto al inversor hace de estación y el que llevas encima hace de monitor remoto con un código de 6 caracteres. No hace falta cuenta ni registro. Es una app independiente y no oficial: no está hecha, patrocinada ni avalada por ningún fabricante, y las marcas citadas pertenecen a sus propietarios.</p>
+  </div>
+
+  <h2 id="screenshots">Capturas</h2>
+  <div class="capturas">
+    <figure><img src="img/data-king-flow-es-1.webp" alt="Pantalla principal de Axpert King Flow Monitor con 1290 W de generación solar, 450 W de consumo, batería al 90 % y la ficha de red o generador" width="440" height="956" loading="lazy" decoding="async"><figcaption>Las cuatro fichas en directo</figcaption></figure>
+    <figure><img src="img/data-king-flow-es-2.webp" alt="Diagrama animado del flujo de energía entre placas solares, vivienda, batería y red o generador" width="440" height="956" loading="lazy" decoding="async"><figcaption>Flujo de energía (Pro o anuncio)</figcaption></figure>
+    <figure><img src="img/data-king-flow-es-3.webp" alt="Aviso para mirar la instalación desde cualquier sitio: un móvil se queda de estación junto al inversor y otro hace de monitor remoto" width="440" height="956" loading="lazy" decoding="async"><figcaption>Estación y remoto con dos móviles</figcaption></figure>
+    <figure><img src="img/data-king-flow-es-4.webp" alt="Gráfica del día de la generación solar con la potencia, las horas de sol y la energía generada frente a la consumida, con el ahorro en euros" width="440" height="956" loading="lazy" decoding="async"><figcaption>Historial solar y ahorro (Pro o anuncio)</figcaption></figure>
+    <figure><img src="img/data-king-flow-es-5.webp" alt="Gráficas del pack de baterías: voltaje, corriente de carga y descarga, ciclos estimados y amperios-hora cargados y descargados" width="440" height="956" loading="lazy" decoding="async"><figcaption>Historial de la batería (Pro o anuncio)</figcaption></figure>
+    <figure><img src="img/data-king-flow-es-6.webp" alt="Ventana para conectar por WiFi: buscar en la red de casa un Victron GX o una pasarela serie-WiFi, o escribir su IP y su puerto" width="440" height="956" loading="lazy" decoding="async"><figcaption>Conexión por WiFi</figcaption></figure>
+  </div>
+
+  <h2 id="features">Lo que consigues</h2>
+  <ul>
+    <li><strong>Generación solar:</strong> vatios en directo, voltaje y corriente de las placas, hora de inicio y fin del sol y horas de sol del día; con tu ubicación aproximada, las horas de sol directo que se esperan hoy (Apple Weather).</li>
+    <li><strong>Batería:</strong> porcentaje, voltaje, corriente y potencia de carga o descarga, máximos del día, amperios-hora que quedan y autonomía en horas con el consumo de ahora. El porcentaje lo calcula la app contando los amperios-hora que entran y salen.</li>
+    <li><strong>Consumo de la vivienda:</strong> vatios, carga del inversor, voltaje y frecuencia de salida y temperatura del inversor.</li>
+    <li><strong>Red o generador:</strong> voltaje, corriente y frecuencia de entrada y el diésel que queda en el depósito, estimado por el tiempo de funcionamiento.</li>
+    <li><strong>Conexión:</strong> por Bluetooth o por WiFi (pasarela serie-WiFi o Victron GX); se vuelve a enganchar sola si se corta, hasta que pulsas Desconectar.</li>
+    <li><strong>Estación y monitor remoto:</strong> un móvil junto al inversor publica los datos y otro los ve desde cualquier sitio con un código de 6 caracteres, también el histórico.</li>
+    <li><strong>Historial y diagrama de flujo:</strong> gráficas por día, semana, mes y año y el diagrama animado de la energía; se abren siempre con Pro o, sin Pro, tras ver un anuncio con recompensa cada vez. El histórico se guarda en el móvil con Pro o sin él.</li>
+    <li><strong>Ahorro:</strong> con el precio de la luz y la moneda (€, $ o £) que pones en Ajustes, la ficha solar desplegada calcula cuánto te ahorra el sol; se abre con Pro o, sin Pro, tras un anuncio con recompensa.</li>
+    <li><strong>Skins:</strong> cambian colores, letras, formas e iconos; los datos son los mismos.</li>
+  </ul>
+
+  <h2 id="compat">Inversores y reguladores compatibles</h2>
+  <p>Esto es todo lo que el código de la versión 1.2.9 sabe leer, agrupado por familia de protocolo. Probado con un aparato real: el Axpert King / Inverter King con su Bluetooth de fábrica. Lo demás está escrito con la documentación del fabricante y con tramas publicadas por otros proyectos, sin un aparato propio para probarlo: puede fallar con tu modelo, y si es así nos lo puedes contar.</p>
+  <div class="compat">
+    <div><h3>Voltronic con Bluetooth de fábrica</h3><ul><li>Axpert King / Inverter King con Bluetooth integrado</li><li>Conexión: Bluetooth, sin adaptador</li><li>Probado con aparato real</li></ul></div>
+    <div><h3>Voltronic PI30 (Axpert y compatibles)</h3><ul><li>Axpert, Axpert King, Inverter King</li><li>MPP Solar PIP y PIP-MS</li><li>EASUN, PowMr, Must, Effekta, Infini en modo PI30 y otros Axpert-compatibles</li><li>Conexión: adaptador Bluetooth serie (HM-10, JDY-08/31, CC41-A, AT-09, Nordic UART, Microchip RN487x) o pasarela serie-WiFi</li><li>Protocolo original de la app; con adaptador, según el modelo</li></ul></div>
+    <div><h3>Voltronic PI30 MAX (dos MPPT)</h3><ul><li>Axpert King / Axpert Max de 48 V con dos entradas solares (suma PV1 + PV2)</li><li>Conexión: adaptador Bluetooth serie o pasarela serie-WiFi</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Voltronic PI30 REVO</h3><ul><li>Sorotec Revo y compatibles</li><li>Conexión: adaptador Bluetooth serie o pasarela serie-WiFi</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Voltronic PI16 / PI15</h3><ul><li>Serie «Sunny» (PV3K y similares)</li><li>Conexión: adaptador Bluetooth serie o pasarela serie-WiFi</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Voltronic PI17</h3><ul><li>Infini-Solar trifásicos de 10-15 kW, WP LV/TWIN y algunos monofásicos de 5 kW (se muestra una fase y las potencias totales)</li><li>Conexión: adaptador Bluetooth serie o pasarela serie-WiFi</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Voltronic PI18</h3><ul><li>Infini-Solar V, LV/LVX, EASUN SV y los MPP Solar/Voltronic híbridos monofásicos nuevos</li><li>Conexión: adaptador Bluetooth serie o pasarela serie-WiFi</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Renogy y SRNE ML (reguladores)</h3><ul><li>Renogy Rover, Rover Li/Elite, Wanderer, Adventurer y cargadores DC-DC DCC30S/DCC50S con módulo BT-1 o BT-2</li><li>SRNE ML24/ML48 y Rich Solar</li><li>Conexión: Bluetooth o pasarela serie-WiFi (RS232/RS485)</li><li>Sin probar con aparato propio (tramas reales publicadas)</li></ul></div>
+    <div><h3>Renogy RIV (inversores-cargadores)</h3><ul><li>RIV4835CSH1S, Rego RIV1230 y similares con módulo BT-2</li><li>Conexión: Bluetooth o pasarela serie-WiFi (RS485)</li><li>Sin probar con aparato propio (tramas reales publicadas)</li></ul></div>
+    <div><h3>EPEVER / EPsolar (reguladores)</h3><ul><li>Tracer AN/BN/DN/CN, XTRA y Tracer-A con el Bluetooth «HN_» integrado</li><li>Conexión: Bluetooth o pasarela serie-WiFi (eBox-WIFI-01 por el puerto 8088)</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>SRNE híbridos</h3><ul><li>SRNE HF / ASF / ASP y marcas blancas como Eco-Worthy, con el módulo Bluetooth de SRNE</li><li>Conexión: Bluetooth o pasarela serie-WiFi (RS485)</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Lumiax (reguladores MPPT)</h3><ul><li>Series Magic / MT / DC, también vendidas como Volt Polska y otras marcas</li><li>Conexión: Bluetooth o pasarela serie-WiFi (RS485)</li><li>Sin probar con aparato propio (tramas reales publicadas)</li></ul></div>
+    <div><h3>Victron por Bluetooth (Instant Readout)</h3><ul><li>Cargadores solares, monitores de batería (BMV, SmartShunt), inversores, Inverter RS, Multi RS, VE.Bus, DC-DC, Orion XS y Lynx Smart BMS</li><li>Conexión: escucha los anuncios Bluetooth cifrados; hace falta la clave de cifrado de VictronConnect</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Victron GX por WiFi (Modbus TCP)</h3><ul><li>Cerbo GX, Ekrano GX, Venus GX o Raspberry con Venus OS, con MultiPlus, Quattro o EasySolar</li><li>Conexión: WiFi de casa, puerto 502; hay que activar Modbus TCP en el GX</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Bluetti (protocolo sin cifrar)</h3><ul><li>EB3A, AC200M, AC300, AC500, EP500/EP500P</li><li>No: los cifrados («BLUETTE…») ni los nuevos (AC180, AC60, AC2A, EP600)</li><li>Conexión: Bluetooth</li><li>Sin probar con aparato real</li></ul></div>
+    <div><h3>Anker SOLIX</h3><ul><li>F1200 / 757 PowerHouse (sin cifrar)</li><li>No: los modelos nuevos cifrados (F2600, F3800, serie C)</li><li>Conexión: Bluetooth</li><li>Sin probar con aparato propio (paquetes reales publicados)</li></ul></div>
+  </div>
+  <p class="nota">App no oficial: es compatible con esos equipos, pero no está hecha, patrocinada ni avalada por sus fabricantes, y las marcas pertenecen a sus propietarios. No lee la tarjeta o el módulo WiFi propio de cada marca (Axpert, Deye, Sunsynk, Huawei, GoodWe…): por WiFi solo entra con una pasarela serie-WiFi o con un Victron GX. No todos los modelos están probados.</p>
+
+  <h2 id="pricing">Gratis y Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Gratis (con anuncios)</th><th scope="col">Pro (suscripción)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Fichas en directo, conexión por Bluetooth o WiFi, idioma</th><td>Sí</td><td>Sí</td></tr>
+      <tr><th scope="row">Estación y monitor remoto</th><td>Sí; para hacer de un móvil la estación o el remoto hay que ver un anuncio con recompensa</td><td>Sí, sin anuncio para enlazar</td></tr>
+      <tr><th scope="row">Gráficas de historial, ahorro y diagrama de flujo</th><td>Tras ver un anuncio con recompensa, cada vez</td><td>Siempre abiertos</td></tr>
+      <tr><th scope="row">Banner abajo (modo normal y remoto)</th><td>Sí</td><td>No</td></tr>
+      <tr><th scope="row">Anuncio al abrir la app</th><td>1 de cada 4 aperturas, nunca la primera ni con la estación puesta</td><td>No</td></tr>
+      <tr><th scope="row">Anuncio de la pantalla de estación</th><td>Sí</td><td>Sí: es el único anuncio que se ve con Pro</td></tr>
+      <tr><th scope="row">Precio en España</th><td>0 €</td><td>1,99 €/mes o 14,99 €/año</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Pro quita todos los anuncios menos el de la pantalla del modo estación, que se queda también con Pro. Sin Pro, al enlazar a mano un inversor por Bluetooth (botón «Enlazar y ver anuncio») también sale un anuncio con recompensa; las reconexiones automáticas no lo piden.</p>
+  <p>La suscripción se renueva sola salvo que la canceles al menos 24 horas antes de que acabe el periodo, y se gestiona en tu cuenta de Apple o de Google Play. Quien tiene derecho según la tienda puede empezar con 7 días gratis. Precios de España; en otros países, el precio local que enseñe la tienda.</p>
+  <p>Skins: compras sueltas, no suscripción (en España, 0,49 € cada skin o 0,99 € el pack de 3 a elegir); se recuperan con «Restaurar compras».</p>
+
+  <h2 id="platforms">Plataformas y requisitos</h2>
+  <ul>
+    <li><strong>iPhone y iPad:</strong> iOS / iPadOS 15.0 o posterior, App Store.</li>
+    <li><strong>Android:</strong> Android 7.0 o posterior, Google Play.</li>
+    <li><strong>Conexión:</strong> Bluetooth Low Energy para leer el inversor; WiFi de casa para la pasarela serie-WiFi o el Victron GX; internet solo para la estación y el remoto, las horas de sol previstas, los anuncios y las compras.</li>
+    <li><strong>Idiomas de la app:</strong> español de España y de Latinoamérica, inglés, portugués de Brasil, alemán, francés e italiano.</li>
+  </ul>
+
+  <h2 id="privacy">Privacidad</h2>
+  <p>No hay cuenta ni registro. Las lecturas del inversor y su histórico se guardan solo en tu móvil; salen de él únicamente si activas la estación, y entonces viajan a Google Firebase bajo un código aleatorio de 6 caracteres, sin tu nombre, correo ni ubicación. Google AdMob sirve los anuncios (sin Pro, y con Pro solo en la pantalla de estación) tras el formulario de consentimiento de Google y, en iPhone y iPad, el aviso de seguimiento de Apple. RevenueCat comprueba las compras y Firebase Analytics cuenta el uso solo si el consentimiento lo permite. La ubicación aproximada solo se pide si tocas la línea de horas de sol. Esta página no usa cookies ni rastreo. Todo el detalle, en la <a href="soporte.html#privacidad">política de privacidad</a>.</p>
+
+  <h2 id="support">Soporte</h2>
+  <p>¿Un inversor que no conecta, una marca que te gustaría que leyera o dudas con la estación? Cuéntanos el modelo y cómo lo conectas. Guía de uso y preguntas técnicas en la <a href="soporte.html">página de soporte</a>. Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">Qué no hace Axpert King Flow Monitor</h2>
+  <ul>
+    <li>No cambia ningún ajuste del inversor: es de solo lectura y solo envía consultas de datos.</li>
+    <li>No es una app oficial de Axpert, Voltronic, MPP Solar, EASUN, PowMr, Victron, Renogy ni de ningún otro fabricante.</li>
+    <li>No lee la tarjeta o el módulo WiFi propio de cada marca ni su nube: por WiFi necesita una pasarela serie-WiFi o un Victron GX.</li>
+    <li>No todos los modelos están probados con un aparato real: solo el Axpert King / Inverter King con su Bluetooth de fábrica.</li>
+    <li>No lee directamente el BMS de la batería: el porcentaje y los datos de batería salen del inversor o del regulador, con el porcentaje calculado por la app.</li>
+    <li>No graba historial mientras el móvil no está conectado al inversor: para tenerlo sin huecos, usa la estación.</li>
+  </ul>
+
+  <h2 id="faq">Preguntas frecuentes</h2>
+  <details><summary>¿Cómo veo mi inversor Axpert y su batería en remoto si el inversor no tiene WiFi?</summary><p>Con dos móviles y la app en los dos. Deja un móvil viejo junto al inversor, enchufado y con internet, conéctalo al inversor por Bluetooth y elige «Este móvil será la ESTACIÓN». En tu móvil de siempre elige «Este móvil será el MONITOR REMOTO» y escribe el código de 6 caracteres que sale en la estación. La estación lee el inversor y publica los datos y el histórico; tú los ves desde cualquier sitio. No necesitas la tarjeta WiFi del inversor ni ninguna cuenta. No cuesta dinero: sin Pro, para hacer de un móvil la estación o el remoto hay que ver un anuncio con recompensa, y la pantalla de estación lleva un anuncio también con Pro.</p></details>
+  <details><summary>¿Con qué inversores es compatible?</summary><p>Con los Voltronic y compatibles (Axpert, Axpert King, Inverter King, MPP Solar, EASUN, PowMr, Must, Effekta, Infini-Solar, Sorotec Revo) en sus protocolos PI30, PI30 MAX, REVO, PI16, PI17 y PI18, y con el Bluetooth de fábrica del Axpert King. Además lee reguladores y equipos de Renogy, SRNE, EPEVER, Lumiax, Victron (por Bluetooth o con un GX por WiFi), Bluetti y Anker SOLIX. Probado con aparato real solo el Axpert King con Bluetooth de fábrica; el resto está escrito con documentación y tramas publicadas.</p></details>
+  <details><summary>¿La app cambia ajustes del inversor?</summary><p>No. Es de solo lectura: solo manda consultas de datos (QPIGS y similares en los Voltronic, lecturas Modbus 0x03/0x04 en el resto) y nunca escribe ajustes. Para cambiar la configuración usa la pantalla del inversor o la herramienta de su fabricante.</p></details>
+  <details><summary>¿Por qué el porcentaje de batería no coincide con el del inversor?</summary><p>El del inversor sale de una fórmula de voltaje y en baterías de litio se equivoca mucho (puede marcar 0 % con la batería a media carga). La app cuenta los amperios-hora que entran y salen y aprende la curva de tu batería. Para que acierte, pon en Ajustes la capacidad real de tu banco: la suma de los amperios-hora de las baterías conectadas en paralelo.</p></details>
+  <details><summary>¿Necesito la tarjeta WiFi del fabricante o una cuenta en su nube?</summary><p>No. La app habla directamente con el aparato por Bluetooth o por tu red local, sin servidores del fabricante. Al revés: no sabe leer esas tarjetas WiFi propias. Por WiFi entra con una pasarela serie-WiFi conectada al puerto del inversor o con un Victron GX.</p></details>
+  <details><summary>¿Es gratis? ¿Qué quita Pro?</summary><p>La app es gratis con anuncios: un banner abajo, un anuncio al abrir (1 de cada 4 aperturas) y anuncios con recompensa que tú eliges ver para abrir las gráficas o el diagrama de flujo, para enlazar la estación o el remoto y tras enlazar a mano por Bluetooth. Pro (en España 1,99 €/mes o 14,99 €/año) quita todos los anuncios menos el de la pantalla de estación y deja siempre abiertas las gráficas y el diagrama.</p></details>
+  <details><summary>¿Cómo conecto mi inversor por WiFi?</summary><p>Con una pasarela serie-WiFi (por ejemplo una Elfin EW11) en el puerto RS232 o RS485 del inversor, configurada a su velocidad (2400 o 9600 baudios en los Voltronic, 9600 en Renogy, SRNE y Lumiax, 115200 en EPEVER). En la app pulsa Inversor, elige WiFi y busca en tu red o escribe la IP y el puerto (8899 u 8088). Un Victron GX se lee por Modbus TCP en el puerto 502 tras activar Modbus TCP en el GX. El móvil y la pasarela tienen que estar en la misma WiFi.</p></details>
+  <details><summary>El Bluetooth me pide un PIN, ¿cuál es?</summary><p>Suele ser 123456 o 000000. Si no es ninguno de los dos, míralo en el manual del inversor o del adaptador.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6806656771"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.datakingflow.app"><img class="play" src="img/google-play-es.png" alt="Disponible en Google Play" width="168" height="65"></a>
+  </div>
+  <div class="foot">Axpert King Flow Monitor 1.2.9 · App independiente y no oficial · Las marcas citadas pertenecen a sus propietarios.<br><a href="soporte.html">Ayuda y soporte</a> · <a href="soporte.html#privacidad">Política de privacidad</a> · <a href="https://cdpoma.github.io/data-king-flow/en.html" hreflang="en">English</a></div>
+</main>
+</body>
+</html>

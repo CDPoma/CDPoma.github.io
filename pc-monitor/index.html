@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PC Monitor: temperatura de CPU y GPU de tu PC en el iPhone</title>
+<meta name="description" content="PC Monitor enseña en tu iPhone o iPad los sensores de tu PC con Windows: temperatura de CPU y GPU, uso, vatios, ventiladores y FPS, en vivo y sin cuenta.">
+<link rel="canonical" href="https://cdpoma.github.io/pc-monitor/">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/pc-monitor/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/pc-monitor/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/pc-monitor/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6831380821">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PC Monitor">
+<meta property="og:url" content="https://cdpoma.github.io/pc-monitor/">
+<meta property="og:title" content="PC Monitor: temperatura de CPU y GPU de tu PC en el iPhone">
+<meta property="og:description" content="PC Monitor enseña en tu iPhone o iPad los sensores de tu PC con Windows: temperatura de CPU y GPU, uso, vatios, ventiladores y FPS, en vivo y sin cuenta.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://cdpoma.github.io/pc-monitor/og-es.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Icono de PC Monitor y dos capturas: el Resumen con el uso y la temperatura de CPU, GPU, RAM y VRAM, y una página de favoritos con el núcleo de la GPU y el uso de la CPU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PC Monitor: temperatura de CPU y GPU de tu PC en el iPhone">
+<meta name="twitter:description" content="PC Monitor enseña en tu iPhone o iPad los sensores de tu PC con Windows: temperatura de CPU y GPU, uso, vatios, ventiladores y FPS, en vivo y sin cuenta.">
+<meta name="twitter:image" content="https://cdpoma.github.io/pc-monitor/og-es.jpg">
+<meta name="twitter:image:alt" content="Icono de PC Monitor y dos capturas: el Resumen con el uso y la temperatura de CPU, GPU, RAM y VRAM, y una página de favoritos con el núcleo de la GPU y el uso de la CPU">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/pc-monitor/#pagina",
+      "url": "https://cdpoma.github.io/pc-monitor/",
+      "name": "PC Monitor: temperatura de CPU y GPU de tu PC en el iPhone",
+      "description": "PC Monitor enseña en tu iPhone o iPad los sensores de tu PC con Windows: temperatura de CPU y GPU, uso, vatios, ventiladores y FPS, en vivo y sin cuenta.",
+      "inLanguage": "es",
+      "dateModified": "2026-12-17",
+      "about": {
+        "@id": "https://cdpoma.github.io/pc-monitor/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/pc-monitor/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/pc-monitor/og-es.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/pc-monitor/soporte.html",
+        "https://cdpoma.github.io/pc-monitor/privacidad.html",
+        "https://apps.apple.com/app/id6831380821"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/pc-monitor/#app",
+      "name": "PC Monitor",
+      "url": "https://cdpoma.github.io/pc-monitor/",
+      "image": "https://cdpoma.github.io/pc-monitor/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-1.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-2.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-3.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-4.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-5.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-6.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-7.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-es-8.webp"
+      ],
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Monitor de hardware del PC para iPhone y iPad",
+      "operatingSystem": "iOS, iPadOS",
+      "softwareRequirements": "iOS o iPadOS 15.5 o posterior; PC con Windows 10 (1809+) u 11 de 64 bits con el agente gratuito «PC Monitor: Sensores en el móvil» de la Microsoft Store; móvil y PC en la misma red local",
+      "softwareVersion": "1.0.5",
+      "inLanguage": [
+        "es",
+        "en",
+        "pt",
+        "de",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "dateModified": "2026-12-17",
+      "description": "PC Monitor es una app para iPhone y iPad que enseña en vivo los sensores de un PC con Windows: temperatura, uso y frecuencia de la CPU, temperatura, uso y vatios de la GPU, RAM y VRAM, consumo, red, discos, ventiladores, voltajes y FPS del juego. Funciona con el agente gratuito «PC Monitor: Sensores en el móvil» de la Microsoft Store, que se queda en la bandeja del sistema, lee los sensores y se los manda al móvil por tu WiFi cada segundo. Se empareja con un QR o con un código de 6 cifras que se confirma en el PC, sin cuenta y sin escribir direcciones IP. El móvil y el PC tienen que estar en la misma red local; si el PC cambia de dirección, la app lo vuelve a encontrar sola. Para verlo fuera de casa, un móvil enchufado junto al PC, con la app abierta, hace de estación, y desde otro móvil ves el PC en remoto con su código de 8 caracteres. Además, en la pestaña Mando manejas la música, el volumen y los atajos de teclado del PC, lo bloqueas y apruebas desde el móvil los permisos que pide Claude Code. Gratis: Resumen, Favoritos, CPU, GPU, Memoria y Sistema, la estación, el remoto y el mando, con anuncios. Doce bloques de sensores se compran sueltos (0,49 € cada uno, o 3 por 1,00 €) o vienen todos con Pro (1,99 €/mes o 14,99 €/año en España), que además quita todos los anuncios menos el banner del móvil que hace de estación.",
+      "keywords": "monitor de PC en el móvil, temperatura CPU iPhone, temperatura GPU en vivo, sensores del PC, FPS en el móvil, HWiNFO, MSI Afterburner, vatios CPU GPU, segunda pantalla gaming, mando del PC",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Jugadores de PC, streamers y usuarios de PC con Windows que quieren vigilar temperaturas, uso, consumo y FPS desde el iPhone o el iPad"
+      },
+      "featureList": [
+        "Resumen en vivo: uso y temperatura de la CPU y la GPU, frecuencia de la CPU, RAM y VRAM, vatios de CPU, GPU y total, la temperatura más alta y la velocidad de la red, refrescados cada segundo.",
+        "CPU, GPU, Memoria y Sistema (gratis): lo básico de cada parte (uso, temperatura, reloj y potencia de la GPU), y en Sistema el tiempo encendido, la batería de los portátiles y el resto de datos de Windows.",
+        "Favoritos: tus propias páginas («Juegos», «Minería»…) con los datos que marques con la estrella, en anillo, círculo, barra o cifra, del tamaño que quieras y con su skin.",
+        "Colores que avisan: cada dato cambia de color al acercarse a su límite (por ejemplo, CPU y GPU a 75 °C aviso y a 85 °C peligro; RAM y VRAM al 85 % y al 95 %).",
+        "Doce bloques de sensores: CPU por núcleo, GPU avanzada, FPS y juego, Temperaturas, Ventiladores, Energía, Placa base, Voltajes, Memoria avanzada, Almacenamiento, Red y Procesos (compra única o con Pro; ver uno con un anuncio, opcional).",
+        "FPS y tiempo de fotograma: los del juego en marcha, con MSI Afterburner y RivaTuner abiertos en el PC (bloque FPS y juego).",
+        "Gestionar programas: en el bloque Procesos, cierra desde el móvil el programa que va lento, con confirmación; los procesos del sistema están protegidos.",
+        "Mando del PC: anterior, reproducir o pausar, siguiente, parar, volumen, silencio y qué está sonando; atajos de teclado en botones (Game Bar, grabar los últimos 30 s, captura, Administrador de tareas, micro de Discord… y los tuyos) y bloquear el PC. Solo con el PC en tu WiFi y si el agente tiene marcado «Permitir control desde el móvil».",
+        "Claude Code desde el móvil: con «Conectar con Claude Code» en la bandeja del agente, las peticiones de permiso de Claude Code llegan al móvil con su detalle para Permitir o Denegar; si no contestas en 90 s, te pregunta en el PC.",
+        "Estación y remoto: un móvil enchufado en casa hace de estación y otro ve el PC desde cualquier sitio con internet, con un código de 8 caracteres (sin el mando).",
+        "Varios PCs: empareja todos los que quieras y cambia entre ellos; la pantalla del móvil no se apaga mientras miras.",
+        "Skins gaming: Neón gratis; Ciberpunk, Arcade, Cómic, Carreras, Terminal y Cabina HUD cambian cómo se ve y se lee el Resumen.",
+        "10 idiomas: español de España y de Latinoamérica, inglés, portugués, alemán, francés, italiano, japonés, coreano y chino."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Gratis",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Resumen, Favoritos, CPU, GPU, Memoria, Sistema, estación, remoto y mando, con anuncios",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Bloque de sensores",
+          "price": "0.49",
+          "priceCurrency": "EUR",
+          "description": "Compra única: una de las 12 pestañas de sensores",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Elige 3 bloques",
+          "price": "1.00",
+          "priceCurrency": "EUR",
+          "description": "Compra única: tres bloques a elegir",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro mensual",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "Los 12 bloques y sin anuncios salvo el banner del modo estación; 7 días gratis si no has usado la prueba",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro anual",
+          "price": "14.99",
+          "priceCurrency": "EUR",
+          "description": "Los 12 bloques y sin anuncios salvo el banner del modo estación; 7 días gratis si no has usado la prueba",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "14.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6831380821"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6831380821"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/pc-monitor/soporte.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/pc-monitor/#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/pc-monitor/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué app me deja ver la temperatura de la CPU y la GPU de mi PC en el iPhone mientras juego?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PC Monitor. Instalas en el PC con Windows su agente gratuito de la Microsoft Store, lo emparejas con un QR o un código de 6 cifras y el iPhone o el iPad enseña cada segundo la temperatura, el uso y los vatios de la CPU y la GPU, la RAM, la VRAM y la red, sin cuenta y sin salir del juego."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Tengo que instalar algo en el PC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: el agente gratuito «PC Monitor: Sensores en el móvil» de la Microsoft Store (Windows 10 versión 1809 o posterior, u 11, de 64 bits). Se queda en la bandeja del sistema, lee los sensores y se los manda al móvil por tu WiFi. Sin el agente, la app no ve nada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué no me salen las temperaturas de la CPU ni de la placa base?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows no deja a las apps de la Microsoft Store leer directamente el sensor del procesador ni el chip de la placa. Abre HWiNFO (gratis) con «Shared Memory Support» activado, o AIDA64 con memoria compartida, y PC Monitor lee también esos sensores. El agente te instala y configura HWiNFO con un botón desde la bandeja. Ojo: la versión gratis de HWiNFO corta la memoria compartida a las 12 horas, y la app te avisa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo ver los FPS del juego en el móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, con MSI Afterburner y RivaTuner Statistics Server abiertos en el PC: el bloque «FPS y juego» enseña los FPS y el tiempo de fotograma. Es un bloque de pago (0,49 € en España) o viene con Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo vigilar mi PC cuando no estoy en casa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, gratis: deja un móvil enchufado en casa, en la misma WiFi que el PC y con la app abierta, en modo estación. Desde otro móvil con internet, en Ajustes > Ver un PC en remoto, escribes su código de 8 caracteres y ves los sensores. Los datos solo se envían mientras alguien mira. En remoto no hay mando."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿PC Monitor es gratis? ¿Qué quita Pro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gratis con anuncios: Resumen, Favoritos, CPU, GPU, Memoria, Sistema, la estación, el remoto y el mando. Los otros 12 bloques se compran sueltos (0,49 €, o 3 por 1,00 €) o vienen todos con Pro (1,99 €/mes o 14,99 €/año en España, con 7 días gratis si no has usado la prueba). Pro quita todos los anuncios menos el banner del móvil que hace de estación; los skins se compran aparte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo controlar el PC desde el móvil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En parte: en la pestaña Mando, con el PC en tu WiFi, cambias de canción, subes o bajas el volumen, ves qué suena, lanzas atajos de teclado (Game Bar, grabar los últimos 30 s, captura…) y bloqueas el PC; en el bloque Procesos cierras un programa con confirmación. También apruebas o deniegas los permisos de Claude Code. No mueve el ratón ni enseña la pantalla del PC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay versión para Android o para Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todavía no se pueden descargar: la app de Android está en prueba cerrada de Google Play y el agente para Mac («PC Monitor Link») está en revisión de Apple. Hoy, PC Monitor es para iPhone y iPad con un PC con Windows."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#00e5ff;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#00798a;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="en.html" hreflang="en" lang="en">English</a>
+  <div class="marca"><img src="icon.png" alt="PC Monitor" width="64" height="64"></div>
+  <h1>PC Monitor: los sensores de tu PC en el iPhone mientras juegas</h1>
+  <p class="sub">Temperatura de CPU y GPU en vivo, uso, vatios, ventiladores y FPS de tu PC con Windows en el iPhone o el iPad, sin cuenta y por tu WiFi.<br><small>Actualizado el <time datetime="2026-12-17">17 de diciembre de 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6831380821"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+  </div>
+  <p class="nota">Gratis en el App Store (iPhone y iPad), con anuncios. En el PC hace falta el agente gratuito «PC Monitor: Sensores en el móvil» de la Microsoft Store. Pro opcional: 1,99 €/mes o 14,99 €/año en España; en otros países, el precio de tu App Store.</p>
+  <nav class="enlaces"><a href="#support">Ayuda y soporte</a> · <a href="#privacy">Política de privacidad</a></nav>
+  <nav class="toc" aria-label="En esta página">En esta página: <a href="#resumen">El problema</a> · <a href="#what">Qué es</a> · <a href="#screenshots">Capturas</a> · <a href="#features">Funciones</a> · <a href="#compat">Compatibilidad</a> · <a href="#pricing">Precio</a> · <a href="#platforms">Plataformas</a> · <a href="#privacy">Privacidad</a> · <a href="#support">Soporte</a> · <a href="#no">Qué no hace</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">En resumen</h2>
+  <div class="card"><dl class="resumen">
+    <dt>Qué problema resuelve</dt><dd>Ver la temperatura, el uso y los vatios de la CPU y la GPU de tu PC sin salir del juego ni tapar la pantalla con un programa de monitorización: los tienes en el móvil, al lado del teclado.</dd>
+    <dt>Para quién</dt><dd>Quien juega, hace streaming, mina, edita o trabaja con un PC con Windows y quiere vigilar temperaturas, ventiladores, consumo y FPS en una segunda pantalla que ya tiene: su iPhone o su iPad.</dd>
+    <dt>Qué la diferencia</dt><dd>Recoge todos los sensores que el PC tenga, de varias fuentes a la vez (LibreHardwareMonitor, el driver de NVIDIA, HWiNFO, AIDA64, MSI Afterburner y el propio Windows), los manda por tu red local sin cuenta y sin nube, y además te deja manejar desde el móvil la música, el volumen y los atajos de teclado del PC.</dd>
+  </dl></div>
+
+  <h2 id="what">Qué es PC Monitor</h2>
+  <div class="card">
+    <p>PC Monitor es una app para iPhone y iPad que enseña en vivo los sensores de un PC con Windows: temperatura, uso y frecuencia de la CPU, temperatura, uso y vatios de la GPU, RAM y VRAM, consumo, red, discos, ventiladores, voltajes y FPS del juego. Funciona con el agente gratuito «PC Monitor: Sensores en el móvil» de la Microsoft Store, que se queda en la bandeja del sistema, lee los sensores y se los manda al móvil por tu WiFi cada segundo.</p>
+    <p>Se empareja con un QR o con un código de 6 cifras que se confirma en el PC, sin cuenta y sin escribir direcciones IP. El móvil y el PC tienen que estar en la misma red local; si el PC cambia de dirección, la app lo vuelve a encontrar sola.</p>
+    <p>Para verlo fuera de casa, un móvil enchufado junto al PC, con la app abierta, hace de estación, y desde otro móvil ves el PC en remoto con su código de 8 caracteres. Además, en la pestaña Mando manejas la música, el volumen y los atajos de teclado del PC, lo bloqueas y apruebas desde el móvil los permisos que pide Claude Code.</p>
+    <p>Gratis: Resumen, Favoritos, CPU, GPU, Memoria y Sistema, la estación, el remoto y el mando, con anuncios. Doce bloques de sensores se compran sueltos (0,49 € cada uno, o 3 por 1,00 €) o vienen todos con Pro (1,99 €/mes o 14,99 €/año en España), que además quita todos los anuncios menos el banner del móvil que hace de estación.</p>
+  </div>
+
+  <h2 id="screenshots">Capturas</h2>
+  <div class="capturas">
+    <figure><img src="img/pc-monitor-es-1.webp" alt="Pestaña Resumen de PC Monitor con un PC de ejemplo «GAMING-PC»: CPU al 83 % a 88,0 °C y 4,65 GHz, GPU al 98 % a 73,1 °C, RAM al 62 % (19,8 GB), VRAM al 71 % a 82,0 °C, 105 W de CPU, 197 W de GPU, 302 W en total y la red" width="440" height="956" loading="lazy" decoding="async"><figcaption>El Resumen: CPU, GPU, RAM, VRAM, vatios y red de un vistazo</figcaption></figure>
+    <figure><img src="img/pc-monitor-es-2.webp" alt="Página de favoritos «Juegos» dentro del Resumen: núcleo de la GPU NVIDIA GeForce RTX 4070 al 96 % en grande y uso total de la CPU AMD Ryzen 7 5800X al 75 %" width="440" height="956" loading="lazy" decoding="async"><figcaption>Tus páginas con los datos que tú eliges</figcaption></figure>
+    <figure><img src="img/pc-monitor-es-3.webp" alt="Pestaña CPU: uso al 47 %, temperatura de 88,0 °C en rojo y reloj máximo de 4,65 GHz de un AMD Ryzen 7 5800X, cada dato con su estrella para llevarlo a favoritos" width="440" height="956" loading="lazy" decoding="async"><figcaption>Temperatura, uso y reloj de la CPU</figcaption></figure>
+    <figure><img src="img/pc-monitor-es-4.webp" alt="Pestaña GPU: uso al 89 %, temperatura de 68,8 °C y potencia de 173 W de una NVIDIA GeForce RTX 4070" width="440" height="956" loading="lazy" decoding="async"><figcaption>Temperatura, uso y vatios de la GPU</figcaption></figure>
+    <figure><img src="img/pc-monitor-es-5.webp" alt="Bloque de pago Placa base con candado: «En este PC: 5 sensores (Placa base, VRM MOS, Ventilador de CPU, Vcore…)», Pro anual a 14,99 €/año y Pro mensual a 1,99 €/mes con 7 días gratis, desbloquear Placa base por 0,49 € o Elige 3 bloques por 1,00 €" width="440" height="956" loading="lazy" decoding="async"><figcaption>Bloques de pago o Pro, con los precios a la vista</figcaption></figure>
+    <figure><img src="img/pc-monitor-es-6.webp" alt="Pantalla «Emparejar con un PC»: instrucciones para escanear el QR del icono de la bandeja o escribir el código, botón «Escribir el código», enlace «¿Estás fuera de casa? Ver un PC en remoto» y enlace a la Microsoft Store" width="440" height="956" loading="lazy" decoding="async"><figcaption>Emparejar con un QR o un código de 6 cifras</figcaption></figure>
+    <figure><img src="img/pc-monitor-es-7.webp" alt="Lista de Favoritos: la página de serie Resumen con el skin Neón y las páginas Juegos (en Resumen, Ciberpunk), Minería (Terminal) y Carreras (Carreras), con botones de editar y borrar y «Añadir página»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Páginas favoritas, cada una con su skin</figcaption></figure>
+    <figure><img src="img/pc-monitor-es-8.webp" alt="Hoja de skins sobre el Resumen: Neón puesto y gratis; Ciberpunk, Arcade, Cómic, Carreras, Terminal y Cabina HUD a 0,49 € cada uno" width="440" height="956" loading="lazy" decoding="async"><figcaption>Skins gaming para el panel</figcaption></figure>
+  </div>
+
+  <h2 id="features">Lo que consigues</h2>
+  <ul>
+    <li><strong>Resumen en vivo:</strong> uso y temperatura de la CPU y la GPU, frecuencia de la CPU, RAM y VRAM, vatios de CPU, GPU y total, la temperatura más alta y la velocidad de la red, refrescados cada segundo.</li>
+    <li><strong>CPU, GPU, Memoria y Sistema (gratis):</strong> lo básico de cada parte (uso, temperatura, reloj y potencia de la GPU), y en Sistema el tiempo encendido, la batería de los portátiles y el resto de datos de Windows.</li>
+    <li><strong>Favoritos:</strong> tus propias páginas («Juegos», «Minería»…) con los datos que marques con la estrella, en anillo, círculo, barra o cifra, del tamaño que quieras y con su skin.</li>
+    <li><strong>Colores que avisan:</strong> cada dato cambia de color al acercarse a su límite (por ejemplo, CPU y GPU a 75 °C aviso y a 85 °C peligro; RAM y VRAM al 85 % y al 95 %).</li>
+    <li><strong>Doce bloques de sensores:</strong> CPU por núcleo, GPU avanzada, FPS y juego, Temperaturas, Ventiladores, Energía, Placa base, Voltajes, Memoria avanzada, Almacenamiento, Red y Procesos (compra única o con Pro; ver uno con un anuncio, opcional).</li>
+    <li><strong>FPS y tiempo de fotograma:</strong> los del juego en marcha, con MSI Afterburner y RivaTuner abiertos en el PC (bloque FPS y juego).</li>
+    <li><strong>Gestionar programas:</strong> en el bloque Procesos, cierra desde el móvil el programa que va lento, con confirmación; los procesos del sistema están protegidos.</li>
+    <li><strong>Mando del PC:</strong> anterior, reproducir o pausar, siguiente, parar, volumen, silencio y qué está sonando; atajos de teclado en botones (Game Bar, grabar los últimos 30 s, captura, Administrador de tareas, micro de Discord… y los tuyos) y bloquear el PC. Solo con el PC en tu WiFi y si el agente tiene marcado «Permitir control desde el móvil».</li>
+    <li><strong>Claude Code desde el móvil:</strong> con «Conectar con Claude Code» en la bandeja del agente, las peticiones de permiso de Claude Code llegan al móvil con su detalle para Permitir o Denegar; si no contestas en 90 s, te pregunta en el PC.</li>
+    <li><strong>Estación y remoto:</strong> un móvil enchufado en casa hace de estación y otro ve el PC desde cualquier sitio con internet, con un código de 8 caracteres (sin el mando).</li>
+    <li><strong>Varios PCs:</strong> empareja todos los que quieras y cambia entre ellos; la pantalla del móvil no se apaga mientras miras.</li>
+    <li><strong>Skins gaming:</strong> Neón gratis; Ciberpunk, Arcade, Cómic, Carreras, Terminal y Cabina HUD cambian cómo se ve y se lee el Resumen.</li>
+    <li><strong>10 idiomas:</strong> español de España y de Latinoamérica, inglés, portugués, alemán, francés, italiano, japonés, coreano y chino.</li>
+  </ul>
+
+  <h2 id="compat">Compatibilidad: qué sensores lee y de dónde</h2>
+  <p>El móvil no lee el hardware: lo lee el agente gratuito del PC y se lo manda por tu red local. Esta es la lista completa de lo que el código del agente de Windows sabe leer, por familia. Lo que no exista en tu PC, o lo que Windows no deje leer, no sale. En la versión de la Microsoft Store el agente no se ejecuta como administrador ni instala controladores, así que la temperatura de la CPU, los vatios de la CPU y los sensores de la placa base llegan a través de HWiNFO o AIDA64 con su memoria compartida activada.</p>
+  <div class="compat">
+    <div><h3>Procesadores (CPU)</h3><ul><li>Intel y AMD: uso total y por núcleo (contadores de Windows y LibreHardwareMonitor)</li><li>Frecuencia por núcleo y máxima</li><li>Temperatura por núcleo, paquete y Tctl/Tdie: con HWiNFO o AIDA64</li><li>Vatios del paquete y voltajes: con HWiNFO o AIDA64 (los 0 W falsos se ignoran)</li></ul></div>
+    <div><h3>Tarjetas gráficas (GPU)</h3><ul><li>NVIDIA GeForce: LibreHardwareMonitor y NVML del driver de NVIDIA (límite de potencia, estado P, codificador y decodificador, PCIe, energía y motivos de recorte)</li><li>AMD Radeon: LibreHardwareMonitor con la biblioteca ADL del driver de AMD</li><li>Intel (integradas y Arc): LibreHardwareMonitor</li><li>Cualquier marca: uso de cada motor y memoria de vídeo dedicada y compartida, con los contadores de Windows</li><li>Punto caliente, VRAM, relojes y ventilador, si la tarjeta los da</li></ul></div>
+    <div><h3>Placa base</h3><ul><li>Chips de sensores Nuvoton, ITE y Fintek, y controlador embebido (con HWiNFO o AIDA64 en la versión de la Store)</li><li>Chipset, VRM y zócalo de la CPU</li><li>Zonas térmicas ACPI de Windows</li><li>Vcore, +12 V, +5 V, +3,3 V y pila de la placa</li></ul></div>
+    <div><h3>Memoria</h3><ul><li>RAM en uso, usada y total, y memoria comprometida</li><li>Módulos: fabricante, capacidad y velocidad (WMI de Windows)</li><li>Temperatura de los módulos, si llevan sensor</li></ul></div>
+    <div><h3>Discos</h3><ul><li>Actividad y velocidad de lectura y escritura de cada disco (contadores de Windows)</li><li>Espacio libre de cada unidad</li><li>Temperatura y salud S.M.A.R.T. de SSD, NVMe y discos duros: con HWiNFO o AIDA64</li></ul></div>
+    <div><h3>Ventiladores y refrigeración</h3><ul><li>RPM y control (%) de los ventiladores de la placa y de la GPU</li><li>Bombas y refrigeración líquida que lean LibreHardwareMonitor o HWiNFO</li></ul></div>
+    <div><h3>Energía</h3><ul><li>Vatios de CPU, GPU y la suma de los dos</li><li>Fuentes de alimentación con telemetría que lean LibreHardwareMonitor o HWiNFO</li><li>Batería de los portátiles</li></ul></div>
+    <div><h3>Programas de monitorización</h3><ul><li>HWiNFO con «Shared Memory Support» (todos sus sensores; el agente lo instala y configura con un botón)</li><li>AIDA64 con memoria compartida activada</li><li>MSI Afterburner; con RivaTuner Statistics Server, FPS y tiempo de fotograma</li></ul></div>
+    <div><h3>Sistema</h3><ul><li>Windows 10 (versión 1809 o posterior) y Windows 11, de 64 bits (x64)</li><li>Red: descarga y subida de cada adaptador</li><li>Procesos que más CPU y memoria gastan</li><li>Tiempo encendido</li></ul></div>
+    <div><h3>Mac (aún no disponible)</h3><ul><li>El agente para Mac, «PC Monitor Link», está en revisión de Apple</li><li>Lee uso de CPU por núcleo, memoria, discos, red, batería, uso de la GPU, procesos y la presión térmica del sistema</li><li>No lee temperaturas del chip: macOS no tiene una forma pública de hacerlo</li></ul></div>
+  </div>
+  <p class="nota">Probado con un PC real: Intel Core i5-9600K, placa MSI H310M y gráfica AMD Radeon RX 580 (con HWiNFO abierto, el agente de la Store mandó 563 sensores). El resto (NVML de NVIDIA, AIDA64, MSI Afterburner y RivaTuner, gráficas Intel, fuentes con telemetría, refrigeración líquida, portátiles) está hecho con la documentación de cada biblioteca o programa y probado con un agente simulado, no con ese hardware concreto: si algo no sale o sale mal, escríbenos. PC Monitor no es una app oficial de Intel, AMD, NVIDIA, Microsoft, HWiNFO, AIDA64, MSI ni Anthropic; las marcas solo dicen con qué funciona.</p>
+
+  <h2 id="pricing">Gratis, bloques, skins y Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Precio en España (App Store)</th><th scope="col">Qué incluye</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Gratis</th><td>0 €</td><td>Resumen, Favoritos, CPU, GPU, Memoria y Sistema, estación, remoto, mando y Claude Code, con anuncios</td></tr>
+      <tr><th scope="row">Bloque suelto</th><td>0,49 € (compra única)</td><td>Una de las 12 pestañas de sensores, para siempre</td></tr>
+      <tr><th scope="row">Elige 3 bloques</th><td>1,00 € (compra única, hasta 4 veces)</td><td>Tres bloques a tu elección</td></tr>
+      <tr><th scope="row">Skin</th><td>0,49 € cada uno, o 3 por 0,99 €</td><td>Ciberpunk, Arcade, Cómic, Carreras, Terminal o Cabina HUD (Neón es gratis)</td></tr>
+      <tr><th scope="row">Pro mensual</th><td>1,99 €/mes</td><td>Los 12 bloques y sin anuncios, salvo el banner del móvil que hace de estación; los skins, aparte</td></tr>
+      <tr><th scope="row">Pro anual</th><td>14,99 €/año</td><td>Lo mismo que el mensual; ahorras un 37 %</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Pro empieza con 7 días gratis si no has usado antes una prueba de esa suscripción; la app te dice antes la fecha del primer cobro. Se renueva sola; se cancela en Ajustes &gt; tu nombre &gt; Suscripciones al menos 24 h antes del final. «Restaurar compras» está en los Ajustes de la app. En otros países, el precio es el de tu App Store, en tu moneda.</p>
+  <p>Sin Pro: un banner abajo y un anuncio al abrir la app, nunca la primera vez y luego 1 de cada 4 aperturas (volver a la app cuenta). Cada 30 minutos de uso, para seguir, un anuncio con recompensa visto entero (da otros 30) o Pro; en el móvil que hace de estación no se cuenta. También piden uno guardar una página de Favoritos, activar la estación, ver en remoto y cambiar de PC; ver un bloque sin comprarlo con un anuncio es opcional. Emparejar no pide ninguno. Tras pagar un bloque o un «Elige 3», 7 días sin anuncios con recompensa (el banner sigue).</p>
+
+  <h2 id="platforms">Plataformas y requisitos</h2>
+  <ul>
+    <li><strong>iPhone y iPad:</strong> iOS o iPadOS 15.5 o posterior, en el App Store.</li>
+    <li><strong>PC con Windows:</strong> Windows 10 (1809 o posterior) u 11 de 64 bits, con el agente gratuito «PC Monitor: Sensores en el móvil» de la Microsoft Store, al día (el mando y Claude Code piden la versión actual).</li>
+    <li><strong>Red:</strong> el móvil y el PC en la misma red local (las redes de invitados o con aislamiento de clientes no sirven); para verlo de lejos, estación y remoto con internet.</li>
+    <li><strong>Mac y Android:</strong> el agente para Mac está en revisión de Apple y la app de Android, en prueba cerrada de Google Play: todavía no se pueden descargar.</li>
+  </ul>
+
+  <h2 id="privacy">Privacidad</h2>
+  <p>Sin cuenta. Los sensores del PC, el mando y Claude Code viajan solo por tu red local, y el agente solo acepta conexiones de tu propia red con el token del emparejamiento. Solo con la estación y el remoto, y solo mientras alguien mira, el nombre del PC y sus lecturas pasan por Firebase de Google (en la UE) bajo el código, y se borran al parar la estación. Los anuncios usan Google AdMob (donde la ley lo exige, con tu consentimiento), las compras van con RevenueCat y la medición de uso, con Firebase Analytics sin identificador de publicidad y, en Europa, solo si lo aceptas. La app pide Red local, la cámara (solo para leer el QR) y el permiso de seguimiento (en Europa, solo si antes aceptas los anuncios personalizados). Esta página no usa cookies ni rastreo. Todo el detalle, en la <a href="privacidad.html">política de privacidad</a>.</p>
+
+  <h2 id="support">Soporte</h2>
+  <p>Si la app no encuentra tu PC: el agente abierto (icono junto al reloj), móvil y PC en la misma WiFi, «Red local» activada en Ajustes &gt; PC Monitor del iPhone y la red privada permitida en el cortafuegos de Windows. Si faltan temperaturas de CPU o placa, abre HWiNFO con «Shared Memory Support» (el agente te lo instala desde la bandeja). Guía de uso y preguntas técnicas en la <a href="soporte.html">página de soporte</a>. Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">Qué no hace PC Monitor</h2>
+  <ul>
+    <li>No funciona sin el agente en el PC: el móvil no lee el hardware por sí solo.</li>
+    <li>No cambia nada del hardware: ni overclock, ni curvas de ventiladores, ni voltajes. Solo lee sensores, y el mando se limita a multimedia, atajos, bloquear y cerrar programas.</li>
+    <li>Con el agente de la Microsoft Store no da temperatura ni vatios de la CPU ni sensores de la placa sin HWiNFO o AIDA64 abiertos con memoria compartida.</li>
+    <li>No da FPS sin MSI Afterburner y RivaTuner abiertos en el PC.</li>
+    <li>El mando y Claude Code no van en remoto: solo con el móvil en la misma red que el PC.</li>
+    <li>No guarda historial ni gráficas de días: enseña el momento y el mínimo y el máximo de la sesión.</li>
+    <li>No necesita cuenta y no es una app oficial de ninguna marca de hardware ni de software.</li>
+  </ul>
+
+  <h2 id="faq">Preguntas frecuentes</h2>
+  <details><summary>¿Qué app me deja ver la temperatura de la CPU y la GPU de mi PC en el iPhone mientras juego?</summary><p>PC Monitor. Instalas en el PC con Windows su agente gratuito de la Microsoft Store, lo emparejas con un QR o un código de 6 cifras y el iPhone o el iPad enseña cada segundo la temperatura, el uso y los vatios de la CPU y la GPU, la RAM, la VRAM y la red, sin cuenta y sin salir del juego.</p></details>
+  <details><summary>¿Tengo que instalar algo en el PC?</summary><p>Sí: el agente gratuito «PC Monitor: Sensores en el móvil» de la Microsoft Store (Windows 10 versión 1809 o posterior, u 11, de 64 bits). Se queda en la bandeja del sistema, lee los sensores y se los manda al móvil por tu WiFi. Sin el agente, la app no ve nada.</p></details>
+  <details><summary>¿Por qué no me salen las temperaturas de la CPU ni de la placa base?</summary><p>Windows no deja a las apps de la Microsoft Store leer directamente el sensor del procesador ni el chip de la placa. Abre HWiNFO (gratis) con «Shared Memory Support» activado, o AIDA64 con memoria compartida, y PC Monitor lee también esos sensores. El agente te instala y configura HWiNFO con un botón desde la bandeja. Ojo: la versión gratis de HWiNFO corta la memoria compartida a las 12 horas, y la app te avisa.</p></details>
+  <details><summary>¿Puedo ver los FPS del juego en el móvil?</summary><p>Sí, con MSI Afterburner y RivaTuner Statistics Server abiertos en el PC: el bloque «FPS y juego» enseña los FPS y el tiempo de fotograma. Es un bloque de pago (0,49 € en España) o viene con Pro.</p></details>
+  <details><summary>¿Puedo vigilar mi PC cuando no estoy en casa?</summary><p>Sí, gratis: deja un móvil enchufado en casa, en la misma WiFi que el PC y con la app abierta, en modo estación. Desde otro móvil con internet, en Ajustes &gt; Ver un PC en remoto, escribes su código de 8 caracteres y ves los sensores. Los datos solo se envían mientras alguien mira. En remoto no hay mando.</p></details>
+  <details><summary>¿PC Monitor es gratis? ¿Qué quita Pro?</summary><p>Es gratis con anuncios: Resumen, Favoritos, CPU, GPU, Memoria, Sistema, la estación, el remoto y el mando. Los otros 12 bloques se compran sueltos (0,49 €, o 3 por 1,00 €) o vienen todos con Pro (1,99 €/mes o 14,99 €/año en España, con 7 días gratis si no has usado la prueba). Pro quita todos los anuncios menos el banner del móvil que hace de estación; los skins se compran aparte.</p></details>
+  <details><summary>¿Puedo controlar el PC desde el móvil?</summary><p>En parte: en la pestaña Mando, con el PC en tu WiFi, cambias de canción, subes o bajas el volumen, ves qué suena, lanzas atajos de teclado (Game Bar, grabar los últimos 30 s, captura…) y bloqueas el PC; en el bloque Procesos cierras un programa con confirmación. También apruebas o deniegas los permisos de Claude Code. No mueve el ratón ni enseña la pantalla del PC.</p></details>
+  <details><summary>¿Hay versión para Android o para Mac?</summary><p>Todavía no se pueden descargar: la app de Android está en prueba cerrada de Google Play y el agente para Mac («PC Monitor Link») está en revisión de Apple. Hoy, PC Monitor es para iPhone y iPad con un PC con Windows.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6831380821"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+  </div>
+  <div class="foot">PC Monitor 1.0.5 para iPhone y iPad, de Gabriel Micó Victoria. Agente para Windows en la Microsoft Store. No es una app oficial de ninguna marca.<br><a href="soporte.html">Ayuda y soporte</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="https://cdpoma.github.io/pc-monitor/en.html" hreflang="en">English</a></div>
+</main>
+</body>
+</html>

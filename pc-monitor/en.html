@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PC Monitor: your PC&#x27;s live CPU and GPU temperature on iPhone</title>
+<meta name="description" content="PC Monitor shows your Windows PC&#x27;s sensors on your iPhone or iPad: CPU and GPU temperature, load, watts, fans and FPS, live and with no account.">
+<link rel="canonical" href="https://cdpoma.github.io/pc-monitor/en.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/pc-monitor/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/pc-monitor/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/pc-monitor/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6831380821">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PC Monitor">
+<meta property="og:url" content="https://cdpoma.github.io/pc-monitor/en.html">
+<meta property="og:title" content="PC Monitor: your PC&#x27;s live CPU and GPU temperature on iPhone">
+<meta property="og:description" content="PC Monitor shows your Windows PC&#x27;s sensors on your iPhone or iPad: CPU and GPU temperature, load, watts, fans and FPS, live and with no account.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://cdpoma.github.io/pc-monitor/og-en.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PC Monitor icon and two screenshots: the Overview with CPU, GPU, RAM and VRAM load and temperature, and a favorites page with GPU core and CPU load">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PC Monitor: your PC&#x27;s live CPU and GPU temperature on iPhone">
+<meta name="twitter:description" content="PC Monitor shows your Windows PC&#x27;s sensors on your iPhone or iPad: CPU and GPU temperature, load, watts, fans and FPS, live and with no account.">
+<meta name="twitter:image" content="https://cdpoma.github.io/pc-monitor/og-en.jpg">
+<meta name="twitter:image:alt" content="PC Monitor icon and two screenshots: the Overview with CPU, GPU, RAM and VRAM load and temperature, and a favorites page with GPU core and CPU load">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/pc-monitor/en.html#pagina",
+      "url": "https://cdpoma.github.io/pc-monitor/en.html",
+      "name": "PC Monitor: your PC's live CPU and GPU temperature on iPhone",
+      "description": "PC Monitor shows your Windows PC's sensors on your iPhone or iPad: CPU and GPU temperature, load, watts, fans and FPS, live and with no account.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-17",
+      "about": {
+        "@id": "https://cdpoma.github.io/pc-monitor/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/pc-monitor/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/pc-monitor/og-en.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/pc-monitor/soporte.html#en",
+        "https://cdpoma.github.io/pc-monitor/privacidad.html",
+        "https://apps.apple.com/app/id6831380821"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/pc-monitor/#app",
+      "name": "PC Monitor",
+      "url": "https://cdpoma.github.io/pc-monitor/",
+      "image": "https://cdpoma.github.io/pc-monitor/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-1.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-2.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-3.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-4.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-5.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-6.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-7.webp",
+        "https://cdpoma.github.io/pc-monitor/img/pc-monitor-en-8.webp"
+      ],
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "PC hardware monitor for iPhone and iPad",
+      "operatingSystem": "iOS, iPadOS",
+      "softwareRequirements": "iOS or iPadOS 15.5 or later; 64-bit Windows 10 (1809+) or 11 PC with the free agent \"PC Monitor: Sensores en el móvil\" from the Microsoft Store; phone and PC on the same local network",
+      "softwareVersion": "1.0.5",
+      "inLanguage": [
+        "es",
+        "en",
+        "pt",
+        "de",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "dateModified": "2026-12-17",
+      "description": "PC Monitor is an iPhone and iPad app that shows a Windows PC's sensors live: CPU temperature, load and clock; GPU temperature, load and watts; RAM and VRAM; power draw, network, drives, fans, voltages and in-game FPS. It works with the free agent \"PC Monitor: Sensores en el móvil\" from the Microsoft Store, which sits in the system tray, reads the sensors and sends them to your phone over your Wi-Fi every second. You pair with a QR code or a 6-digit code confirmed on the PC, with no account and no IP addresses to type. Phone and PC must be on the same local network; if the PC's address changes, the app finds it again on its own. To check on it away from home, a phone plugged in next to the PC with the app open acts as the station, and from another phone you view the PC remotely with its 8-character code. And in the Remote tab you control the PC's music, volume and keyboard shortcuts, lock it, and approve Claude Code's permission requests from your phone. Free: Overview, Favorites, CPU, GPU, Memory and System, plus station, remote view and the PC remote, with ads. Twelve sensor blocks can be bought one by one (€0.49 each, or 3 for €1.00 in Spain) or all come with Pro (€1.99/month or €14.99/year in Spain), which also removes every ad except the banner on the phone used as a station.",
+      "keywords": "PC monitor on phone, CPU temperature iPhone, live GPU temperature, PC sensors, FPS on phone, HWiNFO, MSI Afterburner, CPU GPU watts, gaming second screen, PC remote",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "PC gamers, streamers and Windows PC users who want to watch temperatures, load, power draw and FPS from their iPhone or iPad"
+      },
+      "featureList": [
+        "Live overview: CPU and GPU load and temperature, CPU clock, RAM and VRAM, CPU, GPU and total watts, the hottest temperature and network speed, refreshed every second.",
+        "CPU, GPU, Memory and System (free): the basics of each part (load, temperature, clock and GPU power), and in System the uptime, laptop battery and the rest of Windows' data.",
+        "Favorites: your own pages (\"Gaming\", \"Mining\"…) with the items you star, as ring, circle, bar or number, at the size you want and with their own skin.",
+        "Warning colors: each value changes color as it nears its limit (for example, CPU and GPU warn at 75 °C and turn critical at 85 °C; RAM and VRAM at 85% and 95%).",
+        "Twelve sensor blocks: CPU per core, Advanced GPU, FPS & game, Temperatures, Fans, Power, Motherboard, Voltages, Advanced memory, Storage, Network and Processes (one-time purchase or with Pro; viewing one with an ad is optional).",
+        "FPS and frame time: from the running game, with MSI Afterburner and RivaTuner open on the PC (FPS & game block).",
+        "Manage programs: in the Processes block, close the program slowing your PC down from your phone, with confirmation; system processes are protected.",
+        "PC remote: previous, play or pause, next, stop, volume, mute and what's playing; keyboard shortcuts as buttons (Game Bar, record the last 30 s, screenshot, Task Manager, Discord mic… and your own) and lock the PC. Only with the PC on your Wi-Fi and \"Permitir control desde el móvil\" (Allow control from phone) ticked in the agent.",
+        "Claude Code from your phone: with \"Conectar con Claude Code\" in the agent's tray menu, Claude Code's permission requests reach your phone with their details so you can Allow or Deny; if you don't answer within 90 s, it asks on the PC.",
+        "Station and remote view: a phone plugged in at home acts as the station and another one views the PC from anywhere with internet, with an 8-character code (no remote control).",
+        "Several PCs: pair as many as you want and switch between them; your phone's screen stays on while you watch.",
+        "Gaming skins: Neon is free; Cyberpunk, Arcade, Comic, Racing, Terminal and Cockpit HUD change how the Overview looks and reads.",
+        "10 languages: Spanish (Spain and Latin America), English, Portuguese, German, French, Italian, Japanese, Korean and Chinese."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Overview, Favorites, CPU, GPU, Memory, System, station, remote view and PC remote, with ads",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Sensor block",
+          "price": "0.49",
+          "priceCurrency": "EUR",
+          "description": "One-time purchase: one of the 12 sensor tabs",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pick 3 blocks",
+          "price": "1.00",
+          "priceCurrency": "EUR",
+          "description": "One-time purchase: three blocks of your choice",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro monthly",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "All 12 blocks and no ads except the station-mode banner; 7 days free if you haven't used the trial",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Pro yearly",
+          "price": "14.99",
+          "priceCurrency": "EUR",
+          "description": "All 12 blocks and no ads except the station-mode banner; 7 days free if you haven't used the trial",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "14.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6831380821"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6831380821"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/pc-monitor/soporte.html#en"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/pc-monitor/en.html#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/pc-monitor/en.html#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which app lets me see my PC's CPU and GPU temperature on my iPhone while I game?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PC Monitor. You install its free agent from the Microsoft Store on your Windows PC, pair it with a QR code or a 6-digit code, and your iPhone or iPad shows CPU and GPU temperature, load and watts, RAM, VRAM and network every second, with no account and without leaving the game."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to install anything on the PC?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: the free agent \"PC Monitor: Sensores en el móvil\" from the Microsoft Store (64-bit Windows 10 version 1809 or later, or 11). It sits in the system tray, reads the sensors and sends them to your phone over your Wi-Fi. Without the agent, the app sees nothing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why don't I see CPU or motherboard temperatures?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Windows doesn't let Microsoft Store apps read the processor's sensor or the motherboard chip directly. Open HWiNFO (free) with \"Shared Memory Support\" turned on, or AIDA64 with shared memory, and PC Monitor reads those sensors too. The agent installs and sets up HWiNFO with one button from the tray. Note: the free version of HWiNFO turns shared memory off after 12 hours, and the app warns you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I see in-game FPS on my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with MSI Afterburner and RivaTuner Statistics Server open on the PC: the \"FPS & game\" block shows FPS and frame time. It's a paid block (€0.49 in Spain) or comes with Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep an eye on my PC when I'm away from home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for free: leave a phone plugged in at home, on the same Wi-Fi as the PC and with the app open, in station mode. From another phone with internet, in Settings > View a PC remotely, type its 8-character code and you'll see the sensors. Data is only sent while someone is watching. There's no PC remote in remote view."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is PC Monitor free? What does Pro remove?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's free with ads: Overview, Favorites, CPU, GPU, Memory, System, station, remote view and the PC remote. The other 12 blocks can be bought one by one (€0.49, or 3 for €1.00 in Spain) or all come with Pro (€1.99/month or €14.99/year in Spain, with 7 days free if you haven't used the trial). Pro removes every ad except the banner on the phone used as a station; skins are sold separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I control my PC from my phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Partly: in the Remote tab, with the PC on your Wi-Fi, you skip tracks, change the volume, see what's playing, fire keyboard shortcuts (Game Bar, record the last 30 s, screenshot…) and lock the PC; in the Processes block you close a program after confirming. You can also allow or deny Claude Code's permission requests. It doesn't move the mouse or show the PC's screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a version for Android or Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not to download yet: the Android app is in a closed test on Google Play and the Mac agent (\"PC Monitor Link\") is in Apple's review. Today, PC Monitor is for iPhone and iPad with a Windows PC."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#00e5ff;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#00798a;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="./" hreflang="es" lang="es">Español</a>
+  <div class="marca"><img src="icon.png" alt="PC Monitor" width="64" height="64"></div>
+  <h1>PC Monitor: your PC&#x27;s sensors on your iPhone while you game</h1>
+  <p class="sub">Live CPU and GPU temperature, load, watts, fans and FPS from your Windows PC on your iPhone or iPad, with no account, over your Wi-Fi.<br><small>Updated <time datetime="2026-12-17">December 17, 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6831380821"><img src="img/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
+  </div>
+  <p class="nota">Free on the App Store (iPhone and iPad), with ads. Your PC needs the free agent &quot;PC Monitor: Sensores en el móvil&quot; from the Microsoft Store. Optional Pro: €1.99/month or €14.99/year in Spain; elsewhere, your App Store&#x27;s local price.</p>
+  <nav class="enlaces"><a href="#support">Help and support</a> · <a href="#privacy">Privacy policy</a></nav>
+  <nav class="toc" aria-label="On this page">On this page: <a href="#resumen">The problem</a> · <a href="#what">What it is</a> · <a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#compat">Compatibility</a> · <a href="#pricing">Pricing</a> · <a href="#platforms">Platforms</a> · <a href="#privacy">Privacy</a> · <a href="#support">Support</a> · <a href="#no">What it does not do</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">In short</h2>
+  <div class="card"><dl class="resumen">
+    <dt>What problem it solves</dt><dd>Seeing your CPU and GPU temperature, load and watts without leaving the game or covering the screen with a monitoring overlay: they&#x27;re on your phone, next to the keyboard.</dd>
+    <dt>Who it&#x27;s for</dt><dd>Anyone who games, streams, mines, edits or works on a Windows PC and wants to watch temperatures, fans, power draw and FPS on a second screen they already own: their iPhone or iPad.</dd>
+    <dt>What makes it different</dt><dd>It gathers every sensor the PC has from several sources at once (LibreHardwareMonitor, the NVIDIA driver, HWiNFO, AIDA64, MSI Afterburner and Windows itself), sends them over your local network with no account and no cloud, and also lets you control the PC&#x27;s music, volume and keyboard shortcuts from your phone.</dd>
+  </dl></div>
+
+  <h2 id="what">What is PC Monitor</h2>
+  <div class="card">
+    <p>PC Monitor is an iPhone and iPad app that shows a Windows PC&#x27;s sensors live: CPU temperature, load and clock; GPU temperature, load and watts; RAM and VRAM; power draw, network, drives, fans, voltages and in-game FPS. It works with the free agent &quot;PC Monitor: Sensores en el móvil&quot; from the Microsoft Store, which sits in the system tray, reads the sensors and sends them to your phone over your Wi-Fi every second.</p>
+    <p>You pair with a QR code or a 6-digit code confirmed on the PC, with no account and no IP addresses to type. Phone and PC must be on the same local network; if the PC&#x27;s address changes, the app finds it again on its own.</p>
+    <p>To check on it away from home, a phone plugged in next to the PC with the app open acts as the station, and from another phone you view the PC remotely with its 8-character code. And in the Remote tab you control the PC&#x27;s music, volume and keyboard shortcuts, lock it, and approve Claude Code&#x27;s permission requests from your phone.</p>
+    <p>Free: Overview, Favorites, CPU, GPU, Memory and System, plus station, remote view and the PC remote, with ads. Twelve sensor blocks can be bought one by one (€0.49 each, or 3 for €1.00 in Spain) or all come with Pro (€1.99/month or €14.99/year in Spain), which also removes every ad except the banner on the phone used as a station.</p>
+  </div>
+
+  <h2 id="screenshots">Screenshots</h2>
+  <div class="capturas">
+    <figure><img src="img/pc-monitor-en-1.webp" alt="PC Monitor Overview tab with a sample PC &quot;GAMING-PC&quot;: CPU at 69% at 88.0 °C and 4.65 GHz, GPU at 94% at 70.9 °C, RAM at 62% (19.8 GB), VRAM at 71% at 82.0 °C, 98.8 W CPU, 187 W GPU, 286 W total and network speed" width="440" height="956" loading="lazy" decoding="async"><figcaption>Overview: CPU, GPU, RAM, VRAM, watts and network at a glance</figcaption></figure>
+    <figure><img src="img/pc-monitor-en-2.webp" alt="&quot;Gaming&quot; favorites page inside the Overview: NVIDIA GeForce RTX 4070 GPU core at 89% shown large and AMD Ryzen 7 5800X total CPU load at 48%" width="440" height="956" loading="lazy" decoding="async"><figcaption>Your own pages with the data you pick</figcaption></figure>
+    <figure><img src="img/pc-monitor-en-3.webp" alt="CPU tab: usage at 55%, temperature 88.0 °C in red and max clock 4.65 GHz on an AMD Ryzen 7 5800X, each item with a star to add it to favorites" width="440" height="956" loading="lazy" decoding="async"><figcaption>CPU temperature, load and clock</figcaption></figure>
+    <figure><img src="img/pc-monitor-en-4.webp" alt="GPU tab: usage at 97%, temperature 73.3 °C and power 196 W on an NVIDIA GeForce RTX 4070" width="440" height="956" loading="lazy" decoding="async"><figcaption>GPU temperature, load and watts</figcaption></figure>
+    <figure><img src="img/pc-monitor-en-5.webp" alt="Locked Motherboard block: &quot;On this PC: 5 sensors (Motherboard, VRM MOS, CPU Fan, Vcore…)&quot;, Pro yearly at €14.99/year and Pro monthly at €1.99/month with 7 days free, unlock Motherboard for €0.49 or Pick 3 blocks for €1.00" width="440" height="956" loading="lazy" decoding="async"><figcaption>Paid blocks or Pro, with prices shown up front</figcaption></figure>
+    <figure><img src="img/pc-monitor-en-6.webp" alt="&quot;Pair with a PC&quot; screen: instructions to scan the QR code from the tray icon or type the code, a &quot;Type the code&quot; button, an &quot;Away from home? View a PC remotely&quot; link and a Microsoft Store link" width="440" height="956" loading="lazy" decoding="async"><figcaption>Pair with a QR code or a 6-digit code</figcaption></figure>
+    <figure><img src="img/pc-monitor-en-7.webp" alt="Favorites list: the default Overview page with the Neon skin and the pages Gaming (in Overview, Cyberpunk), Mining (Terminal) and Racing (Racing), with edit and delete buttons and &quot;Add page&quot;" width="440" height="956" loading="lazy" decoding="async"><figcaption>Favorite pages, each with its own skin</figcaption></figure>
+    <figure><img src="img/pc-monitor-en-8.webp" alt="Skins sheet over the Overview: Neon in use and free; Cyberpunk, Arcade, Comic, Racing, Terminal and Cockpit HUD at €0.49 each" width="440" height="956" loading="lazy" decoding="async"><figcaption>Gaming skins for your dashboard</figcaption></figure>
+  </div>
+
+  <h2 id="features">What you get</h2>
+  <ul>
+    <li><strong>Live overview:</strong> CPU and GPU load and temperature, CPU clock, RAM and VRAM, CPU, GPU and total watts, the hottest temperature and network speed, refreshed every second.</li>
+    <li><strong>CPU, GPU, Memory and System (free):</strong> the basics of each part (load, temperature, clock and GPU power), and in System the uptime, laptop battery and the rest of Windows&#x27; data.</li>
+    <li><strong>Favorites:</strong> your own pages (&quot;Gaming&quot;, &quot;Mining&quot;…) with the items you star, as ring, circle, bar or number, at the size you want and with their own skin.</li>
+    <li><strong>Warning colors:</strong> each value changes color as it nears its limit (for example, CPU and GPU warn at 75 °C and turn critical at 85 °C; RAM and VRAM at 85% and 95%).</li>
+    <li><strong>Twelve sensor blocks:</strong> CPU per core, Advanced GPU, FPS &amp; game, Temperatures, Fans, Power, Motherboard, Voltages, Advanced memory, Storage, Network and Processes (one-time purchase or with Pro; viewing one with an ad is optional).</li>
+    <li><strong>FPS and frame time:</strong> from the running game, with MSI Afterburner and RivaTuner open on the PC (FPS &amp; game block).</li>
+    <li><strong>Manage programs:</strong> in the Processes block, close the program slowing your PC down from your phone, with confirmation; system processes are protected.</li>
+    <li><strong>PC remote:</strong> previous, play or pause, next, stop, volume, mute and what&#x27;s playing; keyboard shortcuts as buttons (Game Bar, record the last 30 s, screenshot, Task Manager, Discord mic… and your own) and lock the PC. Only with the PC on your Wi-Fi and &quot;Permitir control desde el móvil&quot; (Allow control from phone) ticked in the agent.</li>
+    <li><strong>Claude Code from your phone:</strong> with &quot;Conectar con Claude Code&quot; in the agent&#x27;s tray menu, Claude Code&#x27;s permission requests reach your phone with their details so you can Allow or Deny; if you don&#x27;t answer within 90 s, it asks on the PC.</li>
+    <li><strong>Station and remote view:</strong> a phone plugged in at home acts as the station and another one views the PC from anywhere with internet, with an 8-character code (no remote control).</li>
+    <li><strong>Several PCs:</strong> pair as many as you want and switch between them; your phone&#x27;s screen stays on while you watch.</li>
+    <li><strong>Gaming skins:</strong> Neon is free; Cyberpunk, Arcade, Comic, Racing, Terminal and Cockpit HUD change how the Overview looks and reads.</li>
+    <li><strong>10 languages:</strong> Spanish (Spain and Latin America), English, Portuguese, German, French, Italian, Japanese, Korean and Chinese.</li>
+  </ul>
+
+  <h2 id="compat">Compatibility: which sensors it reads, and from where</h2>
+  <p>Your phone doesn&#x27;t read the hardware: the free agent on the PC does, and sends it over your local network. This is the full list of what the Windows agent&#x27;s code can read, by family. Anything your PC doesn&#x27;t have, or Windows won&#x27;t let it read, doesn&#x27;t show up. The Microsoft Store version of the agent doesn&#x27;t run as administrator or install drivers, so CPU temperature, CPU watts and motherboard sensors come through HWiNFO or AIDA64 with shared memory turned on.</p>
+  <div class="compat">
+    <div><h3>Processors (CPU)</h3><ul><li>Intel and AMD: total and per-core load (Windows counters and LibreHardwareMonitor)</li><li>Per-core and max clock</li><li>Per-core, package and Tctl/Tdie temperature: with HWiNFO or AIDA64</li><li>Package watts and voltages: with HWiNFO or AIDA64 (false 0 W readings are ignored)</li></ul></div>
+    <div><h3>Graphics cards (GPU)</h3><ul><li>NVIDIA GeForce: LibreHardwareMonitor and NVML from the NVIDIA driver (power limit, P-state, encoder and decoder, PCIe, energy and throttle reasons)</li><li>AMD Radeon: LibreHardwareMonitor with the ADL library of the AMD driver</li><li>Intel (integrated and Arc): LibreHardwareMonitor</li><li>Any brand: per-engine load and dedicated and shared video memory, from Windows counters</li><li>Hot spot, VRAM, clocks and fan, if the card reports them</li></ul></div>
+    <div><h3>Motherboard</h3><ul><li>Nuvoton, ITE and Fintek sensor chips and the embedded controller (through HWiNFO or AIDA64 in the Store version)</li><li>Chipset, VRM and CPU socket</li><li>Windows ACPI thermal zones</li><li>Vcore, +12 V, +5 V, +3.3 V and the motherboard battery</li></ul></div>
+    <div><h3>Memory</h3><ul><li>RAM load, used and total, and committed memory</li><li>Modules: manufacturer, capacity and speed (Windows WMI)</li><li>Module temperature, if they have a sensor</li></ul></div>
+    <div><h3>Drives</h3><ul><li>Activity and read/write speed of each drive (Windows counters)</li><li>Free space on each volume</li><li>Temperature and S.M.A.R.T. health of SSDs, NVMe drives and hard drives: with HWiNFO or AIDA64</li></ul></div>
+    <div><h3>Fans and cooling</h3><ul><li>RPM and control (%) of motherboard and GPU fans</li><li>Pumps and liquid cooling read by LibreHardwareMonitor or HWiNFO</li></ul></div>
+    <div><h3>Power</h3><ul><li>CPU, GPU and combined watts</li><li>Power supplies with telemetry read by LibreHardwareMonitor or HWiNFO</li><li>Laptop battery</li></ul></div>
+    <div><h3>Monitoring software</h3><ul><li>HWiNFO with &quot;Shared Memory Support&quot; (all its sensors; the agent installs and sets it up with one button)</li><li>AIDA64 with shared memory turned on</li><li>MSI Afterburner; with RivaTuner Statistics Server, FPS and frame time</li></ul></div>
+    <div><h3>System</h3><ul><li>Windows 10 (version 1809 or later) and Windows 11, 64-bit (x64)</li><li>Network: download and upload per adapter</li><li>Processes using the most CPU and memory</li><li>Uptime</li></ul></div>
+    <div><h3>Mac (not available yet)</h3><ul><li>The Mac agent, &quot;PC Monitor Link&quot;, is in Apple&#x27;s review</li><li>It reads per-core CPU load, memory, drives, network, battery, GPU load, processes and the system&#x27;s thermal pressure</li><li>It doesn&#x27;t read chip temperatures: macOS has no public way to do so</li></ul></div>
+  </div>
+  <p class="nota">Tested on a real PC: Intel Core i5-9600K, MSI H310M motherboard and AMD Radeon RX 580 graphics (with HWiNFO open, the Store agent sent 563 sensors). Everything else (NVIDIA NVML, AIDA64, MSI Afterburner and RivaTuner, Intel graphics, power supplies with telemetry, liquid cooling, laptops) was built from each library&#x27;s or program&#x27;s documentation and tested with a simulated agent, not on that exact hardware: if something is missing or wrong, write to us. PC Monitor is not an official app of Intel, AMD, NVIDIA, Microsoft, HWiNFO, AIDA64, MSI or Anthropic; brand names only say what it works with.</p>
+
+  <h2 id="pricing">Free, blocks, skins and Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Price in Spain (App Store)</th><th scope="col">What you get</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Free</th><td>€0</td><td>Overview, Favorites, CPU, GPU, Memory and System, station, remote view, PC remote and Claude Code, with ads</td></tr>
+      <tr><th scope="row">Single block</th><td>€0.49 (one-time)</td><td>One of the 12 sensor tabs, forever</td></tr>
+      <tr><th scope="row">Pick 3 blocks</th><td>€1.00 (one-time, up to 4 times)</td><td>Three blocks of your choice</td></tr>
+      <tr><th scope="row">Skin</th><td>€0.49 each, or 3 for €0.99</td><td>Cyberpunk, Arcade, Comic, Racing, Terminal or Cockpit HUD (Neon is free)</td></tr>
+      <tr><th scope="row">Pro monthly</th><td>€1.99/month</td><td>All 12 blocks and no ads, except the banner on the phone used as a station; skins are separate</td></tr>
+      <tr><th scope="row">Pro yearly</th><td>€14.99/year</td><td>Same as monthly; you save 37%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Pro starts with 7 days free if you haven&#x27;t used a trial of that subscription before; the app shows the first charge date beforehand. It renews automatically; cancel in Settings &gt; your name &gt; Subscriptions at least 24 hours before it ends. &quot;Restore purchases&quot; is in the app&#x27;s Settings. Outside Spain, the price is your App Store&#x27;s, in your currency.</p>
+  <p>Without Pro: a bottom banner and an app-open ad, never the first time and then 1 opening in 4 (coming back to the app counts). Every 30 minutes of use, to keep going, a rewarded ad watched in full (it gives you another 30) or Pro; it isn&#x27;t counted on the phone used as a station. Saving a Favorites page, turning on the station, viewing remotely and switching PC also ask for one; viewing a block without buying it via an ad is optional. Pairing never asks for one. After paying for a block or a &quot;Pick 3&quot;, 7 days without rewarded ads (the banner stays).</p>
+
+  <h2 id="platforms">Platforms and requirements</h2>
+  <ul>
+    <li><strong>iPhone and iPad:</strong> iOS or iPadOS 15.5 or later, on the App Store.</li>
+    <li><strong>Windows PC:</strong> 64-bit Windows 10 (1809 or later) or 11, with the free agent &quot;PC Monitor: Sensores en el móvil&quot; from the Microsoft Store, up to date (the PC remote and Claude Code need the current version).</li>
+    <li><strong>Network:</strong> phone and PC on the same local network (guest networks or networks with client isolation won&#x27;t work); to check on it from afar, station and remote view over the internet.</li>
+    <li><strong>Mac and Android:</strong> the Mac agent is in Apple&#x27;s review and the Android app is in a closed test on Google Play: neither can be downloaded yet.</li>
+  </ul>
+
+  <h2 id="privacy">Privacy</h2>
+  <p>No account. Your PC&#x27;s sensors, the PC remote and Claude Code travel only over your local network, and the agent only accepts connections from your own network with the pairing token. Only with station and remote view, and only while someone is watching, the PC&#x27;s name and readings go through Google&#x27;s Firebase (in the EU) under the code, and they&#x27;re deleted when the station stops. Ads use Google AdMob (with your consent where the law requires it), purchases go through RevenueCat and usage measurement uses Firebase Analytics without an advertising identifier and, in Europe, only if you accept. The app asks for Local Network, the camera (only to read the QR code) and tracking permission (in Europe, only if you first accept personalized ads). This page uses no cookies or tracking. Full details in the <a href="privacidad.html">privacy policy</a>.</p>
+
+  <h2 id="support">Support</h2>
+  <p>If the app can&#x27;t find your PC: keep the agent open (icon next to the clock), phone and PC on the same Wi-Fi, &quot;Local Network&quot; on in iPhone Settings &gt; PC Monitor, and private networks allowed in the Windows firewall. If CPU or motherboard temperatures are missing, open HWiNFO with &quot;Shared Memory Support&quot; (the agent installs it for you from the tray). User guide and technical questions on the <a href="soporte.html#en">support page</a>. Write to <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">What it does not do PC Monitor</h2>
+  <ul>
+    <li>It doesn&#x27;t work without the agent on the PC: the phone can&#x27;t read the hardware on its own.</li>
+    <li>It doesn&#x27;t change anything on the hardware: no overclocking, fan curves or voltages. It only reads sensors, and the PC remote is limited to media, shortcuts, locking and closing programs.</li>
+    <li>With the Microsoft Store agent it doesn&#x27;t show CPU temperature, CPU watts or motherboard sensors unless HWiNFO or AIDA64 is open with shared memory.</li>
+    <li>It doesn&#x27;t show FPS without MSI Afterburner and RivaTuner open on the PC.</li>
+    <li>The PC remote and Claude Code don&#x27;t work remotely: only with the phone on the same network as the PC.</li>
+    <li>It doesn&#x27;t keep a history or multi-day charts: it shows the current value and the session&#x27;s minimum and maximum.</li>
+    <li>It needs no account and is not an official app of any hardware or software brand.</li>
+  </ul>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <details><summary>Which app lets me see my PC&#x27;s CPU and GPU temperature on my iPhone while I game?</summary><p>PC Monitor. You install its free agent from the Microsoft Store on your Windows PC, pair it with a QR code or a 6-digit code, and your iPhone or iPad shows CPU and GPU temperature, load and watts, RAM, VRAM and network every second, with no account and without leaving the game.</p></details>
+  <details><summary>Do I have to install anything on the PC?</summary><p>Yes: the free agent &quot;PC Monitor: Sensores en el móvil&quot; from the Microsoft Store (64-bit Windows 10 version 1809 or later, or 11). It sits in the system tray, reads the sensors and sends them to your phone over your Wi-Fi. Without the agent, the app sees nothing.</p></details>
+  <details><summary>Why don&#x27;t I see CPU or motherboard temperatures?</summary><p>Windows doesn&#x27;t let Microsoft Store apps read the processor&#x27;s sensor or the motherboard chip directly. Open HWiNFO (free) with &quot;Shared Memory Support&quot; turned on, or AIDA64 with shared memory, and PC Monitor reads those sensors too. The agent installs and sets up HWiNFO with one button from the tray. Note: the free version of HWiNFO turns shared memory off after 12 hours, and the app warns you.</p></details>
+  <details><summary>Can I see in-game FPS on my phone?</summary><p>Yes, with MSI Afterburner and RivaTuner Statistics Server open on the PC: the &quot;FPS &amp; game&quot; block shows FPS and frame time. It&#x27;s a paid block (€0.49 in Spain) or comes with Pro.</p></details>
+  <details><summary>Can I keep an eye on my PC when I&#x27;m away from home?</summary><p>Yes, for free: leave a phone plugged in at home, on the same Wi-Fi as the PC and with the app open, in station mode. From another phone with internet, in Settings &gt; View a PC remotely, type its 8-character code and you&#x27;ll see the sensors. Data is only sent while someone is watching. There&#x27;s no PC remote in remote view.</p></details>
+  <details><summary>Is PC Monitor free? What does Pro remove?</summary><p>It&#x27;s free with ads: Overview, Favorites, CPU, GPU, Memory, System, station, remote view and the PC remote. The other 12 blocks can be bought one by one (€0.49, or 3 for €1.00 in Spain) or all come with Pro (€1.99/month or €14.99/year in Spain, with 7 days free if you haven&#x27;t used the trial). Pro removes every ad except the banner on the phone used as a station; skins are sold separately.</p></details>
+  <details><summary>Can I control my PC from my phone?</summary><p>Partly: in the Remote tab, with the PC on your Wi-Fi, you skip tracks, change the volume, see what&#x27;s playing, fire keyboard shortcuts (Game Bar, record the last 30 s, screenshot…) and lock the PC; in the Processes block you close a program after confirming. You can also allow or deny Claude Code&#x27;s permission requests. It doesn&#x27;t move the mouse or show the PC&#x27;s screen.</p></details>
+  <details><summary>Is there a version for Android or Mac?</summary><p>Not to download yet: the Android app is in a closed test on Google Play and the Mac agent (&quot;PC Monitor Link&quot;) is in Apple&#x27;s review. Today, PC Monitor is for iPhone and iPad with a Windows PC.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6831380821"><img src="img/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
+  </div>
+  <div class="foot">PC Monitor 1.0.5 for iPhone and iPad, by Gabriel Micó Victoria. Windows agent on the Microsoft Store. Not an official app of any brand.<br><a href="soporte.html#en">Help and support</a> · <a href="privacidad.html">Privacy policy</a> · <a href="https://cdpoma.github.io/pc-monitor/" hreflang="es">Español</a></div>
+</main>
+</body>
+</html>

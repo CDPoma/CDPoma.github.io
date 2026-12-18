@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Domotic: home automation app for all your devices and brands</title>
+<meta name="description" content="Domotic is a home automation app for iPhone and iPad: lights, plugs, IP cameras, locks, climate and breaker panel from many brands, over WiFi, Bluetooth or Matter.">
+<link rel="canonical" href="https://cdpoma.github.io/domotic/en.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/domotic/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/domotic/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/domotic/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6829186031">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Domotic">
+<meta property="og:url" content="https://cdpoma.github.io/domotic/en.html">
+<meta property="og:title" content="Domotic: home automation app for all your devices and brands">
+<meta property="og:description" content="Domotic is a home automation app for iPhone and iPad: lights, plugs, IP cameras, locks, climate and breaker panel from many brands, over WiFi, Bluetooth or Matter.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://cdpoma.github.io/domotic/og-en.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Domotic icon and two screenshots: the main screen with power, energy and cost today and cards for a camera, a lock, heating, a washer and blinds, and the “Add device” sheet with WiFi, Bluetooth, Matter, IP camera and brand account">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Domotic: home automation app for all your devices and brands">
+<meta name="twitter:description" content="Domotic is a home automation app for iPhone and iPad: lights, plugs, IP cameras, locks, climate and breaker panel from many brands, over WiFi, Bluetooth or Matter.">
+<meta name="twitter:image" content="https://cdpoma.github.io/domotic/og-en.jpg">
+<meta name="twitter:image:alt" content="Domotic icon and two screenshots: the main screen with power, energy and cost today and cards for a camera, a lock, heating, a washer and blinds, and the “Add device” sheet with WiFi, Bluetooth, Matter, IP camera and brand account">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/domotic/en.html#pagina",
+      "url": "https://cdpoma.github.io/domotic/en.html",
+      "name": "Domotic: home automation app for all your devices and brands",
+      "description": "Domotic is a home automation app for iPhone and iPad: lights, plugs, IP cameras, locks, climate and breaker panel from many brands, over WiFi, Bluetooth or Matter.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-18",
+      "about": {
+        "@id": "https://cdpoma.github.io/domotic/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/domotic/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/domotic/og-en.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/domotic/support.html",
+        "https://cdpoma.github.io/domotic/privacy.html",
+        "https://apps.apple.com/app/id6829186031"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/domotic/#app",
+      "name": "Domotic",
+      "url": "https://cdpoma.github.io/domotic/",
+      "image": "https://cdpoma.github.io/domotic/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/domotic/img/domotic-en-1.webp",
+        "https://cdpoma.github.io/domotic/img/domotic-en-2.webp",
+        "https://cdpoma.github.io/domotic/img/domotic-en-3.webp",
+        "https://cdpoma.github.io/domotic/img/domotic-en-4.webp",
+        "https://cdpoma.github.io/domotic/img/domotic-en-5.webp",
+        "https://cdpoma.github.io/domotic/img/domotic-en-6.webp",
+        "https://cdpoma.github.io/domotic/img/domotic-en-7.webp",
+        "https://cdpoma.github.io/domotic/img/domotic-en-8.webp"
+      ],
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "Home automation",
+      "operatingSystem": "iOS, iPadOS",
+      "softwareRequirements": "iOS or iPadOS 15.0 or later; Matter, iOS 17.6 or later; devices on the same WiFi, nearby over Bluetooth or with Matter",
+      "softwareVersion": "1.0.9",
+      "inLanguage": [
+        "es",
+        "en",
+        "pt-BR",
+        "de",
+        "fr",
+        "it"
+      ],
+      "dateModified": "2026-12-18",
+      "description": "Domotic is a home automation app for iPhone and iPad that puts the devices in your home, from different brands, on one screen: lights, the breaker panel (circuit breakers, RCDs and meters), smart plugs, IP cameras, door locks, security sensors, thermostats and air conditioners, blinds, car chargers, solar panels, batteries and appliances. It finds them over your home WiFi, Bluetooth or Matter, tells you what each one is and puts it in its own tab: Lighting, Breaker panel, Appliances, Plugs, Security, Climate, Blinds or Energy. When adding a device it first tries the brand's own protocol, then Matter and finally Home Assistant or the brand account; if you already had the device another way, it does not duplicate it: it merges it with the one you had. It talks to your devices directly over your network, not through the brand's cloud, and it has no sign-up or account of its own: keys go to the iPhone Keychain. There is a cloud only if you add an appliance brand account (SmartThings, LG ThinQ, Home Connect or Miele) or sign in once with Xiaomi to get a device key. If you turn it on in Settings, it also controls: switches and dims lights, opens and resets circuits, raises and lowers blinds or pauses an appliance. Switching is off by default, cutting a circuit needs a 2-second hold and circuits you mark as critical are never switched. Away from home, a phone that stays at home as the Station reads your devices and publishes their state online, and another phone, as the Remote, watches it with a code; with the administrator code, it can also control. Domotic is free with ads. Domotic Pro ($1.99/month or $12.99/year in the US) removes every ad except the one on the Station screen and always opens the charts. The twenty colour themes are a separate purchase. It is not an official app of any brand.",
+      "keywords": "home automation, home automation app, smart home, Matter, Thread, breaker panel, circuit breaker, RCD, smart plug, smart bulb, IP camera, ONVIF, RTSP, door lock, thermostat, blinds, EV charger, solar panels, energy monitor, Shelly, Tuya, Sonoff, Tasmota, ESPHome, Philips Hue, Home Assistant, Zigbee2MQTT, station and remote",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "People with smart devices from several brands at home (lights, plugs, breaker panel, cameras, locks, climate, energy and appliances) who want to run them together from an iPhone or iPad, including away from home"
+      },
+      "featureList": [
+        "Your whole home on one screen: at the top, power now, energy today and, if you enter your price per kWh, today's cost in your phone's region currency; below, each device in its tab with its readings in large numbers.",
+        "Add devices without picking a brand: “Add device” asks how the device connects (WiFi, Bluetooth, Matter, IP camera or brand account), finds it and tells you what it is; if it does not show up, type its IP or choose what kind of device it is.",
+        "Lights: a brightness slider and a colour (or white) slider on each light, and an “All” strip that switches and dims every light at once.",
+        "Breaker panel and energy use: power, voltage, current, energy today, leakage and trips of circuit breakers, RCDs, metering relays, plugs and meters.",
+        "IP cameras: a picture on the card and full-screen live video over ONVIF or RTSP, with arrows and zoom if the camera can pan and tilt. Nothing is recorded and the video never leaves your network.",
+        "Security: door locks, door/window and motion sensors, and smoke, CO, water leak and freeze detectors that alert you at once (smoke, CO and water also with a red screen).",
+        "Climate, blinds and energy: thermostats, air conditioners, fans and air purifiers; blinds, curtains and garage doors; car chargers, water heaters, heat pumps, solar panels and batteries.",
+        "Appliances: which program they are on and how long is left; at most, pause and resume (anything that heats, like the oven, hob or microwave, is never resumed: it can only be switched off). It never starts a cycle or switches off the fridge.",
+        "Station and Remote: a phone at home, plugged in with the app open, reads your devices and publishes their state (every 5 s while someone is watching, every 5 min otherwise); another phone watches from anywhere with a 10-character code, and with the administrator code (12) it can also control. The Station has its own screen with large readings, in portrait or landscape.",
+        "Alerts on your phone: power cut, power back, tripped breaker or RCD, high leakage, device alarm, station down, smoke, CO, water leak and freeze; you choose which ones.",
+        "Charts and history: for the whole home, each device and each circuit, by day, week, month and year (with Pro, or after a rewarded ad each time). History is saved on your phone for everyone.",
+        "Colour themes: twenty themes that change the colours of the whole app, besides the free default one."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Domotic (free, with ads)",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Find, add, read and control devices, with Station, Remote and alerts; with ads.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "US"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Domotic Pro monthly",
+          "price": "1.99",
+          "priceCurrency": "USD",
+          "description": "No ads except the one on the Station screen, and charts always open.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "US"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Domotic Pro yearly",
+          "price": "12.99",
+          "priceCurrency": "USD",
+          "description": "No ads except the one on the Station screen, and charts always open.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "US"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "12.99",
+            "priceCurrency": "USD",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6829186031"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6829186031"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/domotic/support.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/domotic/en.html#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/domotic/en.html#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which home automation app puts devices from different brands on one screen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Domotic, for iPhone and iPad. It brings together lights, the breaker panel, plugs, IP cameras, locks, sensors, climate, blinds, energy and appliances from several brands, over WiFi, Bluetooth or Matter. It finds them, says what each one is and puts each in its own tab, with no account. It is free with ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Domotic work with Matter? And Thread?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In “Add → Matter (scan QR)” you scan the device's QR code and Domotic runs it locally, with no account or cloud; if it was already in Apple Home, Google Home or Alexa, it keeps working there. It needs iOS 17.6 or later. WiFi and Ethernet devices join directly; Thread devices need a Border Router on your network (a HomePod, an Apple TV or another Thread router)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an account or internet to use Domotic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It has no sign-up or account of its own, and at home it talks to your devices over your network or Bluetooth, without internet. Internet is needed for the Station and Remote, alerts, brand accounts, getting the Xiaomi key, the free version's ads and purchases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I see and control my home and breaker panel from away?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with two phones: one stays at home as the Station (plugged in, with the app open and WiFi or mobile data) and publishes the state every 5 seconds while someone is watching; the other, as the Remote, watches with a 10-character code or a QR code. With the administrator code it can also control, under the same rules as at home. Cameras are not shown on the Remote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Domotic free? How much is Pro and what does it remove?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is free with ads. Domotic Pro costs $1.99 a month or $12.99 a year in the US (€1.99 or €14.99 in Spain). It removes every ad except the one on the Station screen and always opens the charts. Without Pro, adding each device, opening the charts and choosing Station or Remote ask for a rewarded ad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with Shelly, Tuya / Smart Life, Sonoff, Tasmota or ESPHome?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes: Shelly over WiFi (Gen1 to Gen4) and Bluetooth, Tuya / Smart Life locally (3.1 to 3.5, with the devId and local_key), Sonoff in DIY mode, Tasmota and ESPHome. Also Philips Hue (through its bridge), deCONZ, LIFX, WiZ, Yeelight, Nanoleaf, WLED, Twinkly, Elgato, Home Assistant and Zigbee2MQTT. Tested with simulators of each protocol, not yet with real devices."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with IP cameras? Is video recorded?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, with ONVIF or RTSP cameras (Tapo, Reolink, Hikvision, Dahua, Imou, Foscam, Eufy with RTSP…), using the camera's own username and password. Video goes straight from the camera to your phone inside your network: it is not recorded, there is no video history and it does not pass through any server."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with Alexa, Google Home or HomeKit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It does not control them: Domotic is not a smart speaker, it is another app for your devices. Matter devices join through Matter, and if your devices are in Home Assistant or Zigbee2MQTT, Domotic reads them from there."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#34d399;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#047857;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="./" hreflang="es" lang="es">Español</a>
+  <div class="marca"><img src="icon.png" alt="Domotic" width="64" height="64"></div>
+  <h1>Domotic: home automation on your iPhone, all your devices in one app</h1>
+  <p class="sub">Lights, breaker panel, smart plugs, cameras, locks, climate, blinds, energy and appliances from different brands, over WiFi, Bluetooth or Matter, with no sign-up. With a phone at home as the Station, you see and control them from anywhere too.<br><small>Updated <time datetime="2026-12-18">December 18, 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6829186031"><img src="img/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
+  </div>
+  <p class="nota">Free on the App Store, for iPhone and iPad. Optional Domotic Pro: $1.99/month or $12.99/year in the US; local App Store price elsewhere. There is no Android version.</p>
+  <nav class="enlaces"><a href="#support">Help and support</a> · <a href="#privacy">Privacy policy</a></nav>
+  <nav class="toc" aria-label="On this page">On this page: <a href="#resumen">The problem</a> · <a href="#what">What it is</a> · <a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#compat">Compatibility</a> · <a href="#pricing">Pricing</a> · <a href="#platforms">Platforms</a> · <a href="#privacy">Privacy</a> · <a href="#support">Support</a> · <a href="#no">What it does not do</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">In short</h2>
+  <div class="card"><dl class="resumen">
+    <dt>What problem it solves</dt><dd>Every smart home brand has its own app: one for the bulbs, one for the plugs, one for the camera, one for the washer. Domotic brings all those devices into one app and shows at a glance how much power your home is using, what is on, what is open and whether any alarm has gone off, even when you are away.</dd>
+    <dt>Who it is for</dt><dd>People with smart devices from several brands at home (Matter, Shelly, Tuya / Smart Life, Philips Hue, Sonoff, Tasmota, ONVIF cameras…) who want to run them together without another account, and anyone who wants to watch their breaker panel and energy use from their phone, even far from home.</dd>
+    <dt>What makes it different</dt><dd>It talks to each device locally, with no account of its own and no brand cloud; it puts each device in its own tab and never duplicates it, even if it arrives two ways; camera video never leaves your network; and with an old phone as the Station you see and control your home from anywhere, even devices that only have Bluetooth. And it is careful: switching is off by default, critical circuits are never touched and it never starts an appliance cycle or switches off the fridge.</dd>
+  </dl></div>
+
+  <h2 id="what">What is Domotic</h2>
+  <div class="card">
+    <p>Domotic is a home automation app for iPhone and iPad that puts the devices in your home, from different brands, on one screen: lights, the breaker panel (circuit breakers, RCDs and meters), smart plugs, IP cameras, door locks, security sensors, thermostats and air conditioners, blinds, car chargers, solar panels, batteries and appliances. It finds them over your home WiFi, Bluetooth or Matter, tells you what each one is and puts it in its own tab: Lighting, Breaker panel, Appliances, Plugs, Security, Climate, Blinds or Energy.</p>
+    <p>When adding a device it first tries the brand&#x27;s own protocol, then Matter and finally Home Assistant or the brand account; if you already had the device another way, it does not duplicate it: it merges it with the one you had. It talks to your devices directly over your network, not through the brand&#x27;s cloud, and it has no sign-up or account of its own: keys go to the iPhone Keychain. There is a cloud only if you add an appliance brand account (SmartThings, LG ThinQ, Home Connect or Miele) or sign in once with Xiaomi to get a device key.</p>
+    <p>If you turn it on in Settings, it also controls: switches and dims lights, opens and resets circuits, raises and lowers blinds or pauses an appliance. Switching is off by default, cutting a circuit needs a 2-second hold and circuits you mark as critical are never switched. Away from home, a phone that stays at home as the Station reads your devices and publishes their state online, and another phone, as the Remote, watches it with a code; with the administrator code, it can also control.</p>
+    <p>Domotic is free with ads. Domotic Pro ($1.99/month or $12.99/year in the US) removes every ad except the one on the Station screen and always opens the charts. The twenty colour themes are a separate purchase. It is not an official app of any brand.</p>
+  </div>
+
+  <h2 id="screenshots">Screenshots</h2>
+  <div class="capturas">
+    <figure><img src="img/domotic-en-1.webp" alt="Domotic main screen with “Add device”, “Link”, themes and settings; at the top 11.36 kW now, 32.8 kWh today and $5.57 cost today; under Favorites, the front door camera (demo), the front door lock locked, heating at 20.5 °C, the washer running with 38 min left, two breaker panel lines, a floor lamp and living room blinds" width="440" height="956" loading="lazy" decoding="async"><figcaption>Your whole home, one screen</figcaption></figure>
+    <figure><img src="img/domotic-en-2.webp" alt="Security tab: the front door camera, the front door lock, a window sensor, a motion sensor, a smoke detector and a water leak sensor, each with its state" width="440" height="956" loading="lazy" decoding="async"><figcaption>Camera, lock and sensors</figcaption></figure>
+    <figure><img src="img/domotic-en-3.webp" alt="Energy tab: the car charger charging with a stop button, solar panels, the home battery, the water heater with a 1-hour boost button, the heat pump and the electricity tariff" width="440" height="956" loading="lazy" decoding="async"><figcaption>Car charger and solar</figcaption></figure>
+    <figure><img src="img/domotic-en-4.webp" alt="Climate tab: heating with its target temperature and − and + buttons, an air conditioner in cooling mode, a room sensor with temperature, humidity, pressure and light, and an air purifier with its filter level and three speeds" width="440" height="956" loading="lazy" decoding="async"><figcaption>Thermostat and air conditioning</figcaption></figure>
+    <figure><img src="img/domotic-en-5.webp" alt="Appliances tab: the washer running (cotton, washing, 38 min left) with “Pause”, TV, oven, dryer off, fridge protected with a padlock and a robot vacuum cleaning with “Pause” and “Go to dock”" width="440" height="956" loading="lazy" decoding="async"><figcaption>Your washer: time left</figcaption></figure>
+    <figure><img src="img/domotic-en-6.webp" alt="Blinds tab: two blinds at different positions, a living room curtain and the garage door, which asks for confirmation before moving, each with up, stop and down buttons" width="440" height="956" loading="lazy" decoding="async"><figcaption>Blinds in one tap</figcaption></figure>
+    <figure><img src="img/domotic-en-7.webp" alt="“Add device” sheet, “How does your device connect?”, with five ways: WiFi, Bluetooth, Matter (scan QR), IP camera with ONVIF or RTSP and brand account for appliances" width="440" height="956" loading="lazy" decoding="async"><figcaption>Matter, cameras and brands</figcaption></figure>
+    <figure><img src="img/domotic-en-8.webp" alt="Lighting tab with a light colour theme: the “All” strip with brightness and colour for every light, and four lights with their own brightness and colour or white" width="440" height="956" loading="lazy" decoding="async"><figcaption>One control for every light</figcaption></figure>
+  </div>
+
+  <h2 id="features">What you get</h2>
+  <ul>
+    <li><strong>Your whole home on one screen:</strong> at the top, power now, energy today and, if you enter your price per kWh, today&#x27;s cost in your phone&#x27;s region currency; below, each device in its tab with its readings in large numbers.</li>
+    <li><strong>Add devices without picking a brand:</strong> “Add device” asks how the device connects (WiFi, Bluetooth, Matter, IP camera or brand account), finds it and tells you what it is; if it does not show up, type its IP or choose what kind of device it is.</li>
+    <li><strong>Lights:</strong> a brightness slider and a colour (or white) slider on each light, and an “All” strip that switches and dims every light at once.</li>
+    <li><strong>Breaker panel and energy use:</strong> power, voltage, current, energy today, leakage and trips of circuit breakers, RCDs, metering relays, plugs and meters.</li>
+    <li><strong>IP cameras:</strong> a picture on the card and full-screen live video over ONVIF or RTSP, with arrows and zoom if the camera can pan and tilt. Nothing is recorded and the video never leaves your network.</li>
+    <li><strong>Security:</strong> door locks, door/window and motion sensors, and smoke, CO, water leak and freeze detectors that alert you at once (smoke, CO and water also with a red screen).</li>
+    <li><strong>Climate, blinds and energy:</strong> thermostats, air conditioners, fans and air purifiers; blinds, curtains and garage doors; car chargers, water heaters, heat pumps, solar panels and batteries.</li>
+    <li><strong>Appliances:</strong> which program they are on and how long is left; at most, pause and resume (anything that heats, like the oven, hob or microwave, is never resumed: it can only be switched off). It never starts a cycle or switches off the fridge.</li>
+    <li><strong>Station and Remote:</strong> a phone at home, plugged in with the app open, reads your devices and publishes their state (every 5 s while someone is watching, every 5 min otherwise); another phone watches from anywhere with a 10-character code, and with the administrator code (12) it can also control. The Station has its own screen with large readings, in portrait or landscape.</li>
+    <li><strong>Alerts on your phone:</strong> power cut, power back, tripped breaker or RCD, high leakage, device alarm, station down, smoke, CO, water leak and freeze; you choose which ones.</li>
+    <li><strong>Charts and history:</strong> for the whole home, each device and each circuit, by day, week, month and year (with Pro, or after a rewarded ad each time). History is saved on your phone for everyone.</li>
+    <li><strong>Colour themes:</strong> twenty themes that change the colours of the whole app, besides the free default one.</li>
+  </ul>
+
+  <h2 id="compat">Compatibility: which devices it reads and controls</h2>
+  <p>Domotic speaks each device&#x27;s local protocol and, for appliances only, its brand account. This is the full list of what the version 1.0.9 code can read and control. To be frank: so far it has been tested against simulators of each protocol (many also on an iPhone against simulated devices on a home network) and not yet with the real devices or any certified Matter device; anything marked “experimental” is also marked that way in the app. Not every model of each brand works and some are read-only (the app says so and does not offer switching).</p>
+  <div class="compat">
+    <div><h3>Matter (WiFi, Ethernet or Thread with a Border Router), local and with no account</h3><ul><li>Lights: on/off, dimmable, colour temperature and colour</li><li>Plugs and fixed relays, including dimmable ones</li><li>Door locks (lock and unlock only)</li><li>Door or window, motion, smoke and CO, water leak, freeze and rain sensors; water valves</li><li>Thermostats, air conditioners, fans and air purifiers</li><li>Temperature, humidity, pressure, light and air quality sensors</li><li>Blinds, curtains, doors and closures</li><li>Car chargers, water heaters, heat pumps, solar panels, batteries, energy management and tariff</li><li>Fridges and cabinets, washers, dryers, dishwashers, ovens, hobs and cooktops, microwaves, hoods and robot vacuums</li><li>Electrical meters and the grid meter</li><li>Buttons</li><li>Cameras and video doorbells: detected and labelled; no video yet</li></ul></div>
+    <div><h3>WiFi lights</h3><ul><li>Philips Hue, through its bridge (including the Zigbee lights paired to it)</li><li>Phoscon / deCONZ (ConBee, RaspBee): its Zigbee lights from any brand</li><li>LIFX</li><li>WiZ / Philips WiZ</li><li>Yeelight / Xiaomi, with “LAN Control” on</li><li>Nanoleaf</li><li>WLED</li><li>Twinkly</li><li>Elgato Key Light</li><li>Govee, with “LAN Control” (experimental)</li><li>Magic Home / LEDnet (experimental)</li><li>TP-Link Tapo and Kasa, lights and plugs, with your TP-Link account (experimental)</li></ul></div>
+    <div><h3>Bluetooth lights (experimental)</h3><ul><li>Philips Hue without a bridge (in pairing mode)</li><li>Govee</li><li>Cheap Bluetooth LED bulbs and strips (the ones run by apps like Happy Lighting, Magic Home BLE or LED BLE)</li></ul></div>
+    <div><h3>Breaker panel, plugs and relays over WiFi</h3><ul><li>Shelly Gen1, Gen2, Gen3 and Gen4 (Plus, Pro, Mini…), with or without a password</li><li>Tuya / Smart Life locally, versions 3.1 to 3.5, with the device&#x27;s devId and local_key (one connection at a time; 3.1 is read-only)</li><li>Sonoff in DIY mode, unencrypted</li><li>Tasmota, with or without a password</li><li>ESPHome (web_server), with or without a password</li></ul></div>
+    <div><h3>Breaker panel, plugs and sensors over Bluetooth</h3><ul><li>Shelly with Bluetooth (with “RPC” turned on in its app)</li><li>SwitchBot Plug Mini and Relay Switch</li><li>Voltcraft SEM6000 (with its PIN)</li><li>Atorch (measures only)</li><li>BTHome / Shelly BLU sensors</li><li>Tuya over Bluetooth (experimental)</li><li>DIY ESP32 Bluetooth ↔ RS485 bridge</li></ul></div>
+    <div><h3>Energy meters (Modbus)</h3><ul><li>Eastron SDM120 and SDM630 over Modbus TCP</li><li>The same through a WiFi‑RS485 gateway (Modbus RTU) or the ESP32 Bluetooth bridge</li><li>Other Modbus meters, by entering their register map</li></ul></div>
+    <div><h3>Integrations</h3><ul><li>Home Assistant, with a token</li><li>MQTT 3.1.1: Zigbee2MQTT, Tasmota and Shelly</li></ul></div>
+    <div><h3>IP cameras, on your network</h3><ul><li>Any camera with ONVIF (Profile S and T) or an RTSP address</li><li>With their known stream paths: Tapo (TP-Link), Reolink, Hikvision, Annke, Dahua, Amcrest, Imou, Foscam and Eufy (RTSP models only)</li></ul></div>
+    <div><h3>Xiaomi / Mi Home, locally with the token (experimental)</h3><ul><li>Plugs with energy metering</li><li>Bulbs</li><li>Air purifiers, fans and dehumidifiers</li><li>Robot vacuums</li></ul></div>
+    <div><h3>Appliances through the brand account</h3><ul><li>Samsung SmartThings (personal token)</li><li>LG ThinQ (personal token and country)</li><li>Home Connect (Bosch, Siemens, Neff)</li><li>Miele</li></ul></div>
+  </div>
+  <p class="nota">Not supported directly: devices that only work through their brand&#x27;s cloud (Wyze, eufy, Ring, Meross, Nest, Netatmo, Somfy, Sonos…), Alexa, Google Home and HomeKit (unless it is Matter), IKEA TRÅDFRI directly (yes through the Hue bridge), Zigbee or Z-Wave without a gateway, the Smart Life and eWeLink clouds, encrypted Sonoff devices, Tuya Bluetooth switches, direct-cable Modbus, MQTT over TLS and Matter camera video. Domotic is independent: it is not an official app of any of these brands and the names belong to their owners.</p>
+
+  <h2 id="pricing">Free and Domotic Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Domotic Pro in the United States</th><td>$1.99</td><td>$12.99</td></tr>
+      <tr><th scope="row">Domotic Pro in Spain</th><td>€1.99</td><td>€14.99</td></tr>
+      <tr><th scope="row">Domotic Pro in Mexico</th><td>39 MXN</td><td>299 MXN</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Free: find, add, read and control your devices over WiFi, Bluetooth and Matter, with Station, Remote and alerts. It shows a banner at the bottom and a full-screen ad on 1 in 4 launches (never on the first one or with the Station on).</p>
+  <p>Without Pro, adding each device, opening the charts and choosing what the phone will be (Station or Remote) go through a rewarded ad that you choose to watch. History is saved either way, with or without Pro.</p>
+  <p>Pro removes every ad except the one on the Station screen, which keeps its ad even with Pro, and always opens the charts. It is a subscription that renews automatically unless you cancel at least 24 hours before it ends, in your Apple account settings; “Restore purchases” brings it back on another device.</p>
+  <p>Colour themes are separate, with no subscription: €0.49 each or €0.99 for a pack of 3 of your choice in Spain; elsewhere, the local App Store price. Pro does not include them.</p>
+  <p>In other countries, the local price is shown in the app before you pay.</p>
+
+  <h2 id="platforms">Platforms and requirements</h2>
+  <ul>
+    <li><strong>iPhone and iPad:</strong> iOS and iPadOS 15.0 or later. Matter needs iOS 17.6 or later.</li>
+    <li><strong>Android:</strong> There is no Android version.</li>
+    <li><strong>App languages:</strong> Spanish (Spain and Latin America), English, Brazilian Portuguese, German, French and Italian; it follows the phone&#x27;s language.</li>
+    <li><strong>Connection:</strong> your home WiFi, Bluetooth or Matter for your devices; internet only for Station and Remote, alerts, brand accounts, the Xiaomi key, ads and purchases.</li>
+  </ul>
+
+  <h2 id="privacy">Privacy</h2>
+  <p>Domotic asks for no account, name, email or phone number. Your devices, their keys (in the iPhone Keychain) and their history stay on your phone, and camera video goes straight from the camera to your phone without being recorded. Something goes online only if you turn on the Station or the Remote (the state of your devices and a summary of their history, under a random code; never camera images or keys), alerts or a brand account. The free version shows Google AdMob ads, with your consent where the law requires it; RevenueCat handles purchases and Firebase Analytics counts usage. This page uses no cookies or tracking. Full details in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2 id="support">Support</h2>
+  <p>If your device does not show up: make sure it is on, on the same WiFi as the phone (or close by, if it is Bluetooth), that Domotic has local network and Bluetooth permission, and that no other app is connected to it (many accept only one connection). For a camera, turn on ONVIF or RTSP in the camera itself. If it still does not appear, tap “Can’t find yours?” and type its IP or choose what kind of device it is. For a device question, tell us the brand, model, how you connect it and your iPhone model. User guide and technical questions on the <a href="support.html">support page</a>. Write to <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">What it does not do Domotic</h2>
+  <ul>
+    <li>It is not a security system and does not replace electrical protection: circuit breakers and RCDs protect without the app, and many “WiFi breakers” are metering relays that do not protect. Alerts can be delayed or not arrive.</li>
+    <li>It never starts a washer, dryer, dishwasher, oven, hob or microwave cycle (it only pauses and resumes what does not heat; anything that heats can only be switched off), never switches off the fridge or freezer and never changes a lock&#x27;s users or PINs.</li>
+    <li>It does not unlock a door from the app unless you allow it lock by lock, with Face ID or fingerprint; from away, it also needs the administrator code and a 60-second one-time code.</li>
+    <li>It does not record video or show cameras on the Remote: video is only viewable inside your network. Matter camera video does not open yet.</li>
+    <li>It is not a smart speaker and does not control Alexa, Google Home or HomeKit, and it does not reach brand clouds such as Ring, Wyze or Meross; Matter devices, yes.</li>
+    <li>It does not read with the app closed: the Station needs the app open, the phone plugged in and WiFi or mobile data; if the power goes, it can only alert you with a SIM.</li>
+    <li>It is not an official app of any brand and there is no Android version.</li>
+  </ul>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <details><summary>Which home automation app puts devices from different brands on one screen?</summary><p>Domotic, for iPhone and iPad. It brings together lights, the breaker panel, plugs, IP cameras, locks, sensors, climate, blinds, energy and appliances from several brands, over WiFi, Bluetooth or Matter. It finds them, says what each one is and puts each in its own tab, with no account. It is free with ads.</p></details>
+  <details><summary>Does Domotic work with Matter? And Thread?</summary><p>Yes. In “Add → Matter (scan QR)” you scan the device&#x27;s QR code and Domotic runs it locally, with no account or cloud; if it was already in Apple Home, Google Home or Alexa, it keeps working there. It needs iOS 17.6 or later. WiFi and Ethernet devices join directly; Thread devices need a Border Router on your network (a HomePod, an Apple TV or another Thread router).</p></details>
+  <details><summary>Do I need an account or internet to use Domotic?</summary><p>It has no sign-up or account of its own, and at home it talks to your devices over your network or Bluetooth, without internet. Internet is needed for the Station and Remote, alerts, brand accounts, getting the Xiaomi key, the free version&#x27;s ads and purchases.</p></details>
+  <details><summary>Can I see and control my home and breaker panel from away?</summary><p>Yes, with two phones: one stays at home as the Station (plugged in, with the app open and WiFi or mobile data) and publishes the state every 5 seconds while someone is watching; the other, as the Remote, watches with a 10-character code or a QR code. With the administrator code it can also control, under the same rules as at home. Cameras are not shown on the Remote.</p></details>
+  <details><summary>Is Domotic free? How much is Pro and what does it remove?</summary><p>It is free with ads. Domotic Pro costs $1.99 a month or $12.99 a year in the US (€1.99 or €14.99 in Spain). It removes every ad except the one on the Station screen and always opens the charts. Without Pro, adding each device, opening the charts and choosing Station or Remote ask for a rewarded ad.</p></details>
+  <details><summary>Does it work with Shelly, Tuya / Smart Life, Sonoff, Tasmota or ESPHome?</summary><p>Yes: Shelly over WiFi (Gen1 to Gen4) and Bluetooth, Tuya / Smart Life locally (3.1 to 3.5, with the devId and local_key), Sonoff in DIY mode, Tasmota and ESPHome. Also Philips Hue (through its bridge), deCONZ, LIFX, WiZ, Yeelight, Nanoleaf, WLED, Twinkly, Elgato, Home Assistant and Zigbee2MQTT. Tested with simulators of each protocol, not yet with real devices.</p></details>
+  <details><summary>Does it work with IP cameras? Is video recorded?</summary><p>Yes, with ONVIF or RTSP cameras (Tapo, Reolink, Hikvision, Dahua, Imou, Foscam, Eufy with RTSP…), using the camera&#x27;s own username and password. Video goes straight from the camera to your phone inside your network: it is not recorded, there is no video history and it does not pass through any server.</p></details>
+  <details><summary>Does it work with Alexa, Google Home or HomeKit?</summary><p>It does not control them: Domotic is not a smart speaker, it is another app for your devices. Matter devices join through Matter, and if your devices are in Home Assistant or Zigbee2MQTT, Domotic reads them from there.</p></details>
+  <details><summary>Can Domotic unlock my door or reset a circuit breaker?</summary><p>Only if you turn it on. Switching is off by default; cutting needs a 2-second hold and critical circuits are never switched. Unlocking is allowed lock by lock and needs Face ID or fingerprint; from away, also the administrator code and a 60-second one-time code.</p></details>
+  <details><summary>Does it work with Xiaomi or Mi Home?</summary><p>Experimentally: plugs with energy metering, bulbs, air purifiers, fans, dehumidifiers and robot vacuums, locally and without the cloud, with each device&#x27;s token. You get it once by signing in with your Xiaomi account (the password goes straight to Xiaomi and is not stored) or paste it by hand.</p></details>
+  <details><summary>What does it do with the washer, fridge or oven?</summary><p>It shows their state, the program and the time left and, at most, pauses and resumes a running cycle (anything that heats is never resumed). It never starts a cycle, anything that heats can only be switched off, and the fridge and freezer are never switched off.</p></details>
+  <details><summary>Is there Domotic for Android?</summary><p>No. Domotic is an iPhone and iPad app (iOS 15 or later; Matter, from iOS 17.6).</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6829186031"><img src="img/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
+  </div>
+  <div class="foot">Domotic is an independent app: it is not official for any brand and the names mentioned belong to their owners. It does not replace electrical protection, an alarm or a qualified electrician.<br><a href="support.html">Help and support</a> · <a href="privacy.html">Privacy policy</a> · <a href="https://cdpoma.github.io/domotic/" hreflang="es">Español</a></div>
+</main>
+</body>
+</html>

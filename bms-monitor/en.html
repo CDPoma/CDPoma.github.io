@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BMS Monitor: LiFePO4 battery BMS app over Bluetooth &amp; Wi-Fi</title>
+<meta name="description" content="BMS Monitor reads your LiFePO4 battery&#x27;s BMS over Bluetooth (JBD, JK, Daly, LiTime, Renogy and 43 more families) and shows it remotely via an old phone.">
+<link rel="canonical" href="https://cdpoma.github.io/bms-monitor/en.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/bms-monitor/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/bms-monitor/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/bms-monitor/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6806807695">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BMS Monitor">
+<meta property="og:url" content="https://cdpoma.github.io/bms-monitor/en.html">
+<meta property="og:title" content="BMS Monitor: LiFePO4 battery BMS app over Bluetooth &amp; Wi-Fi">
+<meta property="og:description" content="BMS Monitor reads your LiFePO4 battery&#x27;s BMS over Bluetooth (JBD, JK, Daly, LiTime, Renogy and 43 more families) and shows it remotely via an old phone.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:image" content="https://cdpoma.github.io/bms-monitor/og-en.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BMS Monitor icon and two screenshots: the main screen with the battery&#x27;s charge, voltage and capacity, and the prompt to set up an old phone as a station">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BMS Monitor: LiFePO4 battery BMS app over Bluetooth &amp; Wi-Fi">
+<meta name="twitter:description" content="BMS Monitor reads your LiFePO4 battery&#x27;s BMS over Bluetooth (JBD, JK, Daly, LiTime, Renogy and 43 more families) and shows it remotely via an old phone.">
+<meta name="twitter:image" content="https://cdpoma.github.io/bms-monitor/og-en.jpg">
+<meta name="twitter:image:alt" content="BMS Monitor icon and two screenshots: the main screen with the battery&#x27;s charge, voltage and capacity, and the prompt to set up an old phone as a station">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/bms-monitor/en.html#pagina",
+      "url": "https://cdpoma.github.io/bms-monitor/en.html",
+      "name": "BMS Monitor: LiFePO4 battery BMS app over Bluetooth & Wi-Fi",
+      "description": "BMS Monitor reads your LiFePO4 battery's BMS over Bluetooth (JBD, JK, Daly, LiTime, Renogy and 43 more families) and shows it remotely via an old phone.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-17",
+      "about": {
+        "@id": "https://cdpoma.github.io/bms-monitor/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/bms-monitor/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/bms-monitor/og-en.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/bms-monitor/support.html",
+        "https://cdpoma.github.io/bms-monitor/support.html#privacy",
+        "https://apps.apple.com/app/id6806807695",
+        "https://play.google.com/store/apps/details?id=com.bmsmonitor.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/bms-monitor/#app",
+      "name": "BMS Monitor",
+      "url": "https://cdpoma.github.io/bms-monitor/",
+      "image": "https://cdpoma.github.io/bms-monitor/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/bms-monitor/img/bms-monitor-en-1.webp",
+        "https://cdpoma.github.io/bms-monitor/img/bms-monitor-en-2.webp",
+        "https://cdpoma.github.io/bms-monitor/img/bms-monitor-en-3.webp",
+        "https://cdpoma.github.io/bms-monitor/img/bms-monitor-en-4.webp",
+        "https://cdpoma.github.io/bms-monitor/img/bms-monitor-en-5.webp",
+        "https://cdpoma.github.io/bms-monitor/img/bms-monitor-en-6.webp"
+      ],
+      "applicationCategory": "UtilitiesApplication",
+      "applicationSubCategory": "BMS monitor for lithium batteries",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "softwareRequirements": "iOS or iPadOS 15.0 or later, or Android 7.0 or later, with Bluetooth LE; remote mode needs internet on both phones",
+      "softwareVersion": "1.2.9",
+      "inLanguage": [
+        "es",
+        "en",
+        "pt-BR",
+        "de",
+        "fr",
+        "it"
+      ],
+      "dateModified": "2026-12-17",
+      "description": "BMS Monitor is an app for iPhone, iPad and Android that reads the BMS (battery management system) of LiFePO4 and lithium-ion batteries over Bluetooth and shows live charge, voltage, current, power, temperature, cells and protections. It recognizes 48 BMS families over Bluetooth, including JBD/Xiaoxiang, JK, Daly, ANT, LiTime/Redodo, Renogy, Victron, Seplos, ECO-WORTHY, EG4 and Pylontech RT, and over Wi-Fi it reads a Victron GX or a JBD BMS with a serial-to-Wi-Fi gateway. Reading is direct: the phone talks to the BMS over Bluetooth, with no account, no manufacturer app and no servers in between, and readings and history stay on your phone. The app only reads: it never changes any BMS setting. To check the battery from far away, leave an old phone next to it, plugged in and online (Wi-Fi or mobile data), and choose \"This phone will be the STATION\": it reads the BMS and publishes the readings to Google Firebase under a random 6-character code. On your everyday phone, \"This phone will be the REMOTE MONITOR\" and that code show the battery live while you watch; when nobody is watching, the station publishes one reading every five minutes. Live readings, station mode, remote mode and Wi-Fi are free, with ads: without Pro, linking Bluetooth by hand and choosing station or remote ask you to watch one rewarded ad. Pro (€1.99/month or €14.99/year in Spain) always opens the charts, cells, cycles and battery health, and removes every ad except the one on the station screen.",
+      "keywords": "BMS app, LiFePO4 battery monitor, Bluetooth BMS, JBD, Xiaoxiang, JK BMS, Daly, ANT, LiTime, Renogy, Seplos, Victron, EG4, RV, solar, remote battery monitor, old phone as station",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Owners of LiFePO4 or lithium-ion batteries with a Bluetooth BMS: motorhomes, camper vans, boats, off-grid solar systems and DIY battery packs"
+      },
+      "featureList": [
+        "Live status: state of charge, pack voltage, charge or discharge current, power, today's peaks and approximate hours to full or to empty at the current load.",
+        "Capacity and energy: amp-hours left out of the rated capacity and the kWh remaining.",
+        "Temperature and protections: average temperature and each probe's reading, charge and discharge MOSFETs, cells the BMS is balancing and active alarms (on protocols that document them).",
+        "Cells at a glance: warning for low cells (below 2.9 V) or unbalanced cells (more than 50 mV apart) on the main screen.",
+        "Station mode and remote mode: a phone next to the battery reads it and publishes its data under a code; another phone watches it live from anywhere with internet.",
+        "Wi-Fi reading: a Victron GX over Modbus TCP or a JBD BMS with a serial-to-Wi-Fi gateway (such as an Elfin EW11) on its UART port, on your local network, without Bluetooth.",
+        "Charts and history: generation in watts with estimated sun hours and voltage, and energy charged and discharged in kWh with the Ah left, by day, week, month or year (Pro, or one rewarded ad each time).",
+        "Cells, cycles and health: each cell's voltage, the cycle count and the measured health of the battery (Pro, or one rewarded ad each time).",
+        "Savings: with your kWh price (in Settings), the money solar energy saves you, inside the charts.",
+        "Today's sun hours: tap the line on the main screen to see the hours of sun expected in your area, with Apple Weather data."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "BMS Monitor (free)",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Free download with ads: live readings over Bluetooth or Wi-Fi, station mode and remote mode.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "BMS Monitor Pro monthly",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "Charts, cells, cycles and health always open and every ad removed except the one on the station screen. Price in Spain.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "BMS Monitor Pro yearly",
+          "price": "14.99",
+          "priceCurrency": "EUR",
+          "description": "Same as monthly, billed yearly. Price in Spain.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "14.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6806807695",
+        "https://play.google.com/store/apps/details?id=com.bmsmonitor.app"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6806807695",
+        "https://play.google.com/store/apps/details?id=com.bmsmonitor.app"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/bms-monitor/support.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/bms-monitor/en.html#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/bms-monitor/en.html#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How can I monitor my LiFePO4 battery remotely if there is no Wi-Fi where the battery is?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With BMS Monitor and two phones. Leave an old phone next to the battery, plugged in and on mobile data (or any internet), with the app open as \"This phone will be the STATION\": it reads the BMS over Bluetooth and publishes the readings to Google Firebase under a 6-character code. On your phone, choose \"This phone will be the REMOTE MONITOR\" and type the code: you will see charge, voltage, current and temperatures live from anywhere. It is free; without Pro, choosing station or remote shows one rewarded ad, and the station screen shows an ad with Pro too."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which BMS brands does BMS Monitor support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It recognizes 48 BMS families over Bluetooth LE, including JBD / Xiaoxiang / Overkill, JK, Daly, ANT, LiTime / Redodo / Power Queen, Renogy, Seplos V2 and V3, ECO-WORTHY, Vatrer, TDT / Wattcycle, Felicity, EG4 LL, PACE, Pylontech RT, SOK, Super-B and Victron SmartShunt / BMV (with its encryption key). The most tested are JBD / Xiaoxiang; the rest were checked against frame captures from other projects and mostly not on the real device, so some models may not read correctly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is BMS Monitor free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Live readings, station mode, remote mode and Wi-Fi are free, with ads: without Pro, linking Bluetooth by hand and choosing station or remote ask you to watch one rewarded ad. Pro costs €1.99/month or €14.99/year in Spain (other countries see their local store price), with a 7-day trial if the store offers it to you: it always opens the charts, cells, cycles and health, and removes every ad except the one on the station screen. Without Pro, charts and cells open after watching one rewarded ad each time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can BMS Monitor read the battery over Wi-Fi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, on your local network and without Bluetooth, with two kinds of device: a Victron GX (Cerbo GX, Ekrano GX, Venus GX) with Modbus TCP turned on, and a JBD / Xiaoxiang BMS with a serial-to-Wi-Fi gateway (such as an Elfin EW11) on its UART port. Tap \"Add\", then Wi-Fi, and type the IP address and port or use \"Search my network\". It does not read each brand's own Wi-Fi modules or clouds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I change my BMS settings with BMS Monitor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. BMS Monitor only reads: it never changes protections, MOSFETs, calibration or balancing, over Bluetooth or Wi-Fi. To configure the BMS, use its manufacturer's app or software."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need the manufacturer's app, an account or a cloud server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The phone reads the BMS directly over Bluetooth, with no account and no servers in between, and the data stays on the phone. Only station and remote mode go through Google Firebase, under a random code. Since the BMS accepts a single connection at a time, close the manufacturer's app before connecting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an old phone be used as the station?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, that is what it is designed for: an iPhone or iPad on iOS 15.0 or later, or an Android phone on Android 7.0 or later, with Bluetooth LE. Leave it plugged in, next to the battery, online and with the app open (the app keeps the screen on). On Android the station runs as a foreground service and warns you if the phone needs a restart."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#4fb6fa;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#0c74c9;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="./" hreflang="es" lang="es">Español</a>
+  <div class="marca"><img src="icon.png" alt="BMS Monitor" width="64" height="64"></div>
+  <h1>BMS Monitor: your lithium battery on your phone, nearby or from anywhere</h1>
+  <p class="sub">Read your LiFePO4 or lithium-ion battery&#x27;s BMS over Bluetooth or Wi-Fi, no account needed, and use an old phone as a station to watch it live from another phone.<br><small>Updated <time datetime="2026-12-17">December 17, 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6806807695"><img src="img/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.bmsmonitor.app"><img class="play" src="img/google-play-en.png" alt="Get it on Google Play" width="168" height="65"></a>
+  </div>
+  <p class="nota">Free on the App Store (iPhone and iPad) and Google Play (Android). Optional Pro: €1.99/month or €14.99/year in Spain; other countries see their local store price.</p>
+  <nav class="enlaces"><a href="#support">Help and support</a> · <a href="#privacy">Privacy policy</a></nav>
+  <nav class="toc" aria-label="On this page">On this page: <a href="#resumen">The problem</a> · <a href="#what">What it is</a> · <a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#compat">Compatibility</a> · <a href="#pricing">Pricing</a> · <a href="#platforms">Platforms</a> · <a href="#privacy">Privacy</a> · <a href="#support">Support</a> · <a href="#no">What it does not do</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">In short</h2>
+  <div class="card"><dl class="resumen">
+    <dt>What problem it solves</dt><dd>Knowing how much charge a lithium battery has left and whether its cells, temperature and protections are fine, without relying on each manufacturer&#x27;s app, and being able to check it when you are not next to it.</dd>
+    <dt>Who it is for</dt><dd>Anyone with a LiFePO4 or lithium-ion battery with a Bluetooth BMS: motorhomes and camper vans, boats, off-grid solar systems and DIY battery packs (JBD, JK, Daly, Seplos…).</dd>
+    <dt>What sets it apart</dt><dd>It reads the BMS directly over Bluetooth from your phone, with no account and no manufacturer servers in between. And with an old phone as a station next to the battery, you watch it live from your own phone anywhere with internet, even if there is no Wi-Fi where the battery is (mobile data works).</dd>
+  </dl></div>
+
+  <h2 id="what">What is BMS Monitor</h2>
+  <div class="card">
+    <p>BMS Monitor is an app for iPhone, iPad and Android that reads the BMS (battery management system) of LiFePO4 and lithium-ion batteries over Bluetooth and shows live charge, voltage, current, power, temperature, cells and protections. It recognizes 48 BMS families over Bluetooth, including JBD/Xiaoxiang, JK, Daly, ANT, LiTime/Redodo, Renogy, Victron, Seplos, ECO-WORTHY, EG4 and Pylontech RT, and over Wi-Fi it reads a Victron GX or a JBD BMS with a serial-to-Wi-Fi gateway.</p>
+    <p>Reading is direct: the phone talks to the BMS over Bluetooth, with no account, no manufacturer app and no servers in between, and readings and history stay on your phone. The app only reads: it never changes any BMS setting.</p>
+    <p>To check the battery from far away, leave an old phone next to it, plugged in and online (Wi-Fi or mobile data), and choose &quot;This phone will be the STATION&quot;: it reads the BMS and publishes the readings to Google Firebase under a random 6-character code. On your everyday phone, &quot;This phone will be the REMOTE MONITOR&quot; and that code show the battery live while you watch; when nobody is watching, the station publishes one reading every five minutes.</p>
+    <p>Live readings, station mode, remote mode and Wi-Fi are free, with ads: without Pro, linking Bluetooth by hand and choosing station or remote ask you to watch one rewarded ad. Pro (€1.99/month or €14.99/year in Spain) always opens the charts, cells, cycles and battery health, and removes every ad except the one on the station screen.</p>
+  </div>
+
+  <h2 id="screenshots">Screenshots</h2>
+  <div class="capturas">
+    <figure><img src="img/bms-monitor-en-1.webp" alt="BMS Monitor main screen connected to the BMS: 89% charge, 53.50 V, +12.6 A charging, 674 W, 178.4 of 200 Ah (9.54 kWh), four temperature probes, charge and discharge MOSFETs on and no alarms" width="440" height="956" loading="lazy" decoding="async"><figcaption>Charge, voltage, current, capacity and temperatures, live</figcaption></figure>
+    <figure><img src="img/bms-monitor-en-2.webp" alt="Prompt to link two phones: an old phone next to the batteries acts as the station and your phone as the remote monitor, with the buttons &quot;This phone will be the STATION&quot; and &quot;This phone will be the REMOTE MONITOR&quot;" width="440" height="956" loading="lazy" decoding="async"><figcaption>An old phone as the station, yours as the remote</figcaption></figure>
+    <figure><img src="img/bms-monitor-en-3.webp" alt="Remote mode: &quot;Live from your station&quot;, last update 2 s ago, with the battery&#x27;s charge, voltage, current, capacity and temperatures" width="440" height="956" loading="lazy" decoding="async"><figcaption>Remote mode: the battery live from another phone</figcaption></figure>
+    <figure><img src="img/bms-monitor-en-4.webp" alt="&quot;Connect over Wi-Fi&quot; window with a &quot;Search my network&quot; button, a Victron GX and a serial-to-Wi-Fi gateway found on the network, and fields to type the IP address and port" width="440" height="956" loading="lazy" decoding="async"><figcaption>Wi-Fi reading: Victron GX or serial-to-Wi-Fi gateway</figcaption></figure>
+    <figure><img src="img/bms-monitor-en-5.webp" alt="Cell detail with the &quot;Pro feature&quot; strip: 16 cells with their voltages and a 14 mV spread, 2 balancing, 143 cycles and measured health of 196 real Ah (98%)" width="440" height="956" loading="lazy" decoding="async"><figcaption>Cells, cycles and health (Pro, or one ad each time)</figcaption></figure>
+    <figure><img src="img/bms-monitor-en-6.webp" alt="Daily charts with the &quot;Pro feature&quot; strip: generation in watts with sun hours and voltage, energy generated and consumed in kWh with the Ah left, and today&#x27;s and total savings" width="440" height="956" loading="lazy" decoding="async"><figcaption>Energy and savings charts (Pro, or one ad each time)</figcaption></figure>
+  </div>
+
+  <h2 id="features">What you get</h2>
+  <ul>
+    <li><strong>Live status:</strong> state of charge, pack voltage, charge or discharge current, power, today&#x27;s peaks and approximate hours to full or to empty at the current load.</li>
+    <li><strong>Capacity and energy:</strong> amp-hours left out of the rated capacity and the kWh remaining.</li>
+    <li><strong>Temperature and protections:</strong> average temperature and each probe&#x27;s reading, charge and discharge MOSFETs, cells the BMS is balancing and active alarms (on protocols that document them).</li>
+    <li><strong>Cells at a glance:</strong> warning for low cells (below 2.9 V) or unbalanced cells (more than 50 mV apart) on the main screen.</li>
+    <li><strong>Station mode and remote mode:</strong> a phone next to the battery reads it and publishes its data under a code; another phone watches it live from anywhere with internet.</li>
+    <li><strong>Wi-Fi reading:</strong> a Victron GX over Modbus TCP or a JBD BMS with a serial-to-Wi-Fi gateway (such as an Elfin EW11) on its UART port, on your local network, without Bluetooth.</li>
+    <li><strong>Charts and history:</strong> generation in watts with estimated sun hours and voltage, and energy charged and discharged in kWh with the Ah left, by day, week, month or year (Pro, or one rewarded ad each time).</li>
+    <li><strong>Cells, cycles and health:</strong> each cell&#x27;s voltage, the cycle count and the measured health of the battery (Pro, or one rewarded ad each time).</li>
+    <li><strong>Savings:</strong> with your kWh price (in Settings), the money solar energy saves you, inside the charts.</li>
+    <li><strong>Today&#x27;s sun hours:</strong> tap the line on the main screen to see the hours of sun expected in your area, with Apple Weather data.</li>
+  </ul>
+
+  <h2 id="compat">Compatibility: which BMS it reads</h2>
+  <p>BMS Monitor recognizes 48 BMS families over Bluetooth LE (by the device name and its Bluetooth profile; with no clue, it tries them one by one) and 2 over Wi-Fi. The most tested are JBD / Xiaoxiang, the protocol the app was born with. The rest were written from each protocol&#x27;s open documentation and checked against frame captures from open-source projects, mostly without testing them on the real device: some models may not read correctly or may not report every value.</p>
+  <div class="compat">
+    <div><h3>JBD / Xiaoxiang (the most tested) and variants</h3><ul><li>JBD / Xiaoxiang &quot;Smart BMS&quot; / Overkill Solar (the BMS inside many LIONTRON, Epoch and Datou batteries and some ECO-WORTHY and Vatrer ones)</li><li>Daren (JBD with modified firmware; not tested on the real device)</li><li>Eleksol (JBD with other Bluetooth identifiers; not tested on the real device)</li></ul></div>
+    <div><h3>BMS boards for DIY battery packs</h3><ul><li>JK BMS (Jikong JK02, software before and after version 11)</li><li>Daly (A5 and Modbus protocols)</li><li>ANT (new and old protocol)</li><li>Seplos V2</li><li>Seplos V3</li><li>Neey / Heltec (active balancer)</li><li>C4S100 (RC6621A module)</li><li>123\SmartBMS (asks for its PIN)</li><li>TianPower</li></ul></div>
+    <div><h3>12, 24 and 48 V LiFePO4 batteries with Bluetooth</h3><ul><li>LiTime / Redodo / Power Queen</li><li>Renogy (Smart batteries with BT-1 / BT-2)</li><li>ECO-WORTHY (BW02, BW0B, DCHOUSE)</li><li>HumsiENK / ECO-WORTHY / DCH</li><li>Vatrer (the Modbus BMS ones)</li><li>TDT / Wattcycle / Enerdrive B-TEC</li><li>ABC-BMS / SOK</li><li>Pylontech RT (RT12100, RT12200, RT24100…)</li><li>E&amp;J (Lithtech, Elektronicx, Chins, Supervolt v1…)</li><li>AG Automotive</li><li>PowerBoozt</li><li>LiPower / Ective</li><li>Topband (Ective, Startcraft, KiloVault, LiFeBlue…)</li><li>PowerXtreme</li><li>RoyPow</li><li>Braun Power / KS</li><li>CBT Power / Creabest</li><li>Greenway</li><li>Saihang (Anenji, Aninerel)</li><li>Buknuwo / Meyulmol</li></ul></div>
+    <div><h3>Rack and wall-mounted batteries</h3><ul><li>EG4 LL / LL-S</li><li>PACE / PACEEX</li><li>Felicity Solar</li><li>Gobel Power / Dyness</li><li>Basen</li></ul></div>
+    <div><h3>RV, marine and other brands</h3><ul><li>Super-B Epsilon v1</li><li>Super-B Epsilon v2</li><li>Dometic Büttner Tempra</li><li>Lithionics NeverDie</li><li>myVolta (Volta Power Systems)</li><li>Offgridtec SmartBat</li><li>Wattstunde Nova Core</li><li>D-powercore (Fliteboard)</li></ul></div>
+    <div><h3>Battery monitors and other devices</h3><ul><li>Victron SmartShunt / BMV (reads the Bluetooth advertisement; asks for its encryption key)</li><li>Pro BMS (Foxwell BT630, Leagend CM100)</li><li>Allpowers (power station: level and outputs only)</li></ul></div>
+    <div><h3>Over Wi-Fi, on your local network</h3><ul><li>Victron GX (Cerbo GX, Ekrano GX, Venus GX) over Modbus TCP</li><li>JBD / Xiaoxiang BMS with a serial-to-Wi-Fi gateway (such as an Elfin EW11)</li></ul></div>
+  </div>
+  <p class="nota">The least certain, because parts are unconfirmed: ANT, Vatrer, Basen, Dometic, Victron SmartShunt / BMV, Neey / Heltec, Offgridtec, Allpowers, 123\SmartBMS and the Victron GX over Wi-Fi. Not supported: old-hardware JK (JK04) and Pylontech rack batteries (US2000, US3000), which have no Bluetooth. BMS Monitor is not an official app of any of these brands: their names belong to their owners and only indicate which protocol the app reads.</p>
+
+  <h2 id="pricing">Free and Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">iPhone and iPad</th><th scope="col">Android</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Download and live readings</th><td>Free; without Pro, linking Bluetooth by hand asks you to watch one rewarded ad</td><td>Free; without Pro, linking Bluetooth by hand asks you to watch one rewarded ad</td></tr>
+      <tr><th scope="row">Station mode, remote mode and Wi-Fi</th><td>Free; without Pro, one rewarded ad when choosing station or remote</td><td>Free; without Pro, one rewarded ad when choosing station or remote</td></tr>
+      <tr><th scope="row">Charts, cells, cycles and health</th><td>Pro, or one rewarded ad each time</td><td>Pro, or one rewarded ad each time</td></tr>
+      <tr><th scope="row">Pro monthly (Spain)</th><td>€1.99/month</td><td>€1.99/month</td></tr>
+      <tr><th scope="row">Pro yearly (Spain)</th><td>€14.99/year</td><td>€14.99/year</td></tr>
+      <tr><th scope="row">Pro trial</th><td>7 days free, if the store offers it to you</td><td>7 days free, if the store offers it to you</td></tr>
+      <tr><th scope="row">Ads with Pro</th><td>None, except the one on the station screen</td><td>None, except the one on the station screen</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Prices in Spain. Other countries see their local store price, which the app shows before you pay.</p>
+  <p>Without Pro there is a bottom banner, a full-screen ad on 1 of every 4 app openings and rewarded ads you choose to watch. Pro removes all of them except the one on the station screen, which shows an ad (a box or a banner) with Pro too. Before showing ads, the app asks for your consent.</p>
+  <p>Pro is a subscription that renews automatically until you cancel it in your Apple or Google Play account; &quot;Restore purchases&quot; brings it back on another device.</p>
+  <p>Optional skins, which only change the look: €0.49 each or €0.99 for a pick-3 pack (prices in Spain), one-time purchases.</p>
+
+  <h2 id="platforms">Platforms and requirements</h2>
+  <ul>
+    <li><strong>iPhone and iPad:</strong> iOS and iPadOS 15.0 or later, with Bluetooth LE.</li>
+    <li><strong>Android:</strong> Android 7.0 or later, with Bluetooth LE. The station runs as a foreground service with its notification.</li>
+    <li><strong>App languages:</strong> Spanish (Spain and Latin America), English, Brazilian Portuguese, German, French and Italian.</li>
+    <li><strong>Connectivity:</strong> Bluetooth LE to read the BMS; your local Wi-Fi for a Victron GX or a serial-to-Wi-Fi gateway; internet for station and remote mode, ads, purchases and sun hours.</li>
+  </ul>
+
+  <h2 id="privacy">Privacy</h2>
+  <p>No account or sign-up. Readings and history stay on your phone; they only leave it, to Google Firebase under a random code, if you turn on station mode to watch them from another phone. Ads come from Google AdMob, after asking for consent; RevenueCat checks the Pro subscription without receiving any battery data; Firebase Analytics counts usage without an advertising ID. Approximate location is only requested if you tap the sun-hours line (on Android the system also requires the location permission to scan for Bluetooth devices, and the app does not use it to read your position). This page uses no cookies or tracking. Full details in the <a href="support.html#privacy">privacy policy</a>.</p>
+
+  <h2 id="support">Support</h2>
+  <p>If your battery does not show up or connect: Bluetooth on, within a few meters of the BMS and no other app connected to it (the BMS accepts one connection at a time). If the app cannot read your device, it asks &quot;Which BMS do you have?&quot;. User guide and technical questions on the <a href="support.html">support page</a>. Write to <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">What it does not do BMS Monitor</h2>
+  <ul>
+    <li>It only reads: it never changes any BMS setting (protections, MOSFETs, calibration or balancing), over Bluetooth or Wi-Fi.</li>
+    <li>It is not the official app of any brand and is not affiliated with them: the brands mentioned only indicate which protocol it reads.</li>
+    <li>It does not work with devices without Bluetooth LE or without a BMS from the list; over Wi-Fi it only reads a Victron GX or a JBD BMS with a serial-to-Wi-Fi gateway, not each brand&#x27;s own Wi-Fi modules or clouds.</li>
+    <li>It does not protect the battery: the BMS does that; the app shows what the BMS measures.</li>
+    <li>Remote mode does not work without internet on both phones.</li>
+  </ul>
+
+  <h2 id="faq">Frequently asked questions</h2>
+  <details><summary>How can I monitor my LiFePO4 battery remotely if there is no Wi-Fi where the battery is?</summary><p>With BMS Monitor and two phones. Leave an old phone next to the battery, plugged in and on mobile data (or any internet), with the app open as &quot;This phone will be the STATION&quot;: it reads the BMS over Bluetooth and publishes the readings to Google Firebase under a 6-character code. On your phone, choose &quot;This phone will be the REMOTE MONITOR&quot; and type the code: you will see charge, voltage, current and temperatures live from anywhere. It is free; without Pro, choosing station or remote shows one rewarded ad, and the station screen shows an ad with Pro too.</p></details>
+  <details><summary>Which BMS brands does BMS Monitor support?</summary><p>It recognizes 48 BMS families over Bluetooth LE, including JBD / Xiaoxiang / Overkill, JK, Daly, ANT, LiTime / Redodo / Power Queen, Renogy, Seplos V2 and V3, ECO-WORTHY, Vatrer, TDT / Wattcycle, Felicity, EG4 LL, PACE, Pylontech RT, SOK, Super-B and Victron SmartShunt / BMV (with its encryption key). The most tested are JBD / Xiaoxiang; the rest were checked against frame captures from other projects and mostly not on the real device, so some models may not read correctly.</p></details>
+  <details><summary>Is BMS Monitor free?</summary><p>Yes. Live readings, station mode, remote mode and Wi-Fi are free, with ads: without Pro, linking Bluetooth by hand and choosing station or remote ask you to watch one rewarded ad. Pro costs €1.99/month or €14.99/year in Spain (other countries see their local store price), with a 7-day trial if the store offers it to you: it always opens the charts, cells, cycles and health, and removes every ad except the one on the station screen. Without Pro, charts and cells open after watching one rewarded ad each time.</p></details>
+  <details><summary>Can BMS Monitor read the battery over Wi-Fi?</summary><p>Yes, on your local network and without Bluetooth, with two kinds of device: a Victron GX (Cerbo GX, Ekrano GX, Venus GX) with Modbus TCP turned on, and a JBD / Xiaoxiang BMS with a serial-to-Wi-Fi gateway (such as an Elfin EW11) on its UART port. Tap &quot;Add&quot;, then Wi-Fi, and type the IP address and port or use &quot;Search my network&quot;. It does not read each brand&#x27;s own Wi-Fi modules or clouds.</p></details>
+  <details><summary>Can I change my BMS settings with BMS Monitor?</summary><p>No. BMS Monitor only reads: it never changes protections, MOSFETs, calibration or balancing, over Bluetooth or Wi-Fi. To configure the BMS, use its manufacturer&#x27;s app or software.</p></details>
+  <details><summary>Do I need the manufacturer&#x27;s app, an account or a cloud server?</summary><p>No. The phone reads the BMS directly over Bluetooth, with no account and no servers in between, and the data stays on the phone. Only station and remote mode go through Google Firebase, under a random code. Since the BMS accepts a single connection at a time, close the manufacturer&#x27;s app before connecting.</p></details>
+  <details><summary>Can an old phone be used as the station?</summary><p>Yes, that is what it is designed for: an iPhone or iPad on iOS 15.0 or later, or an Android phone on Android 7.0 or later, with Bluetooth LE. Leave it plugged in, next to the battery, online and with the app open (the app keeps the screen on). On Android the station runs as a foreground service and warns you if the phone needs a restart.</p></details>
+  <details><summary>What if BMS Monitor does not recognize my BMS?</summary><p>Check that the BMS has Bluetooth, that you are close and that no other app is connected to it. If it still is not recognized, the app asks &quot;Which BMS do you have?&quot; to try that family, and you can write to gabrielmicovictoria@gmail.com with your phone model and the name your BMS shows in the Bluetooth list.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6806807695"><img src="img/app-store-en.svg" alt="Download on the App Store" width="120" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.bmsmonitor.app"><img class="play" src="img/google-play-en.png" alt="Get it on Google Play" width="168" height="65"></a>
+  </div>
+  <div class="foot">BMS Monitor 1.2.9 · Gabriel Micó Victoria · Independent app, not affiliated with any of the brands mentioned.<br><a href="support.html">Help and support</a> · <a href="support.html#privacy">Privacy policy</a> · <a href="https://cdpoma.github.io/bms-monitor/" hreflang="es">Español</a></div>
+</main>
+</body>
+</html>

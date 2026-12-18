@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3D Creator: escáner 3D LiDAR de habitaciones, objetos y planos</title>
+<meta name="description" content="Escanea objetos y habitaciones en 3D con el LiDAR del iPhone Pro o iPad Pro, saca el plano de tu casa con medidas y exporta a STL, OBJ, USDZ, PDF o DXF.">
+<link rel="canonical" href="https://cdpoma.github.io/3d-creator/">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/3d-creator/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/3d-creator/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/3d-creator/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6821104092">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="3D Creator">
+<meta property="og:url" content="https://cdpoma.github.io/3d-creator/">
+<meta property="og:title" content="3D Creator: escáner 3D LiDAR de habitaciones, objetos y planos">
+<meta property="og:description" content="Escanea objetos y habitaciones en 3D con el LiDAR del iPhone Pro o iPad Pro, saca el plano de tu casa con medidas y exporta a STL, OBJ, USDZ, PDF o DXF.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://cdpoma.github.io/3d-creator/og-es.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Icono de 3D Creator, el título y dos capturas del visor: un jarrón de rayas azules y blancas y un taburete de madera escaneados en 3D">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="3D Creator: escáner 3D LiDAR de habitaciones, objetos y planos">
+<meta name="twitter:description" content="Escanea objetos y habitaciones en 3D con el LiDAR del iPhone Pro o iPad Pro, saca el plano de tu casa con medidas y exporta a STL, OBJ, USDZ, PDF o DXF.">
+<meta name="twitter:image" content="https://cdpoma.github.io/3d-creator/og-es.jpg">
+<meta name="twitter:image:alt" content="Icono de 3D Creator, el título y dos capturas del visor: un jarrón de rayas azules y blancas y un taburete de madera escaneados en 3D">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/3d-creator/#pagina",
+      "url": "https://cdpoma.github.io/3d-creator/",
+      "name": "3D Creator: escáner 3D LiDAR de habitaciones, objetos y planos",
+      "description": "Escanea objetos y habitaciones en 3D con el LiDAR del iPhone Pro o iPad Pro, saca el plano de tu casa con medidas y exporta a STL, OBJ, USDZ, PDF o DXF.",
+      "inLanguage": "es",
+      "dateModified": "2026-12-18",
+      "about": {
+        "@id": "https://cdpoma.github.io/3d-creator/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/3d-creator/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/3d-creator/og-es.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/3d-creator/soporte.html",
+        "https://cdpoma.github.io/3d-creator/privacidad.html",
+        "https://apps.apple.com/app/id6821104092"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/3d-creator/#app",
+      "name": "3D Creator",
+      "url": "https://cdpoma.github.io/3d-creator/",
+      "image": "https://cdpoma.github.io/3d-creator/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/3d-creator/img/3d-creator-es-1.webp",
+        "https://cdpoma.github.io/3d-creator/img/3d-creator-es-2.webp",
+        "https://cdpoma.github.io/3d-creator/img/3d-creator-es-3.webp",
+        "https://cdpoma.github.io/3d-creator/img/3d-creator-es-4.webp",
+        "https://cdpoma.github.io/3d-creator/img/3d-creator-es-5.webp",
+        "https://cdpoma.github.io/3d-creator/img/3d-creator-es-6.webp"
+      ],
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Escáner 3D con LiDAR para objetos, habitaciones y planos",
+      "operatingSystem": "iOS, iPadOS",
+      "softwareRequirements": "iOS o iPadOS 17.0 o posterior y un aparato con LiDAR para escanear: iPhone 12 Pro o Pro Max o posterior (modelos Pro) o iPad Pro de 2020 o posterior",
+      "softwareVersion": "1.1.0",
+      "inLanguage": [
+        "es",
+        "en",
+        "pt-BR",
+        "de",
+        "fr",
+        "it"
+      ],
+      "dateModified": "2026-12-18",
+      "description": "3D Creator es una app para iPhone Pro y iPad Pro que usa el sensor LiDAR y la cámara para crear modelos 3D con color y planos de vivienda. El LiDAR mide la forma (la distancia a cada punto) y la cámara pone el color; la app junta las dos cosas en una malla con textura que puedes girar, recorrer por dentro, convertir en vídeo y exportar. Antes de escanear eliges qué vas a capturar, porque cada caso usa sus propios ajustes: Objeto, con Object Capture de Apple, que guía las fotos alrededor del objeto y lo reconstruye en el aparato (si el aparato no lo admite, con el LiDAR y 5 mm de detalle); Estancia, una habitación o una vivienda a 10 mm, que luego se separa en habitaciones con su área; Exterior, fachadas, patios o jardines a 15 mm; y Plano, con RoomPlan de Apple: paredes con su longitud, puertas, ventanas y el área de cada habitación, uniendo varias en un solo plano. Todo se procesa en el propio aparato, sin subir nada a un servidor. La captura se guarda antes de procesar: si sales de la app, el trabajo se pausa con lo hecho guardado y sigue al volver, y si la app se cierra, se reanuda al abrirla otra vez. Es gratis con anuncios y sin límite de escaneos ni de exportaciones. «Sin banner», un pago único sin suscripción (o su prueba gratis de 7 días), quita el banner y el anuncio de apertura; el anuncio breve con recompensa que sale al procesar cada escaneo, plano o vídeo lo ve todo el mundo. Sin cuentas, en español, inglés, portugués de Brasil, alemán, francés e italiano.",
+      "keywords": "escáner 3D LiDAR, escanear en 3D con el iPhone, plano de la casa con el iPhone, escanear habitaciones, escanear objetos, fotogrametría, modelo 3D para imprimir en STL, exportar OBJ GLB USDZ PLY, plano en DXF y PDF, iPhone Pro LiDAR, iPad Pro LiDAR",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Personas con iPhone Pro o Pro Max (desde el 12 Pro) o iPad Pro con LiDAR que quieren escanear objetos, habitaciones o fachadas en 3D, sacar el plano de su casa con medidas o preparar un modelo para imprimir en 3D"
+      },
+      "featureList": [
+        "Cuatro modos de escaneo: Objeto, Estancia, Exterior y Plano, cada uno con su detalle y su alcance: con el LiDAR, 5 mm y 1,5 m para objetos, 10 mm y 5 m en estancias, 15 mm y 5 m en exteriores. La malla se ve formarse en directo y se pone verde donde ya está bien medida.",
+        "Objetos con Object Capture: Una caja que enmarca solo el objeto, el recuento de fotos y la propuesta de dar otra vuelta más alta o más baja, o de volcar el objeto para ver la base. La reconstrucción por fotogrametría se hace en el aparato.",
+        "El plano de tu casa con RoomPlan: Recorre cada habitación pegado a las paredes, pulsa «Terminar habitación» y «Añadir otra habitación» para unirlas en un solo plano: la longitud de cada pared, las puertas, las ventanas, el área de cada habitación y el área total, con una barra de escala de 1 m.",
+        "Habitaciones separadas: Un escaneo de Estancia se divide solo en habitaciones, cada una con su color y su área en m². Si no encuentra recintos cerrados (un objeto suelto, por ejemplo), colorea por tipo de superficie.",
+        "Visor 3D y recorrido por dentro: Gira y acerca el modelo (vista Global) o entra en él en primera persona (vista Interior) con un joystick, botones para subir y bajar y arrastrando para mirar. Renombra tus mapas, búscalos por nombre y mira los detalles técnicos de cada uno.",
+        "Vídeo MP4 del modelo: «Vídeo girando alrededor» o «Vídeo recorriendo el interior», en H.264, listo para compartir y para verlo en cualquier reproductor.",
+        "Exporta a formatos estándar: Modelos a GLB (un solo archivo con su textura), USDZ (iPhone, iPad, Mac y realidad aumentada), OBJ (en un .zip con su textura), PLY (con color en cada punto) y STL en milímetros para imprimir en 3D. Si se detectó un objeto, se exporta aislado, sin la mesa ni el fondo.",
+        "Planos a PDF, DXF, PNG y USDZ: PDF en A4 apaisado con el plano, las medidas y el área; DXF con paredes, puertas, ventanas y cotas en metros, cada una en su capa; PNG de 2048 píxeles; y USDZ con las habitaciones en 3D.",
+        "Todo en tu aparato: Sin cuenta y sin servidor: la captura y el procesado se quedan en el iPhone o el iPad. Si la app se cierra a mitad, el trabajo se reanuda al volver a abrirla."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "3D Creator (gratis)",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Descarga gratis con anuncios: todas las funciones (escaneo de objetos, estancias, exteriores y planos, visor, vídeo y exportación) sin límite.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Sin banner",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "Pago único, sin suscripción: quita el banner y el anuncio de apertura; el anuncio breve al procesar cada escaneo, plano o vídeo se mantiene para todos. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Prueba de 7 días",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Lo mismo que «Sin banner» durante 7 días, una vez por Apple ID; no se renueva ni se cobra nada al acabar.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6821104092"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6821104092"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/3d-creator/soporte.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/3d-creator/#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/3d-creator/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué app sirve para escanear en 3D con el LiDAR del iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "3D Creator escanea objetos, habitaciones, fachadas y planos de vivienda con el sensor LiDAR del iPhone Pro (desde el 12 Pro) o del iPad Pro, y lo procesa todo en el aparato. Crea modelos 3D con color que puedes girar, recorrer por dentro y exportar a GLB, USDZ, OBJ, PLY o STL. Es gratis con anuncios en el App Store."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo saco el plano de mi casa con el iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con el modo Plano de 3D Creator, que usa RoomPlan de Apple y el LiDAR: recorres cada habitación pegado a las paredes, pulsas «Terminar habitación» y añades la siguiente. Sale un plano con la longitud de cada pared, las puertas, las ventanas y el área de cada habitación y total, que se exporta a PDF, DXF (para CAD), PNG o USDZ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué iPhone y iPad tienen LiDAR?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los iPhone 12 Pro y 12 Pro Max y todos los Pro y Pro Max posteriores, y los iPad Pro desde 2020 (11 pulgadas de 2.ª generación y 12,9 pulgadas de 4.ª generación en adelante, y los de 13 pulgadas). Los iPhone que no son Pro y los iPad normales, Air y mini no lo llevan; 3D Creator lo comprueba al abrirse y, si falta, lo dice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo imprimir en 3D lo que escaneo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: exporta a STL, en milímetros, que es lo que leen los programas de laminado, o a OBJ y PLY si quieres limpiar la malla antes en un programa de 3D. Para objetos pequeños, el modo Objeto con Object Capture de Apple da más detalle que un escaneo de habitación."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es gratis? ¿Qué quita «Sin banner»?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gratis con anuncios, sin límite de escaneos ni de exportaciones, y todas las funciones están en la versión gratis. «Sin banner» (1,99 € en España, pago único, sin suscripción) quita el banner y el anuncio de apertura; el anuncio breve con recompensa al procesar cada escaneo, plano o vídeo lo ve todo el mundo. Hay una prueba gratis de 7 días, una vez por Apple ID."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesita internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para escanear y procesar, no: todo se hace en el aparato. Pero cada escaneo, plano o vídeo nuevo se guarda cuando ves entero el anuncio breve, y ese anuncio necesita conexión: sin red, el resultado queda en la galería «Esperando el anuncio» con «Reintentar». Ver y exportar lo ya guardado funciona sin internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mis escaneos se suben a algún servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Las fotos de la captura, los modelos y los planos se procesan y se guardan en tu iPhone o iPad, sin cuenta, y solo salen si los exportas o los compartes. Tampoco se sincronizan entre aparatos: cada escaneo se queda donde se hizo."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#5ac8fa;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#0a64b8;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="en.html" hreflang="en" lang="en">English</a>
+  <div class="marca"><img src="icon.png" alt="3D Creator" width="64" height="64"></div>
+  <h1>3D Creator: escáner 3D con LiDAR para objetos, habitaciones y planos</h1>
+  <p class="sub">Escanea habitaciones y planos. El LiDAR de tu iPhone Pro o iPad Pro convierte un objeto, una habitación o una fachada en un modelo 3D con color, y tu casa en un plano con medidas.<br><small>Actualizado el <time datetime="2026-12-18">18 de diciembre de 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6821104092"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+  </div>
+  <p class="nota">Gratis con anuncios en el App Store, para iPhone y iPad con LiDAR. «Sin banner»: pago único de 1,99 € en España, sin suscripción, con prueba gratis de 7 días; en otros países, el precio local de tu App Store.</p>
+  <nav class="enlaces"><a href="#support">Ayuda y soporte</a> · <a href="#privacy">Política de privacidad</a></nav>
+  <nav class="toc" aria-label="En esta página">En esta página: <a href="#resumen">El problema</a> · <a href="#what">Qué es</a> · <a href="#screenshots">Capturas</a> · <a href="#features">Funciones</a> · <a href="#compat">Compatibilidad</a> · <a href="#pricing">Precio</a> · <a href="#platforms">Plataformas</a> · <a href="#privacy">Privacidad</a> · <a href="#support">Soporte</a> · <a href="#no">Qué no hace</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">En resumen</h2>
+  <div class="card"><dl class="resumen">
+    <dt>Qué problema resuelve</dt><dd>Pasar algo real a 3D sin un escáner caro ni un ordenador: un objeto para imprimirlo o enseñarlo, una habitación o una fachada para verla desde cualquier ángulo, o una casa entera para tener su plano con medidas. 3D Creator lo hace con el sensor LiDAR que ya llevan los iPhone Pro y los iPad Pro, y lo procesa todo en el propio aparato.</dd>
+    <dt>Para quién</dt><dd>Para quien tiene un iPhone 12 Pro o posterior (Pro o Pro Max) o un iPad Pro con LiDAR y quiere un modelo 3D o un plano sin complicarse: una reforma o una mudanza, medir una habitación, imprimir en 3D, hacer una maqueta o enseñar un objeto. Sin cuenta y sin configurar nada: eliges qué vas a escanear y recorres.</dd>
+    <dt>Qué la diferencia</dt><dd>Cuatro modos en una sola app (Objeto, Estancia, Exterior y Plano), cada uno con sus propios ajustes; un visor que deja girar el modelo o recorrerlo por dentro con un joystick; separa las habitaciones de un escaneo con su área; y exporta a los formatos más usados de 3D, impresión 3D y CAD (GLB, USDZ, OBJ, PLY y STL; los planos, a PDF, DXF, PNG y USDZ). Los escaneos no salen del aparato si tú no los compartes.</dd>
+  </dl></div>
+
+  <h2 id="what">Qué es 3D Creator</h2>
+  <div class="card">
+    <p>3D Creator es una app para iPhone Pro y iPad Pro que usa el sensor LiDAR y la cámara para crear modelos 3D con color y planos de vivienda. El LiDAR mide la forma (la distancia a cada punto) y la cámara pone el color; la app junta las dos cosas en una malla con textura que puedes girar, recorrer por dentro, convertir en vídeo y exportar.</p>
+    <p>Antes de escanear eliges qué vas a capturar, porque cada caso usa sus propios ajustes: Objeto, con Object Capture de Apple, que guía las fotos alrededor del objeto y lo reconstruye en el aparato (si el aparato no lo admite, con el LiDAR y 5 mm de detalle); Estancia, una habitación o una vivienda a 10 mm, que luego se separa en habitaciones con su área; Exterior, fachadas, patios o jardines a 15 mm; y Plano, con RoomPlan de Apple: paredes con su longitud, puertas, ventanas y el área de cada habitación, uniendo varias en un solo plano.</p>
+    <p>Todo se procesa en el propio aparato, sin subir nada a un servidor. La captura se guarda antes de procesar: si sales de la app, el trabajo se pausa con lo hecho guardado y sigue al volver, y si la app se cierra, se reanuda al abrirla otra vez.</p>
+    <p>Es gratis con anuncios y sin límite de escaneos ni de exportaciones. «Sin banner», un pago único sin suscripción (o su prueba gratis de 7 días), quita el banner y el anuncio de apertura; el anuncio breve con recompensa que sale al procesar cada escaneo, plano o vídeo lo ve todo el mundo. Sin cuentas, en español, inglés, portugués de Brasil, alemán, francés e italiano.</p>
+  </div>
+
+  <h2 id="screenshots">Capturas</h2>
+  <div class="capturas">
+    <figure><img src="img/3d-creator-es-1.webp" alt="Visor de 3D Creator con un jarrón de rayas azules y blancas escaneado en modo Objeto, el título «Objeto 15 nov, 15:22», los botones de centrar y compartir arriba y, abajo, el selector «Global / Interior» y los botones del objeto, de vídeo y de estancias" width="440" height="956" loading="lazy" decoding="async"><figcaption>Escanea en 3D con tu iPhone: objetos, estancias y exteriores</figcaption></figure>
+    <figure><img src="img/3d-creator-es-2.webp" alt="Un taburete de madera escaneado en modo Objeto, visto desde abajo en el visor, con el selector «Global / Interior» al pie" width="440" height="956" loading="lazy" decoding="async"><figcaption>Míralo desde cualquier ángulo: gira, acerca y mira cada detalle</figcaption></figure>
+    <figure><img src="img/3d-creator-es-3.webp" alt="Escaneo de ejemplo en modo Estancia visto desde arriba: dos habitaciones coloreadas, «Estancia 1 · 16,4 m²» en naranja y «Estancia 2 · 3,9 m²» en azul, con los huecos de puertas y ventanas" width="440" height="956" loading="lazy" decoding="async"><figcaption>Estancias con el LiDAR: la forma la mide el láser; el color, la cámara</figcaption></figure>
+    <figure><img src="img/3d-creator-es-4.webp" alt="Vista Interior en primera persona dentro de «Estancia 1»: paredes blancas y suelo de madera, un joystick a la izquierda, botones de subir y bajar a la derecha y el aviso «Arrastra para mirar»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Entra y recórrelo por dentro</figcaption></figure>
+    <figure><img src="img/3d-creator-es-5.webp" alt="Galería «Mis mapas 3D» con el botón «Sin banner», el contador «4 mapas», el buscador «Buscar por nombre», cuatro tarjetas (dos objetos y dos estancias, con fecha y tamaño) y los botones Objeto, Estancia y Exterior" width="440" height="956" loading="lazy" decoding="async"><figcaption>Exporta y comparte: GLB, USDZ, OBJ, PLY, STL y vídeo MP4</figcaption></figure>
+    <figure><img src="img/3d-creator-es-6.webp" alt="Plano de ejemplo de una casa con Salón 17,5 m², Cocina 14,0 m², Dormitorio 14,0 m² y Baño 5,0 m², la cota de cada pared en metros, las puertas con su arco, las ventanas en azul, la barra de escala de 1 m y el recuadro «4 habitaciones · Área total: 50,5 m²»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Saca el plano de tu casa: medidas de paredes, puertas y ventanas</figcaption></figure>
+  </div>
+
+  <h2 id="features">Lo que consigues</h2>
+  <ul>
+    <li><strong>Cuatro modos de escaneo:</strong> Objeto, Estancia, Exterior y Plano, cada uno con su detalle y su alcance: con el LiDAR, 5 mm y 1,5 m para objetos, 10 mm y 5 m en estancias, 15 mm y 5 m en exteriores. La malla se ve formarse en directo y se pone verde donde ya está bien medida.</li>
+    <li><strong>Objetos con Object Capture:</strong> Una caja que enmarca solo el objeto, el recuento de fotos y la propuesta de dar otra vuelta más alta o más baja, o de volcar el objeto para ver la base. La reconstrucción por fotogrametría se hace en el aparato.</li>
+    <li><strong>El plano de tu casa con RoomPlan:</strong> Recorre cada habitación pegado a las paredes, pulsa «Terminar habitación» y «Añadir otra habitación» para unirlas en un solo plano: la longitud de cada pared, las puertas, las ventanas, el área de cada habitación y el área total, con una barra de escala de 1 m.</li>
+    <li><strong>Habitaciones separadas:</strong> Un escaneo de Estancia se divide solo en habitaciones, cada una con su color y su área en m². Si no encuentra recintos cerrados (un objeto suelto, por ejemplo), colorea por tipo de superficie.</li>
+    <li><strong>Visor 3D y recorrido por dentro:</strong> Gira y acerca el modelo (vista Global) o entra en él en primera persona (vista Interior) con un joystick, botones para subir y bajar y arrastrando para mirar. Renombra tus mapas, búscalos por nombre y mira los detalles técnicos de cada uno.</li>
+    <li><strong>Vídeo MP4 del modelo:</strong> «Vídeo girando alrededor» o «Vídeo recorriendo el interior», en H.264, listo para compartir y para verlo en cualquier reproductor.</li>
+    <li><strong>Exporta a formatos estándar:</strong> Modelos a GLB (un solo archivo con su textura), USDZ (iPhone, iPad, Mac y realidad aumentada), OBJ (en un .zip con su textura), PLY (con color en cada punto) y STL en milímetros para imprimir en 3D. Si se detectó un objeto, se exporta aislado, sin la mesa ni el fondo.</li>
+    <li><strong>Planos a PDF, DXF, PNG y USDZ:</strong> PDF en A4 apaisado con el plano, las medidas y el área; DXF con paredes, puertas, ventanas y cotas en metros, cada una en su capa; PNG de 2048 píxeles; y USDZ con las habitaciones en 3D.</li>
+    <li><strong>Todo en tu aparato:</strong> Sin cuenta y sin servidor: la captura y el procesado se quedan en el iPhone o el iPad. Si la app se cierra a mitad, el trabajo se reanuda al volver a abrirla.</li>
+  </ul>
+
+  <h2 id="compat">Compatibilidad: qué aparatos, qué sensores y qué formatos</h2>
+  <p>3D Creator solo usa sensores del propio iPhone o iPad, con las herramientas de Apple (ARKit, Object Capture y RoomPlan); no se conecta a ningún escáner externo. Al abrirse comprueba si el aparato tiene LiDAR (si ARKit puede reconstruir la malla de la escena): en un iPhone sin LiDAR lo dice en pantalla y no sigue; en un iPad sin LiDAR abre la galería, pero no escanea.</p>
+  <div class="compat">
+    <div><h3>Con LiDAR: escanea y hace planos</h3><ul><li>iPhone 12 Pro y 12 Pro Max</li><li>iPhone 13 Pro y 13 Pro Max</li><li>iPhone 14 Pro y 14 Pro Max</li><li>iPhone 15 Pro y 15 Pro Max</li><li>iPhone 16 Pro y 16 Pro Max</li><li>iPhone 17 Pro y 17 Pro Max, y los Pro posteriores</li><li>iPad Pro de 11 pulgadas desde la 2.ª generación (2020)</li><li>iPad Pro de 12,9 pulgadas desde la 4.ª generación (2020) y los iPad Pro de 13 pulgadas</li></ul></div>
+    <div><h3>Sin LiDAR: no escanea</h3><ul><li>iPhone que no son Pro ni Pro Max (también Plus, mini, SE, e y Air): pantalla «Este dispositivo no tiene LiDAR»</li><li>iPad, iPad Air e iPad mini: abre la galería y explica qué iPad hace falta</li><li>iPad Pro anteriores a 2020: igual que un iPad sin LiDAR</li></ul></div>
+    <div><h3>Qué usa cada modo</h3><ul><li>Objeto: Object Capture de Apple (fotos guiadas y fotogrametría en el aparato); si no está disponible, malla LiDAR a 5 mm hasta 1,5 m</li><li>Estancia: profundidad LiDAR de ARKit fusionada en una malla a 10 mm, hasta 5 m, con el color de la cámara</li><li>Exterior: lo mismo a 15 mm, hasta 5 m</li><li>Plano: RoomPlan de Apple (paredes, puertas y ventanas; varias habitaciones en un solo plano)</li><li>Cámara trasera: color y textura del modelo</li></ul></div>
+    <div><h3>Formatos de los modelos</h3><ul><li>GLB: un solo archivo con la textura</li><li>USDZ: iPhone, iPad, Mac y realidad aumentada</li><li>OBJ: en un .zip con su textura</li><li>PLY: con color en cada punto</li><li>STL: solo la forma, en milímetros, para impresión 3D</li><li>MP4 (H.264): vídeo girando alrededor o recorriendo el interior</li></ul></div>
+    <div><h3>Formatos de los planos</h3><ul><li>PDF: hoja A4 apaisada con el plano, las medidas y el área</li><li>DXF: paredes, puertas, ventanas y cotas en metros, cada una en su capa</li><li>PNG: imagen de 2048 píxeles</li><li>USDZ: las habitaciones en 3D</li></ul></div>
+  </div>
+  <p class="nota">3D Creator es una app independiente: no es de Apple ni de ningún fabricante de programas 3D, de CAD o de impresoras. Los escaneos de objeto y de estancia se desarrollaron y probaron en un iPhone 12 Pro, pero no hay mediciones publicadas de la precisión del modo Plano comparada con un metro, ni pruebas en iPad Pro, ni de cada formato en cada programa: eso sigue la documentación de Apple (ARKit, Object Capture y RoomPlan) y la de cada formato. Las capturas son ejemplos de una sola pasada rápida y un plano de ejemplo.</p>
+
+  <h2 id="pricing">Gratis, «Sin banner» y prueba de 7 días</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Gratis</th><th scope="col">«Sin banner» o prueba de 7 días</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Precio (España)</th><td>0 €</td><td>Pago único de 1,99 € (no es suscripción). Prueba: 0 €, una vez por Apple ID</td></tr>
+      <tr><th scope="row">Escanear (Objeto, Estancia, Exterior y Plano)</th><td>Sí, sin límite</td><td>Sí</td></tr>
+      <tr><th scope="row">Visor, recorrido por dentro, habitaciones y vídeo MP4</th><td>Sí</td><td>Sí</td></tr>
+      <tr><th scope="row">Exportar modelos y planos</th><td>Sí, sin límite y sin anuncio</td><td>Sí</td></tr>
+      <tr><th scope="row">Anuncio antes de escanear</th><td>No</td><td>No</td></tr>
+      <tr><th scope="row">Banner</th><td>Sí, al pie de la galería, de las pantallas de escaneo, del visor y del plano</td><td>No</td></tr>
+      <tr><th scope="row">Anuncio de apertura</th><td>1 de cada 4 veces que abres la app o vuelves a ella (la primera nunca)</td><td>No</td></tr>
+      <tr><th scope="row">Anuncio al procesar un escaneo, un plano o un vídeo</th><td>Sí: un anuncio breve con recompensa; el resultado se guarda al verlo entero</td><td>Sí, el mismo: lo ve todo el mundo</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Debajo de los botones de escanear la app avisa: «Incluye un anuncio breve». Mientras se prepara sale «Preparando el anuncio…». Si lo cierras antes del final o no llega a salir (por ejemplo, sin conexión), el trabajo no se pierde: queda en la galería «Esperando el anuncio», con «Reintentar».</p>
+  <p>«Sin banner» no desbloquea funciones: todo lo de la tabla ya es gratis. Quita el banner y el anuncio de apertura en todos tus iPhone y iPad con el mismo Apple ID, y se recupera con «Restaurar compras».</p>
+  <p>La prueba de 7 días es una compra de 0 € del App Store, una vez por Apple ID: no se renueva ni se cobra nada. Cuenta 7 días desde la fecha de compra que firma Apple, comprobada con la hora de Apple y no con la del móvil (por eso necesita conexión); al acabar vuelven el banner y el anuncio de apertura.</p>
+  <p>Precio de España. En EE. UU., 1,99 $; en otros países, el precio local de tu App Store, que la app enseña antes de confirmar.</p>
+
+  <h2 id="platforms">Plataformas y requisitos</h2>
+  <ul>
+    <li><strong>iPhone:</strong> iPhone 12 Pro o Pro Max o posterior (solo los Pro y Pro Max, que son los que llevan LiDAR), con iOS 17.0 o posterior.</li>
+    <li><strong>iPad:</strong> iPad Pro con LiDAR (desde los de 2020), con iPadOS 17.0 o posterior. En un iPad sin LiDAR la app se abre y enseña la galería, pero no escanea.</li>
+    <li><strong>Sin LiDAR:</strong> En un iPhone sin LiDAR la app se instala, pero enseña «Este dispositivo no tiene LiDAR»: sin el sensor no puede escanear.</li>
+    <li><strong>Android y ordenador:</strong> No hay versión: 3D Creator está solo en el App Store.</li>
+    <li><strong>Conexión:</strong> Escanear y procesar no necesitan internet. Pero cada escaneo, plano o vídeo nuevo se guarda al ver entero el anuncio breve, y el anuncio sí la necesita: sin red queda «Esperando el anuncio» hasta que pulses «Reintentar» con conexión. Ver y exportar lo ya guardado funciona sin internet. La compra, la prueba y el aviso de versión nueva también usan la red.</li>
+    <li><strong>Actualizaciones:</strong> Si hay una versión más nueva en el App Store, la app pide actualizarla antes de seguir. Sin red, no bloquea.</li>
+    <li><strong>Idiomas de la app:</strong> Español (España y Latinoamérica), inglés, portugués de Brasil, alemán, francés e italiano.</li>
+  </ul>
+
+  <h2 id="privacy">Privacidad</h2>
+  <p>Sin cuentas ni registro. Las fotos de la captura, los modelos, los planos y los vídeos se procesan y se guardan en tu aparato, y solo salen si los exportas o los compartes. La cámara y el LiDAR se usan solo para escanear, y la app no pide tu ubicación. Google AdMob sirve los anuncios, con el formulario de consentimiento donde la ley lo exige y el permiso de rastreo de Apple (si no lo das, los anuncios salen sin personalizar); Firebase Analytics cuenta el uso sin identificador publicitario y solo con tu consentimiento donde se pide; las compras las cobra y comprueba Apple. Esta página no usa cookies ni rastreo. Todo el detalle, en la <a href="privacidad.html">política de privacidad</a>.</p>
+
+  <h2 id="support">Soporte</h2>
+  <p>Si sale «Este dispositivo no tiene LiDAR», tu iPhone no lleva el sensor (solo los Pro y Pro Max desde el 12 Pro). Si la cámara está bloqueada, actívala en Ajustes › 3D Creator › Cámara. Si un escaneo se queda «Esperando el anuncio», comprueba la conexión y pulsa «Reintentar». Si compraste «Sin banner» y ves el banner, abre «Sin banner» y pulsa «Restaurar compras» con el mismo Apple ID. Guía de uso y preguntas técnicas en la <a href="soporte.html">página de soporte</a>. Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">Qué no hace 3D Creator</h2>
+  <ul>
+    <li>No funciona sin LiDAR: ni en iPhone que no son Pro, ni en iPad que no son Pro (ahí solo abre la galería), ni en Android.</li>
+    <li>No es un escáner de precisión profesional: el detalle es de 5 mm en objetos y de 10 a 15 mm en estancias y exteriores, con un alcance de unos 5 m; las medidas del plano son las que calcula RoomPlan de Apple.</li>
+    <li>No rinde bien a pleno sol: el sol directo ciega el LiDAR (mejor con sombra o nublado).</li>
+    <li>No importa modelos ni fotos de fuera: trabaja con lo que escanea el propio aparato, y los escaneos no pasan solos a otro iPhone o iPad.</li>
+    <li>No es un editor 3D: no hay herramientas para recortar, rellenar o modificar la malla a mano; para eso, exporta a un programa de 3D.</li>
+    <li>No sube nada a la nube, no tiene cuentas ni sincroniza entre aparatos.</li>
+    <li>No guarda un escaneo, plano o vídeo nuevo sin que se vea entero el anuncio breve: sin conexión queda en espera con «Reintentar».</li>
+    <li>No quita todos los anuncios con «Sin banner»: el anuncio breve al procesar cada escaneo, plano o vídeo lo ve todo el mundo.</li>
+  </ul>
+
+  <h2 id="faq">Preguntas frecuentes</h2>
+  <details><summary>¿Qué app sirve para escanear en 3D con el LiDAR del iPhone?</summary><p>3D Creator escanea objetos, habitaciones, fachadas y planos de vivienda con el sensor LiDAR del iPhone Pro (desde el 12 Pro) o del iPad Pro, y lo procesa todo en el aparato. Crea modelos 3D con color que puedes girar, recorrer por dentro y exportar a GLB, USDZ, OBJ, PLY o STL. Es gratis con anuncios en el App Store.</p></details>
+  <details><summary>¿Cómo saco el plano de mi casa con el iPhone?</summary><p>Con el modo Plano de 3D Creator, que usa RoomPlan de Apple y el LiDAR: recorres cada habitación pegado a las paredes, pulsas «Terminar habitación» y añades la siguiente. Sale un plano con la longitud de cada pared, las puertas, las ventanas y el área de cada habitación y total, que se exporta a PDF, DXF (para CAD), PNG o USDZ.</p></details>
+  <details><summary>¿Qué iPhone y iPad tienen LiDAR?</summary><p>Los iPhone 12 Pro y 12 Pro Max y todos los Pro y Pro Max posteriores, y los iPad Pro desde 2020 (11 pulgadas de 2.ª generación y 12,9 pulgadas de 4.ª generación en adelante, y los de 13 pulgadas). Los iPhone que no son Pro y los iPad normales, Air y mini no lo llevan; 3D Creator lo comprueba al abrirse y, si falta, lo dice.</p></details>
+  <details><summary>¿Puedo imprimir en 3D lo que escaneo?</summary><p>Sí: exporta a STL, en milímetros, que es lo que leen los programas de laminado, o a OBJ y PLY si quieres limpiar la malla antes en un programa de 3D. Para objetos pequeños, el modo Objeto con Object Capture de Apple da más detalle que un escaneo de habitación.</p></details>
+  <details><summary>¿Es gratis? ¿Qué quita «Sin banner»?</summary><p>Es gratis con anuncios, sin límite de escaneos ni de exportaciones, y todas las funciones están en la versión gratis. «Sin banner» (1,99 € en España, pago único, sin suscripción) quita el banner y el anuncio de apertura; el anuncio breve con recompensa al procesar cada escaneo, plano o vídeo lo ve todo el mundo. Hay una prueba gratis de 7 días, una vez por Apple ID.</p></details>
+  <details><summary>¿Necesita internet?</summary><p>Para escanear y procesar, no: todo se hace en el aparato. Pero cada escaneo, plano o vídeo nuevo se guarda cuando ves entero el anuncio breve, y ese anuncio necesita conexión: sin red, el resultado queda en la galería «Esperando el anuncio» con «Reintentar». Ver y exportar lo ya guardado funciona sin internet.</p></details>
+  <details><summary>¿Mis escaneos se suben a algún servidor?</summary><p>No. Las fotos de la captura, los modelos y los planos se procesan y se guardan en tu iPhone o iPad, sin cuenta, y solo salen si los exportas o los compartes. Tampoco se sincronizan entre aparatos: cada escaneo se queda donde se hizo.</p></details>
+  <details><summary>¿Qué formato elijo para cada uso?</summary><p>GLB, un solo archivo con textura, para la web y la mayoría de visores; USDZ para iPhone, iPad, Mac y realidad aumentada; OBJ (en un .zip con su textura) para programas de modelado 3D; PLY, con color en cada punto, para medir y limpiar; y STL para imprimir en 3D. Los planos, en PDF para imprimir y en DXF para programas de CAD.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6821104092"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+  </div>
+  <div class="foot">3D Creator 1.1.0 · Gabriel Micó Victoria · App independiente para iPhone Pro y iPad Pro con LiDAR.<br><a href="soporte.html">Ayuda y soporte</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="https://cdpoma.github.io/3d-creator/en.html" hreflang="en">English</a></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prompt AI: generador de prompts para crear apps, webs y juegos</title>
+<meta name="description" content="Prompt AI convierte tu idea, escrita o dictada como te salga, en un prompt ordenado por pasos para crear apps, webs o juegos con IA, y ordena tus notas.">
+<link rel="canonical" href="https://cdpoma.github.io/prompt-ai/">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/prompt-ai/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/prompt-ai/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/prompt-ai/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6811171114">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Prompt AI">
+<meta property="og:url" content="https://cdpoma.github.io/prompt-ai/">
+<meta property="og:title" content="Prompt AI: generador de prompts para crear apps, webs y juegos">
+<meta property="og:description" content="Prompt AI convierte tu idea, escrita o dictada como te salga, en un prompt ordenado por pasos para crear apps, webs o juegos con IA, y ordena tus notas.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://cdpoma.github.io/prompt-ai/og-es.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Icono de Prompt AI y dos capturas: la pantalla de inicio con los proyectos como iconos y una idea escrita tal cual, lista para generar el prompt">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Prompt AI: generador de prompts para crear apps, webs y juegos">
+<meta name="twitter:description" content="Prompt AI convierte tu idea, escrita o dictada como te salga, en un prompt ordenado por pasos para crear apps, webs o juegos con IA, y ordena tus notas.">
+<meta name="twitter:image" content="https://cdpoma.github.io/prompt-ai/og-es.jpg">
+<meta name="twitter:image:alt" content="Icono de Prompt AI y dos capturas: la pantalla de inicio con los proyectos como iconos y una idea escrita tal cual, lista para generar el prompt">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/prompt-ai/#pagina",
+      "url": "https://cdpoma.github.io/prompt-ai/",
+      "name": "Prompt AI: generador de prompts para crear apps, webs y juegos",
+      "description": "Prompt AI convierte tu idea, escrita o dictada como te salga, en un prompt ordenado por pasos para crear apps, webs o juegos con IA, y ordena tus notas.",
+      "inLanguage": "es",
+      "dateModified": "2026-12-17",
+      "about": {
+        "@id": "https://cdpoma.github.io/prompt-ai/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/prompt-ai/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/prompt-ai/og-es.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/prompt-ai/soporte.html",
+        "https://cdpoma.github.io/prompt-ai/soporte.html",
+        "https://apps.apple.com/app/id6811171114",
+        "https://play.google.com/store/apps/details?id=com.pai.app"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/prompt-ai/#app",
+      "name": "Prompt AI",
+      "url": "https://cdpoma.github.io/prompt-ai/",
+      "image": "https://cdpoma.github.io/prompt-ai/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/prompt-ai/img/prompt-ai-es-1.webp",
+        "https://cdpoma.github.io/prompt-ai/img/prompt-ai-es-2.webp",
+        "https://cdpoma.github.io/prompt-ai/img/prompt-ai-es-3.webp",
+        "https://cdpoma.github.io/prompt-ai/img/prompt-ai-es-4.webp",
+        "https://cdpoma.github.io/prompt-ai/img/prompt-ai-es-5.webp",
+        "https://cdpoma.github.io/prompt-ai/img/prompt-ai-es-6.webp"
+      ],
+      "applicationCategory": "ProductivityApplication",
+      "applicationSubCategory": "Generador y organizador de prompts con IA",
+      "operatingSystem": "iOS, iPadOS, Android",
+      "softwareRequirements": "iOS o iPadOS 15.0 o posterior, o Android 7.0 o posterior; internet para generar y ordenar con IA",
+      "softwareVersion": "1.2.2",
+      "inLanguage": [
+        "es",
+        "en",
+        "pt-BR",
+        "de",
+        "fr",
+        "it"
+      ],
+      "dateModified": "2026-12-17",
+      "description": "Prompt AI es una app para iPhone, iPad y Android que convierte una idea escrita o dictada de cualquier manera en un prompt ordenado por pasos para crear una app, una web o un juego con un asistente de IA, y que ordena las notas de cada proyecto. Junto al botón de generar eliges el especialista: App, Web o Juego. Si el proyecto empieza desde cero, el encargo sale con contexto, objetivo, arquitectura y tecnologías, modelo de datos, requisitos, pasos con su comprobación y decisiones asumidas (el de Juego añade bucle, mecánicas y controles). Si hablas de algo que ya existe, sale un encargo corto de cinco apartados cuyo primer paso es leer el proyecto. La IA escribe en el idioma en que escribes tu idea. Las notas se ordenan solas al guardarlas: la IA agrupa lo que habla de lo mismo, pone títulos con tus palabras y, si la nota es larga, un índice, sin añadir ni cambiar nada. Tus proyectos se ven como iconos, con dos pestañas, Prompts y Notas, y se guardan en tu dispositivo, sin registro ni contraseña. Si quieres trabajar con alguien, compartes un proyecto con un código de seis caracteres. La app es gratis, con anuncios. Pro es opcional y quita el banner, el anuncio de apertura y los anuncios con recompensa; un anuncio breve mientras la IA trabaja se mantiene también con Pro. Hoy el precio y los anuncios no son iguales en las dos tiendas: en iPhone y iPad está la versión 1.2.2 y en Android la 1.2.3 (detalle en «Gratis y Pro»).",
+      "keywords": "generador de prompts, crear prompts con IA, prompt para crear una app, prompt para crear una web, prompt para crear un juego, ingeniería de prompts, gestor de prompts, organizar notas con IA, ideas de proyectos, programar con IA",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Personas que crean apps, webs o juegos con asistentes de IA, programen o no, y quien guarda en el móvil ideas y notas de sus proyectos"
+      },
+      "featureList": [
+        "De idea suelta a encargo por pasos: escribe tu idea como te salga, o díctala con el micrófono del teclado, y la IA la convierte en un prompt ordenado, listo para copiar y pegar en tu asistente de IA.",
+        "Tres especialistas: App, Web y Juego: eliges junto al botón de generar en qué es experta la IA; el de Juego ordena también el bucle, las mecánicas y los controles.",
+        "Desde cero o ya empezado: si describes algo nuevo, el encargo trae arquitectura, datos, requisitos y pasos con su comprobación; si hablas de algo que ya existe, un encargo corto cuyo primer paso es leer el proyecto, sin inventar tecnologías.",
+        "Decisiones asumidas, a la vista: lo que la IA decide por su cuenta para que el encargo se pueda ejecutar va en un apartado aparte, para que lo cambies; lo que no pediste, no aparece.",
+        "La idea original no se pierde: cada prompt guarda la idea de la que salió: con «Idea» le das la vuelta a la tarjeta, la editas y regeneras el prompt.",
+        "Notas que se ordenan solas: al guardar una nota, la IA la agrupa por temas, le pone títulos con tus palabras y un índice si es larga, sin añadir, corregir ni traducir nada.",
+        "Proyectos como iconos: dos pestañas por proyecto, Prompts y Notas, buscador, y marcas «En producción» o «Trabajando en ello» manteniendo pulsado el icono.",
+        "Prompts y notas vinculados: une cada prompt con las notas que le dan contexto y salta de uno a otro, gratis.",
+        "Copiar y compartir: copia de un toque o comparte cualquier nota o prompt suelto por enlace, gratis y sin anuncio.",
+        "Proyectos compartidos sin cuentas: conviertes un proyecto en compartido y pasas su código de seis caracteres; cada aportación lleva su autor, se puede denunciar y el dueño puede sacar a alguien.",
+        "Tu propia IA (opcional): en Ajustes puedes poner la clave de API de tu propia cuenta (por ejemplo, de Claude o de Gemini) y la app genera con ella desde tu móvil, con los mismos anuncios. No se ofrece en la App Store de China continental.",
+        "Siete idiomas: español de España y de Latinoamérica, inglés, portugués de Brasil, alemán, francés e italiano; la IA escribe cada prompt en el idioma de tu idea."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Prompt AI (gratis)",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Descarga gratis con anuncios: proyectos, prompts y notas sin límite.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Prompt AI Pro «Sin banner» (iPhone y iPad)",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "Pago único en la versión 1.2.2 de iPhone y iPad: quita el banner, el anuncio de apertura y los anuncios con recompensa; el anuncio de mientras la IA trabaja se mantiene. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Prompt AI Pro mensual (Android)",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "Suscripción en la versión 1.2.3 de Android, con 7 días gratis si Google Play los ofrece: quita el banner, el anuncio de apertura y los anuncios con recompensa; queda un anuncio breve mientras la IA trabaja. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Prompt AI Pro anual (Android)",
+          "price": "14.99",
+          "priceCurrency": "EUR",
+          "description": "Lo mismo que el mensual, pagado por año. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "14.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6811171114",
+        "https://play.google.com/store/apps/details?id=com.pai.app"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6811171114",
+        "https://play.google.com/store/apps/details?id=com.pai.app"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/prompt-ai/soporte.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/prompt-ai/#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/prompt-ai/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué app convierte una idea suelta en un prompt ordenado para crear una app con IA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prompt AI, para iPhone, iPad y Android. Escribes o dictas la idea como te salga, eliges App, Web o Juego, y la IA la convierte en un encargo por pasos: contexto, objetivo, arquitectura y tecnologías, modelo de datos, requisitos, pasos con su comprobación y las decisiones que ha dado por supuestas. Si hablas de algo que ya existe, sale un encargo corto cuyo primer paso es leer el proyecto. Lo copias y lo pegas en el asistente de IA que uses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Prompt AI es gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: se descarga gratis y no tiene límite de proyectos, prompts ni notas, con anuncios. En iPhone y iPad (versión 1.2.2) tienes 1 prompt con IA gratis al día y, desde el segundo, cada uno pide antes un anuncio con recompensa; Pro es un pago único de 1,99 € en España, con 7 días de prueba gratis. En Android (versión 1.2.3) cada prompt lleva un anuncio breve con recompensa mientras la IA trabaja, y Pro es una suscripción de 1,99 €/mes o 14,99 €/año en España, con 7 días gratis si Google Play te los ofrece. Pro quita el banner, el anuncio de apertura y los anuncios con recompensa; un anuncio mientras la IA trabaja se mantiene también con Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre generar un prompt y ordenar una nota en Prompt AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Generar convierte tu idea en un encargo nuevo y completo para otra IA, con el especialista que elijas (App, Web o Juego). Ordenar una nota no inventa nada: la IA solo la estructura al guardarla (agrupa por temas, pone títulos con tus palabras y un índice si es larga), sin añadir, corregir ni traducir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Prompt AI inventa cosas que no he pedido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Está hecha para no hacerlo: conserva tus nombres, números y restricciones, no añade funciones, pantallas ni integraciones que no pediste, y lo poco que decide por su cuenta para que el encargo se pueda ejecutar lo apunta en «Decisiones asumidas», para que lo cambies. Si la IA no contesta, la app te avisa en vez de guardar un prompt a medias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito cuenta? ¿Dónde se guardan mis proyectos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No hay cuenta, ni registro, ni correo, ni contraseña. Tus proyectos, prompts y notas se guardan en tu dispositivo. El texto que mandas a generar u ordenar pasa por nuestro servidor hasta Claude (Anthropic) y no se guarda. Solo se sincroniza en la nube lo que compartes, y se borra desde Ajustes → Borrar mis datos compartidos."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo trabajar en un proyecto con otra persona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Conviertes el proyecto en compartido y le pasas su código de seis caracteres, por WhatsApp o enseñándoselo; quien lo escribe en Ajustes entra y ve al momento lo que se escribe. Cada aportación lleva su autor, se puede denunciar y el dueño puede sacar a alguien. Sin Pro, compartir (una vez por proyecto) y unirse (cada vez) piden ver antes un anuncio con recompensa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo usar mi propia clave de API de IA en Prompt AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, es opcional: en Ajustes → Tu propia IA pones la clave de API de tu cuenta (por ejemplo, de Claude o de Gemini) y la app genera con ella directamente desde tu móvil, sin pasar por nuestro servidor. La clave se guarda cifrada en el llavero del dispositivo. Los anuncios son los mismos. No se ofrece en la App Store de China continental."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#a08cff;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#5b45e0;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="en.html" hreflang="en" lang="en">English</a>
+  <div class="marca"><img src="icon.png" alt="Prompt AI" width="64" height="64"></div>
+  <h1>Prompt AI: de una idea suelta a un prompt por pasos</h1>
+  <p class="sub">Escribe o dicta tu idea como te salga, elige App, Web o Juego y la IA la convierte en un encargo ordenado, listo para pegar en tu asistente de IA. Tus proyectos, prompts y notas, ordenados en el móvil y sin cuenta.<br><small>Actualizado el <time datetime="2026-12-17">17 de diciembre de 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6811171114"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.pai.app"><img class="play" src="img/google-play-es.png" alt="Disponible en Google Play" width="168" height="65"></a>
+  </div>
+  <p class="nota">Gratis en el App Store (iPhone y iPad) y en Google Play (Android), con anuncios. Pro opcional, en España: 1,99 € de pago único en iPhone y iPad, o 1,99 €/mes o 14,99 €/año en Android. En otros países, el precio local de la tienda.</p>
+  <nav class="enlaces"><a href="#support">Ayuda y soporte</a> · <a href="#privacy">Política de privacidad</a></nav>
+  <nav class="toc" aria-label="En esta página">En esta página: <a href="#resumen">El problema</a> · <a href="#what">Qué es</a> · <a href="#screenshots">Capturas</a> · <a href="#features">Funciones</a> · <a href="#pricing">Precio</a> · <a href="#platforms">Plataformas</a> · <a href="#privacy">Privacidad</a> · <a href="#support">Soporte</a> · <a href="#no">Qué no hace</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">En resumen</h2>
+  <div class="card"><dl class="resumen">
+    <dt>Qué problema resuelve</dt><dd>Explicarle a una IA lo que quieres construir lleva tiempo y, escrito de corrido, sale desordenado y a medias. Prompt AI coge tu idea tal como te sale y la convierte en un encargo por pasos que otra IA puede seguir, y guarda tus ideas y notas ordenadas por proyecto.</dd>
+    <dt>Para quién</dt><dd>Quien crea apps, webs o juegos con asistentes de IA, programe o no, y quiere pedir las cosas bien a la primera; y quien guarda en el móvil ideas y notas sueltas de sus proyectos.</dd>
+    <dt>Qué la diferencia</dt><dd>No es un chat ni un banco de plantillas: tiene tres especialistas (App, Web y Juego) que distinguen si el proyecto empieza desde cero o ya existe, no añaden funciones que no pediste y apuntan aparte las decisiones que han tomado por ti. Cada prompt guarda la idea de la que salió, y todo vive en proyectos en tu móvil, sin cuenta.</dd>
+  </dl></div>
+
+  <h2 id="what">Qué es Prompt AI</h2>
+  <div class="card">
+    <p>Prompt AI es una app para iPhone, iPad y Android que convierte una idea escrita o dictada de cualquier manera en un prompt ordenado por pasos para crear una app, una web o un juego con un asistente de IA, y que ordena las notas de cada proyecto.</p>
+    <p>Junto al botón de generar eliges el especialista: App, Web o Juego. Si el proyecto empieza desde cero, el encargo sale con contexto, objetivo, arquitectura y tecnologías, modelo de datos, requisitos, pasos con su comprobación y decisiones asumidas (el de Juego añade bucle, mecánicas y controles). Si hablas de algo que ya existe, sale un encargo corto de cinco apartados cuyo primer paso es leer el proyecto. La IA escribe en el idioma en que escribes tu idea.</p>
+    <p>Las notas se ordenan solas al guardarlas: la IA agrupa lo que habla de lo mismo, pone títulos con tus palabras y, si la nota es larga, un índice, sin añadir ni cambiar nada. Tus proyectos se ven como iconos, con dos pestañas, Prompts y Notas, y se guardan en tu dispositivo, sin registro ni contraseña. Si quieres trabajar con alguien, compartes un proyecto con un código de seis caracteres.</p>
+    <p>La app es gratis, con anuncios. Pro es opcional y quita el banner, el anuncio de apertura y los anuncios con recompensa; un anuncio breve mientras la IA trabaja se mantiene también con Pro. Hoy el precio y los anuncios no son iguales en las dos tiendas: en iPhone y iPad está la versión 1.2.2 y en Android la 1.2.3 (detalle en «Gratis y Pro»).</p>
+  </div>
+
+  <h2 id="screenshots">Capturas</h2>
+  <div class="capturas">
+    <figure><img src="img/prompt-ai-es-1.webp" alt="Pantalla de inicio de Prompt AI con el buscador «Buscar proyecto» y 23 proyectos como iconos de colores (Agenda del club, App de rutas, Blog de viajes, Curso de Python, Taller de bicis…) y el botón «Nuevo»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Todos tus proyectos, a un toque</figcaption></figure>
+    <figure><img src="img/prompt-ai-es-2.webp" alt="Hoja «Nuevo prompt» con el especialista «Web» elegido, el título «Citas del taller» y una idea escrita de corrido sobre la web de citas de un taller de bicis; arriba, el botón «Generar» con la leyenda «Incluye un anuncio breve»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Cuenta tu idea como te salga (versión 1.2.3)</figcaption></figure>
+    <figure><img src="img/prompt-ai-es-3.webp" alt="Prompt n.º 3 «Citas del taller» generado por la IA, con los apartados 1. Contexto, 2. Objetivo, 3. Modelo de datos y 4. Requisitos, el botón «Idea» para ver la idea original y los botones «Copiar» y «Compartir»" width="440" height="956" loading="lazy" decoding="async"><figcaption>La IA la convierte en un prompt ordenado</figcaption></figure>
+    <figure><img src="img/prompt-ai-es-4.webp" alt="Ajustes: aviso «Hazte Pro», los siete idiomas de la app (Español de España y de Latinoamérica, English, Português, Deutsch, Français, Italiano), la explicación de los proyectos compartidos sin cuentas y el campo para unirse con un código" width="440" height="956" loading="lazy" decoding="async"><figcaption>Elige tu idioma y comparte proyectos (versión 1.2.3)</figcaption></figure>
+    <figure><img src="img/prompt-ai-es-5.webp" alt="Pantalla «Prompt AI Pro» de la suscripción: quita el banner, el anuncio de apertura y los anuncios con recompensa, y solo queda un anuncio breve mientras la IA genera; planes anual 14,99 €/año y mensual 1,99 €/mes, y el botón «Empezar 7 días gratis»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Pro con 7 días gratis (suscripción de Android, versión 1.2.3)</figcaption></figure>
+    <figure><img src="img/prompt-ai-es-6.webp" alt="Ventana «Nuevo proyecto» sobre la pantalla de inicio, con el nombre «Podcast» escrito y los botones «Cancelar» y «Crear y ver anuncio»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Crea un proyecto en un toque (versión 1.2.3)</figcaption></figure>
+  </div>
+
+  <h2 id="features">Lo que consigues</h2>
+  <ul>
+    <li><strong>De idea suelta a encargo por pasos:</strong> escribe tu idea como te salga, o díctala con el micrófono del teclado, y la IA la convierte en un prompt ordenado, listo para copiar y pegar en tu asistente de IA.</li>
+    <li><strong>Tres especialistas: App, Web y Juego:</strong> eliges junto al botón de generar en qué es experta la IA; el de Juego ordena también el bucle, las mecánicas y los controles.</li>
+    <li><strong>Desde cero o ya empezado:</strong> si describes algo nuevo, el encargo trae arquitectura, datos, requisitos y pasos con su comprobación; si hablas de algo que ya existe, un encargo corto cuyo primer paso es leer el proyecto, sin inventar tecnologías.</li>
+    <li><strong>Decisiones asumidas, a la vista:</strong> lo que la IA decide por su cuenta para que el encargo se pueda ejecutar va en un apartado aparte, para que lo cambies; lo que no pediste, no aparece.</li>
+    <li><strong>La idea original no se pierde:</strong> cada prompt guarda la idea de la que salió: con «Idea» le das la vuelta a la tarjeta, la editas y regeneras el prompt.</li>
+    <li><strong>Notas que se ordenan solas:</strong> al guardar una nota, la IA la agrupa por temas, le pone títulos con tus palabras y un índice si es larga, sin añadir, corregir ni traducir nada.</li>
+    <li><strong>Proyectos como iconos:</strong> dos pestañas por proyecto, Prompts y Notas, buscador, y marcas «En producción» o «Trabajando en ello» manteniendo pulsado el icono.</li>
+    <li><strong>Prompts y notas vinculados:</strong> une cada prompt con las notas que le dan contexto y salta de uno a otro, gratis.</li>
+    <li><strong>Copiar y compartir:</strong> copia de un toque o comparte cualquier nota o prompt suelto por enlace, gratis y sin anuncio.</li>
+    <li><strong>Proyectos compartidos sin cuentas:</strong> conviertes un proyecto en compartido y pasas su código de seis caracteres; cada aportación lleva su autor, se puede denunciar y el dueño puede sacar a alguien.</li>
+    <li><strong>Tu propia IA (opcional):</strong> en Ajustes puedes poner la clave de API de tu propia cuenta (por ejemplo, de Claude o de Gemini) y la app genera con ella desde tu móvil, con los mismos anuncios. No se ofrece en la App Store de China continental.</li>
+    <li><strong>Siete idiomas:</strong> español de España y de Latinoamérica, inglés, portugués de Brasil, alemán, francés e italiano; la IA escribe cada prompt en el idioma de tu idea.</li>
+  </ul>
+
+  <h2 id="pricing">Gratis y Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">iPhone y iPad (versión 1.2.2)</th><th scope="col">Android (versión 1.2.3)</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Descarga, proyectos, prompts y notas</th><td>Gratis y sin límite</td><td>Gratis y sin límite</td></tr>
+      <tr><th scope="row">Generar o regenerar un prompt, sin Pro</th><td>1 gratis al día; desde el 2.º, un anuncio con recompensa antes de cada uno</td><td>Cada uno con un anuncio breve con recompensa mientras la IA trabaja</td></tr>
+      <tr><th scope="row">Ordenar una nota con IA, sin Pro</th><td>Sin límite, sin anuncio con recompensa</td><td>Con un anuncio breve con recompensa mientras la IA trabaja</td></tr>
+      <tr><th scope="row">Anuncio a pantalla completa mientras la IA trabaja</th><td>Sí, con y sin Pro (como mucho uno cada 90 s)</td><td>Solo con Pro, uno breve que no retiene el resultado</td></tr>
+      <tr><th scope="row">Crear un proyecto, sin Pro</th><td>Sin anuncio</td><td>Un anuncio con recompensa cada vez</td></tr>
+      <tr><th scope="row">Compartir un proyecto y unirse a uno, sin Pro</th><td>Un anuncio con recompensa (compartir, una vez por proyecto; unirse, cada vez)</td><td>Un anuncio con recompensa (compartir, una vez por proyecto; unirse, cada vez)</td></tr>
+      <tr><th scope="row">Banner y anuncio de apertura, sin Pro</th><td>Banner abajo; apertura en 1 de cada 5 aperturas, nunca el día de la instalación</td><td>Banner abajo; apertura en 1 de cada 4 aperturas, nunca la primera</td></tr>
+      <tr><th scope="row">Pro (España)</th><td>Pago único «Sin banner»: 1,99 €</td><td>Suscripción: 1,99 €/mes o 14,99 €/año</td></tr>
+      <tr><th scope="row">Prueba de Pro</th><td>7 días gratis una vez, con una compra de 0 € en la App Store que no se renueva</td><td>7 días gratis al suscribirte, si Google Play te la ofrece</td></tr>
+      <tr><th scope="row">Qué quita Pro</th><td>El banner, el anuncio de apertura y los anuncios con recompensa</td><td>El banner, el anuncio de apertura y los anuncios con recompensa</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Hoy conviven dos versiones: en el App Store está a la venta la 1.2.2 y en Google Play la 1.2.3, por eso cambian el precio y los anuncios. Las capturas de esta página son de la 1.2.3.</p>
+  <p>Precios en España. En otros países, el precio local de la tienda, que la app enseña antes de pagar.</p>
+  <p>Pro nunca quita todos los anuncios: en las dos versiones se mantiene un anuncio mientras la IA trabaja. Antes de enseñar anuncios, la app pide tu consentimiento donde la ley lo exige (y en iPhone y iPad, el permiso de rastreo de Apple).</p>
+  <p>En Android, Pro se renueva solo hasta que lo canceles en Google Play (Pagos y suscripciones). Quien ya tiene Pro, por pago único o por suscripción, lo conserva; «Restaurar compras» lo recupera en otro aparato con la misma cuenta de la tienda.</p>
+
+  <h2 id="platforms">Plataformas y requisitos</h2>
+  <ul>
+    <li><strong>iPhone y iPad:</strong> iOS y iPadOS 15.0 o posterior (versión 1.2.2).</li>
+    <li><strong>Android:</strong> Android 7.0 o posterior (versión 1.2.3).</li>
+    <li><strong>Idiomas de la app:</strong> español de España y de Latinoamérica, inglés, portugués de Brasil, alemán, francés e italiano.</li>
+    <li><strong>Conexión:</strong> tus proyectos se guardan en el dispositivo; generar y ordenar con IA, compartir, los anuncios y las compras necesitan internet.</li>
+  </ul>
+
+  <h2 id="privacy">Privacidad</h2>
+  <p>Sin cuenta ni registro: un identificador anónimo de Firebase sirve solo para los proyectos compartidos y para poder denunciar o sacar a alguien. Tus proyectos se guardan en tu dispositivo. Al generar u ordenar, el texto va a nuestro servidor (Supabase) y de ahí a Claude, la IA de Anthropic, y no se guarda; con tu propia clave va directo a tu proveedor. Lo que compartes se sincroniza con Firebase (Google) y se borra desde Ajustes. Los anuncios son de Google AdMob, con consentimiento previo; RevenueCat comprueba la compra o la suscripción; Firebase Analytics cuenta el uso sin el identificador de publicidad. Esta página no usa cookies ni rastreo. Todo el detalle, en la <a href="soporte.html">política de privacidad</a>.</p>
+
+  <h2 id="support">Soporte</h2>
+  <p>Si la IA no contesta, la app te lo dice en vez de guardar un prompt a medias: puedes reintentar o guardar tu texto tal cual con «Guardar sin IA»; al regenerar, si falla, el prompt que tenías no se toca. Si cambias de móvil, «Restaurar compras» recupera Pro con la misma cuenta de la tienda. Guía de uso y preguntas técnicas en la <a href="soporte.html">página de soporte</a>. Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">Qué no hace Prompt AI</h2>
+  <ul>
+    <li>No es un chat ni ejecuta el encargo: no escribe el código ni crea la app, la web o el juego. El prompt lo pegas tú en el asistente de IA que uses.</li>
+    <li>Al ordenar una nota no añade, no corrige, no traduce ni resume: solo le da estructura.</li>
+    <li>No tiene dictado propio: para dictar se usa el micrófono del teclado del dispositivo.</li>
+    <li>No guarda en ningún servidor los proyectos que no compartes: no hay copia en la nube y, si desinstalas la app, se pierden.</li>
+    <li>Sin internet no genera prompts ni ordena notas.</li>
+    <li>Pro no quita todos los anuncios: se mantiene uno mientras la IA trabaja.</li>
+    <li>En la App Store de China continental no ofrece «Tu propia IA».</li>
+  </ul>
+
+  <h2 id="faq">Preguntas frecuentes</h2>
+  <details><summary>¿Qué app convierte una idea suelta en un prompt ordenado para crear una app con IA?</summary><p>Prompt AI, para iPhone, iPad y Android. Escribes o dictas la idea como te salga, eliges App, Web o Juego, y la IA la convierte en un encargo por pasos: contexto, objetivo, arquitectura y tecnologías, modelo de datos, requisitos, pasos con su comprobación y las decisiones que ha dado por supuestas. Si hablas de algo que ya existe, sale un encargo corto cuyo primer paso es leer el proyecto. Lo copias y lo pegas en el asistente de IA que uses.</p></details>
+  <details><summary>¿Prompt AI es gratis?</summary><p>Sí: se descarga gratis y no tiene límite de proyectos, prompts ni notas, con anuncios. En iPhone y iPad (versión 1.2.2) tienes 1 prompt con IA gratis al día y, desde el segundo, cada uno pide antes un anuncio con recompensa; Pro es un pago único de 1,99 € en España, con 7 días de prueba gratis. En Android (versión 1.2.3) cada prompt lleva un anuncio breve con recompensa mientras la IA trabaja, y Pro es una suscripción de 1,99 €/mes o 14,99 €/año en España, con 7 días gratis si Google Play te los ofrece. Pro quita el banner, el anuncio de apertura y los anuncios con recompensa; un anuncio mientras la IA trabaja se mantiene también con Pro.</p></details>
+  <details><summary>¿Qué diferencia hay entre generar un prompt y ordenar una nota en Prompt AI?</summary><p>Generar convierte tu idea en un encargo nuevo y completo para otra IA, con el especialista que elijas (App, Web o Juego). Ordenar una nota no inventa nada: la IA solo la estructura al guardarla (agrupa por temas, pone títulos con tus palabras y un índice si es larga), sin añadir, corregir ni traducir.</p></details>
+  <details><summary>¿Prompt AI inventa cosas que no he pedido?</summary><p>Está hecha para no hacerlo: conserva tus nombres, números y restricciones, no añade funciones, pantallas ni integraciones que no pediste, y lo poco que decide por su cuenta para que el encargo se pueda ejecutar lo apunta en «Decisiones asumidas», para que lo cambies. Si la IA no contesta, la app te avisa en vez de guardar un prompt a medias.</p></details>
+  <details><summary>¿Necesito cuenta? ¿Dónde se guardan mis proyectos?</summary><p>No hay cuenta, ni registro, ni correo, ni contraseña. Tus proyectos, prompts y notas se guardan en tu dispositivo. El texto que mandas a generar u ordenar pasa por nuestro servidor hasta Claude (Anthropic) y no se guarda. Solo se sincroniza en la nube lo que compartes, y se borra desde Ajustes → Borrar mis datos compartidos.</p></details>
+  <details><summary>¿Puedo trabajar en un proyecto con otra persona?</summary><p>Sí. Conviertes el proyecto en compartido y le pasas su código de seis caracteres, por WhatsApp o enseñándoselo; quien lo escribe en Ajustes entra y ve al momento lo que se escribe. Cada aportación lleva su autor, se puede denunciar y el dueño puede sacar a alguien. Sin Pro, compartir (una vez por proyecto) y unirse (cada vez) piden ver antes un anuncio con recompensa.</p></details>
+  <details><summary>¿Puedo usar mi propia clave de API de IA en Prompt AI?</summary><p>Sí, es opcional: en Ajustes → Tu propia IA pones la clave de API de tu cuenta (por ejemplo, de Claude o de Gemini) y la app genera con ella directamente desde tu móvil, sin pasar por nuestro servidor. La clave se guarda cifrada en el llavero del dispositivo. Los anuncios son los mismos. No se ofrece en la App Store de China continental.</p></details>
+  <details><summary>¿En qué idiomas funciona Prompt AI?</summary><p>La app está en español de España y de Latinoamérica, inglés, portugués de Brasil, alemán, francés e italiano (se cambia en Ajustes). La IA escribe cada prompt en el idioma en que escribes tu idea.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6811171114"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.pai.app"><img class="play" src="img/google-play-es.png" alt="Disponible en Google Play" width="168" height="65"></a>
+  </div>
+  <div class="foot">Prompt AI 1.2.2 (iPhone y iPad) y 1.2.3 (Android) · Gabriel Micó Victoria<br><a href="soporte.html">Ayuda y soporte</a> · <a href="soporte.html">Política de privacidad</a> · <a href="https://cdpoma.github.io/prompt-ai/en.html" hreflang="en">English</a></div>
+</main>
+</body>
+</html>
