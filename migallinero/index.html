@@ -3,75 +3,424 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mi Gallinero — Administración del gallinero</title>
-<link rel="icon" href="icono.png">
-<style>
-  :root{
-    --bg:#F7EFE0; --surface:#fffaf0; --ink:#3a2a1c; --ink-light:#7a6552;
-    --accent:#C2552D; --olive:#5E7A2E; --yema:#E9B949; --line:#e6d6b8; --card:#f1e5cc;
-  }
-  @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:#1e1710; --surface:#2a2017; --ink:#f3e8d4; --ink-light:#b9a78d;
-      --accent:#ec8a63; --olive:#a3c46a; --yema:#e9b949; --line:#3d2f20; --card:#32261a;
+<title>Mi Gallinero: app para gallinas ponedoras y control de huevos</title>
+<meta name="description" content="App para gallinas ponedoras en iPhone y iPad: apunta los huevos de cada gallina, mira cuántos días quedan de pienso y agua y comparte el gallinero en familia.">
+<link rel="canonical" href="https://cdpoma.github.io/migallinero/">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/migallinero/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/migallinero/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/migallinero/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+<meta name="apple-itunes-app" content="app-id=6823835041">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mi Gallinero">
+<meta property="og:url" content="https://cdpoma.github.io/migallinero/">
+<meta property="og:title" content="Mi Gallinero: app para gallinas ponedoras y control de huevos">
+<meta property="og:description" content="App para gallinas ponedoras en iPhone y iPad: apunta los huevos de cada gallina, mira cuántos días quedan de pienso y agua y comparte el gallinero en familia.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://cdpoma.github.io/migallinero/og-es.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Icono de Mi Gallinero, el título y dos capturas: la pantalla principal con el pienso y el agua que quedan y la cesta con 41 huevos, y la gráfica de huevos del mes de todo el gallinero">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mi Gallinero: app para gallinas ponedoras y control de huevos">
+<meta name="twitter:description" content="App para gallinas ponedoras en iPhone y iPad: apunta los huevos de cada gallina, mira cuántos días quedan de pienso y agua y comparte el gallinero en familia.">
+<meta name="twitter:image" content="https://cdpoma.github.io/migallinero/og-es.jpg">
+<meta name="twitter:image:alt" content="Icono de Mi Gallinero, el título y dos capturas: la pantalla principal con el pienso y el agua que quedan y la cesta con 41 huevos, y la gráfica de huevos del mes de todo el gallinero">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/migallinero/#pagina",
+      "url": "https://cdpoma.github.io/migallinero/",
+      "name": "Mi Gallinero: app para gallinas ponedoras y control de huevos",
+      "description": "App para gallinas ponedoras en iPhone y iPad: apunta los huevos de cada gallina, mira cuántos días quedan de pienso y agua y comparte el gallinero en familia.",
+      "inLanguage": "es",
+      "dateModified": "2026-12-18",
+      "about": {
+        "@id": "https://cdpoma.github.io/migallinero/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/migallinero/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/migallinero/og-es.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/migallinero/soporte.html",
+        "https://cdpoma.github.io/migallinero/privacidad.html",
+        "https://apps.apple.com/app/id6823835041"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/migallinero/#app",
+      "name": "Mi Gallinero",
+      "url": "https://cdpoma.github.io/migallinero/",
+      "image": "https://cdpoma.github.io/migallinero/icon.png",
+      "screenshot": [
+        "https://cdpoma.github.io/migallinero/img/migallinero-es-1.webp",
+        "https://cdpoma.github.io/migallinero/img/migallinero-es-2.webp",
+        "https://cdpoma.github.io/migallinero/img/migallinero-es-3.webp",
+        "https://cdpoma.github.io/migallinero/img/migallinero-es-4.webp",
+        "https://cdpoma.github.io/migallinero/img/migallinero-es-5.webp",
+        "https://cdpoma.github.io/migallinero/img/migallinero-es-6.webp"
+      ],
+      "applicationCategory": "LifestyleApplication",
+      "applicationSubCategory": "Control de gallinas ponedoras y huevos",
+      "operatingSystem": "iOS, iPadOS",
+      "softwareRequirements": "iPhone o iPad con iOS o iPadOS 15.0 o posterior; la cámara de la puerta necesita iOS 16.4 o posterior; internet para Mi granja, ver la cámara desde otro móvil, los anuncios y la compra",
+      "softwareVersion": "1.0.1",
+      "inLanguage": [
+        "es-ES",
+        "es-419",
+        "en",
+        "pt-BR",
+        "de",
+        "fr",
+        "it"
+      ],
+      "dateModified": "2026-12-18",
+      "description": "Mi Gallinero es una app para gallinas ponedoras para iPhone y iPad que lleva el control de gallinas y huevos de un gallinero de casa. Apuntas cada recogida en dos pasos (cuántos huevos y de qué gallinas son), y la app llena la cesta, suma los de hoy, los del año y los de siempre, y dibuja la puesta en gráficas por semana, mes y año, de todo el gallinero o de cada gallina. Cada gallina tiene su ficha: nombre, foto, raza, anilla, color del plumaje, origen, edad exacta o aproximada, notas y su huevo (color de la cáscara, con o sin motas y talla S, M, L o XL). La cesta de la pantalla principal pinta cada huevo con el color de la gallina que lo puso. Además de gallinas puedes dar de alta patos, ocas, codornices, pavos y pintadas, cada especie con su huevo y lo que come y bebe. El silo de pienso y el bebedero funcionan como el depósito de un coche: dices cuánto caben y cuánto hay, y la app calcula cuántos días quedan según las aves activas y su régimen (en libertad 70 g de pienso y 250 ml de agua por gallina y día; en semilibertad 100 g y 280 ml; solo dentro 120 g y 300 ml; todo ajustable). Avisa en el móvil 24 horas antes de que se acabe el pienso y 8 horas antes del agua, y otra vez al acabarse, sin despertarte de madrugada. Con el precio del kilo y del litro, enseña lo que gastas al día, al mes y al año, y por gallina. En Repartos apuntas lo que vendes, regalas, gastas en casa o se rompe, por docenas, con el precio de la docena: la cesta se descuenta sola y ves lo cobrado en el año y lo que valen tus huevos. La cámara de la puerta, gratis, deja un iPhone o iPad en el gallinero mirando a la puerta, cuenta las aves que cruzan una línea y dice si la puerta está abierta o cerrada; desde otro móvil ves los números y el vídeo en directo. La app está en español de España y de Latinoamérica, inglés (donde se llama My Coop), portugués de Brasil, alemán, francés e italiano.",
+      "keywords": "app para gallinas, gallinas ponedoras, control de gallinas y huevos, contador de huevos, registro de puesta, gallinero de casa, pienso, bebedero, silo, venta de huevos por docenas, cámara del gallinero, contar gallinas, aves de corral, patos, codornices, iPhone, iPad, sin cuenta",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Personas que tienen gallinas ponedoras u otras aves de corral en casa y quieren llevar los huevos, el pienso, el agua y los repartos desde el móvil, solas o en familia"
+      },
+      "featureList": [
+        "Tu gallinero de un vistazo: Una sola pantalla con los días que quedan de pienso y de agua, lo gastado este mes, la cesta con los huevos que hay ahora y los recogidos hoy, este año y desde que empezaste.",
+        "Gráficas de puesta: Los huevos de todo el gallinero o de cada gallina por semana (7 días), mes (30 días) o año (12 meses), con el total, la media al día y la lista por gallina para ver cuál pone más. Sin Pro, cada vez que abres una gráfica ves antes un anuncio corto con recompensa; dentro cambias de gallina y de periodo sin más anuncios.",
+        "Apuntar huevos en dos pasos: «Añadir huevos»: cuántos has recogido (hoy, ayer u otro día) y de qué gallinas son. Si no lo sabes, se guardan sin gallina y cuentan igual en los totales y en la cesta.",
+        "Una ficha por gallina: Nombre, foto de la cámara o de la galería, raza, anilla, plumaje, origen, edad exacta o aproximada, notas y su huevo: color de cáscara, motas y talla. Censo por razas. Si eliminas un perfil, sus huevos siguen contados como huevos sin gallina.",
+        "Otras aves de corral: Patos, ocas, codornices, pavos y pintadas, con su huevo típico y lo que comen y beben al lado de una gallina (un pato bebe el doble; una codorniz come la cuarta parte), para que el cálculo del pienso y del agua salga bien.",
+        "Pienso y agua con aviso: Días que quedan del silo y del bebedero según las aves activas y cómo viven. Aviso en el móvil 24 h antes de que se acabe el pienso y 8 h antes del agua, y al acabarse; lo que caería entre las 22:00 y las 8:00 llega a las 21:00. Apunta cada ración por tipo de alimento y kilos: si la echas al silo, lo rellena sola.",
+        "Lo que cuesta el gallinero: Con el precio del kilo de pienso y del litro de agua (0 si es de pozo o de lluvia), la previsión de gasto al día, al mes y al año, lo que llevas gastado y el coste al mes por gallina.",
+        "Repartos: vendidos, regalados y de casa: Por docenas (½, 1, 1½…), con el precio de la docena y el importe de cada venta calculado solo. La cesta se descuenta sola y ves lo cobrado en el año y lo que valen tus huevos.",
+        "Cámara de la puerta, gratis: Un iPhone o iPad que no uses se queda enchufado en el gallinero mirando a la puerta. Una IA dentro del propio móvil reconoce las aves y cuenta como entrada o salida cada una que cruza la línea que pintas; le enseñas la puerta abierta y cerrada y dice en qué estado está. Desde otro móvil, con el código de la cámara y sin cuenta, ves cuántas hay dentro, las entradas y salidas de hoy y el vídeo en directo (hasta 2 móviles a la vez), y en iPhone puedes activar el aviso «Todas las gallinas están dentro», que dice también si la puerta sigue abierta.",
+        "Mi granja para toda la familia (Pro): Crea una granja y pasa el código a los tuyos: todos apuntan huevos, gallinas y pienso desde su móvil y lo ven al momento. En Repartos sale quién anotó cada cosa. Lo que apuntes sin red se envía al volver la conexión.",
+        "Copia de seguridad, idioma y moneda: Exporta tus datos a un archivo y guárdalo donde quieras (iCloud, Drive, correo) para restaurarlos en otro móvil. Idioma y moneda del precio de la docena se eligen en Ajustes."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Mi Gallinero (gratis)",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Descarga gratis con anuncios: fichas de gallinas y otras aves, huevos y cesta, repartos, pienso y agua con avisos, gasto, copia de seguridad, cámara de la puerta y gráficas tras un anuncio corto.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "Mi Gallinero Pro mensual",
+          "price": "1.99",
+          "priceCurrency": "EUR",
+          "description": "Suscripción mensual con 7 días gratis la primera vez: sin banner, sin anuncio al abrir ni al guardar, gráficas sin anuncio y Mi granja. El anuncio del móvil que hace de cámara de la puerta se mantiene. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "1.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Mi Gallinero Pro anual",
+          "price": "14.99",
+          "priceCurrency": "EUR",
+          "description": "Suscripción anual con 7 días gratis la primera vez: lo mismo que la mensual. El anuncio del móvil que hace de cámara de la puerta se mantiene. Precio en España.",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "14.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        }
+      ],
+      "installUrl": [
+        "https://apps.apple.com/app/id6823835041"
+      ],
+      "sameAs": [
+        "https://apps.apple.com/app/id6823835041"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/migallinero/soporte.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/migallinero/#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/migallinero/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué app sirve para llevar el control de gallinas ponedoras y huevos en casa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mi Gallinero, para iPhone y iPad. Apuntas en dos pasos cuántos huevos recoges y de qué gallina son, y la app lleva la cesta, los totales de hoy, del año y de siempre, y gráficas de puesta por semana, mes y año de todo el gallinero o de cada gallina. Cada gallina tiene su ficha con foto, raza, anilla, edad y el color y la talla de su huevo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay alguna app que avise antes de que se acabe el pienso o el agua de las gallinas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Mi Gallinero calcula los días que quedan del silo y del bebedero según cuántas aves tienes y cómo viven (en libertad, semilibertad o solo dentro del gallinero) y te avisa en el móvil 24 horas antes de que se acabe el pienso y 8 horas antes del agua, y otra vez al acabarse. Nunca de madrugada: lo que caería entre las 22:00 y las 8:00 llega a las 21:00."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta Mi Gallinero? ¿Es gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gratis, con anuncios, y trae todo lo básico: fichas, huevos, cesta, repartos, pienso y agua con avisos, gasto, copia de seguridad, la cámara de la puerta y las gráficas tras un anuncio corto. Mi Gallinero Pro cuesta 1,99 € al mes o 14,99 € al año en España, con 7 días gratis la primera vez: quita los anuncios (salvo el del móvil que hace de cámara), abre las gráficas sin anuncio y activa Mi granja para compartir el gallinero."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Mi Gallinero Pro quita todos los anuncios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Casi todos. Con Pro no salen el banner, el anuncio al abrir la app ni el de pantalla completa al guardar, y las gráficas se abren sin anuncio. El único que sigue es el del móvil que se queda en el gallinero haciendo de cámara de la puerta: ocupa la mitad de esa pantalla, rotulado «Publicidad», también con Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo comparto el gallinero con mi familia para que todos apunten los huevos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con Mi granja, de Mi Gallinero Pro: en Ajustes creas una granja y pasas el código a los demás, que lo meten en «Unirme a una granja». Todos apuntan huevos, gallinas y pienso desde su móvil y lo ven al momento, sin crear cuentas. En Repartos se ve quién anotó cada venta o regalo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede contar con el móvil cuántas gallinas han entrado al gallinero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, con la cámara de la puerta de Mi Gallinero, que es gratis. Un iPhone o iPad que no uses se queda enchufado mirando a la puerta; una IA dentro del propio móvil reconoce las aves y cuenta las que cruzan una línea al entrar y al salir, y dice si la puerta está abierta o cerrada. Desde otro móvil ves cuántas hay dentro y el vídeo en directo, y puedes recibir el aviso «Todas las gallinas están dentro». El vídeo no se graba."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona sin cobertura en el corral?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Todo va dentro de la app y se guarda en el móvil, así que puedes apuntar huevos, raciones y repartos sin red. Solo necesitan conexión Mi granja (lo apuntado sin red se envía al volver), ver la cámara de la puerta desde otro móvil, los anuncios y la compra de Pro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve para patos, codornices u otras aves?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Además de gallinas puedes dar de alta patos, ocas, codornices, pavos y pintadas. Cada especie lleva su huevo típico y su consumo de pienso y agua al lado de una gallina, y si tienes otras aves la pantalla pasa a llamarse «Aves»."
+          }
+        }
+      ]
     }
-  }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#e8b84a;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#a5461f;--line:#e4e9f4;--card:#eef3fb}}
   *{box-sizing:border-box}
   body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
-  .wrap{max-width:680px;margin:0 auto;padding:3rem 1.5rem 5rem}
-  h1{font-size:2.4rem;font-weight:800;margin:0 0 .25rem;text-wrap:balance;letter-spacing:-0.01em}
-  .sub{color:var(--ink-light);margin:0 0 2.5rem;font-size:1.05rem}
-  h3{font-size:1.05rem;font-weight:700;margin:1.4rem 0 .3rem}
-  h2{font-size:1.3rem;font-weight:700;margin:2.2rem 0 .6rem;color:var(--olive)}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
   p{margin:0 0 1rem}
   ul{margin:0 0 1rem;padding-left:1.3rem}
   li{margin-bottom:.4rem}
-  .card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--yema);border-radius:14px;padding:1.4rem 1.6rem;margin:0 0 1.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
   a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
   .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
   .idioma{float:right;font-size:.9rem;margin-top:.4rem}
-  nav.enlaces{margin:0 0 2rem;font-size:.95rem}
-  nav.enlaces a{margin-right:1rem}
-  .cabecera{display:flex;align-items:center;gap:1.1rem;margin:0 0 1.5rem}
-  .cabecera img{width:84px;height:84px;border-radius:19px;box-shadow:0 2px 8px rgba(58,42,28,.25)}
-  .cabecera h1{margin:0}
-  .cabecera .sub{margin:0}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
 </style>
 </head>
 <body>
-<div class="wrap">
-
-  <a class="idioma" href="index.html#english" hreflang="en" lang="en">English</a>
-  <div class="cabecera">
-    <img src="icono.png" alt="Icono de Mi Gallinero" width="84" height="84">
-    <div><h1>Mi Gallinero</h1><p class="sub">Control de gallinas y huevos desde el móvil</p></div>
+<main class="wrap">
+  <a class="idioma" href="en.html" hreflang="en" lang="en">English</a>
+  <div class="marca"><img src="icon.png" alt="Mi Gallinero" width="64" height="64"></div>
+  <h1>Mi Gallinero: control de gallinas y huevos</h1>
+  <p class="sub">La libreta del gallinero de casa en el móvil: los huevos de cada gallina, la cesta, el pienso y el agua con aviso antes de que se acaben, lo que vendes o regalas y una cámara que cuenta las aves que entran por la puerta. Sin crear cuenta.<br><small>Actualizado el <time datetime="2026-12-18">18 de diciembre de 2026</time></small></p>
+  <div class="tiendas">
+    <a href="https://apps.apple.com/app/id6823835041"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
   </div>
-  <nav class="enlaces"><a href="privacidad.html">Política de privacidad</a><a href="soporte.html">Ayuda y soporte</a></nav>
+  <p class="nota">Gratis con anuncios en el App Store, para iPhone y iPad. Mi Gallinero Pro es una suscripción de 1,99 € al mes o 14,99 € al año en España, con 7 días gratis la primera vez; en otros países, el precio local que enseña el App Store antes de pagar.</p>
+  <nav class="enlaces"><a href="#support">Ayuda y soporte</a> · <a href="#privacy">Política de privacidad</a></nav>
+  <nav class="toc" aria-label="En esta página">En esta página: <a href="#resumen">El problema</a> · <a href="#what">Qué es</a> · <a href="#screenshots">Capturas</a> · <a href="#features">Funciones</a> · <a href="#pricing">Precio</a> · <a href="#platforms">Plataformas</a> · <a href="#privacy">Privacidad</a> · <a href="#support">Soporte</a> · <a href="#no">Qué no hace</a> · <a href="#faq">FAQ</a></nav>
 
+  <h2 id="resumen">En resumen</h2>
+  <div class="card"><dl class="resumen">
+    <dt>Qué problema resuelve</dt><dd>Llevar el control de unas gallinas en casa sin libreta ni hojas de cálculo: cuántos huevos pone cada una, cuántos quedan en la cesta, cuándo se acabará el pienso del silo y el agua del bebedero, y cuánto cuesta y cuánto rinde el gallinero. Mi Gallinero lo calcula solo y avisa en el móvil antes de que falte pienso o agua.</dd>
+    <dt>Para quién</dt><dd>Para quien tiene gallinas ponedoras en casa, en el huerto o en el pueblo, de unas pocas a un corral familiar, y también patos, ocas, codornices, pavos o pintadas. Sirve tanto si los huevos son para casa como si los vendes o los regalas por docenas. No es un programa de gestión para granjas avícolas profesionales.</dd>
+    <dt>Qué la diferencia</dt><dd>Calcula los días que quedan de pienso y de agua según cuántas aves tienes y cómo viven (en libertad, semilibertad o solo dentro). Funciona sin cobertura en el corral y sin cuentas: todo se guarda en tu móvil. Con Pro, toda la familia apunta en el mismo gallinero con un código. Y trae gratis una cámara de la puerta: un móvil que no uses cuenta, con una IA dentro del propio móvil, las aves que entran y salen.</dd>
+  </dl></div>
+
+  <h2 id="what">Qué es Mi Gallinero</h2>
   <div class="card">
-    <p><strong>Mi Gallinero</strong> es la libreta del corral en el móvil: anota los huevos a pie de nido, lleva la ficha de cada gallina con su foto, controla el pienso y el agua, y funciona <strong>sin cobertura</strong>. Los datos se quedan en tu teléfono.</p>
+    <p>Mi Gallinero es una app para gallinas ponedoras para iPhone y iPad que lleva el control de gallinas y huevos de un gallinero de casa. Apuntas cada recogida en dos pasos (cuántos huevos y de qué gallinas son), y la app llena la cesta, suma los de hoy, los del año y los de siempre, y dibuja la puesta en gráficas por semana, mes y año, de todo el gallinero o de cada gallina.</p>
+    <p>Cada gallina tiene su ficha: nombre, foto, raza, anilla, color del plumaje, origen, edad exacta o aproximada, notas y su huevo (color de la cáscara, con o sin motas y talla S, M, L o XL). La cesta de la pantalla principal pinta cada huevo con el color de la gallina que lo puso. Además de gallinas puedes dar de alta patos, ocas, codornices, pavos y pintadas, cada especie con su huevo y lo que come y bebe.</p>
+    <p>El silo de pienso y el bebedero funcionan como el depósito de un coche: dices cuánto caben y cuánto hay, y la app calcula cuántos días quedan según las aves activas y su régimen (en libertad 70 g de pienso y 250 ml de agua por gallina y día; en semilibertad 100 g y 280 ml; solo dentro 120 g y 300 ml; todo ajustable). Avisa en el móvil 24 horas antes de que se acabe el pienso y 8 horas antes del agua, y otra vez al acabarse, sin despertarte de madrugada. Con el precio del kilo y del litro, enseña lo que gastas al día, al mes y al año, y por gallina.</p>
+    <p>En Repartos apuntas lo que vendes, regalas, gastas en casa o se rompe, por docenas, con el precio de la docena: la cesta se descuenta sola y ves lo cobrado en el año y lo que valen tus huevos. La cámara de la puerta, gratis, deja un iPhone o iPad en el gallinero mirando a la puerta, cuenta las aves que cruzan una línea y dice si la puerta está abierta o cerrada; desde otro móvil ves los números y el vídeo en directo. La app está en español de España y de Latinoamérica, inglés (donde se llama My Coop), portugués de Brasil, alemán, francés e italiano.</p>
   </div>
 
-  <h2>Qué hace</h2>
+  <h2 id="screenshots">Capturas</h2>
+  <div class="capturas">
+    <figure><img src="img/migallinero-es-1.webp" alt="Pantalla principal de Mi Gallinero en un iPhone: pienso «Quedan 20 días» (23 kg de 30 kg) y agua «Quedan 5 días» (18 L de 30 L), «Este mes llevas 10,62 € en pienso y agua», los botones «Añadir huevos» y «Gráfica» con candado, la cesta con 41 huevos de colores, 8 hoy, 1052 este año, y los botones Aves, Repartos y Cámara de la puerta" width="440" height="956" loading="lazy" decoding="async"><figcaption>Tu gallinero de un vistazo</figcaption></figure>
+    <figure><img src="img/migallinero-es-2.webp" alt="Gráfica de huevos de todo el gallinero en vista Mes: 184 huevos, 6,1 al día de media, barras de cada día y la lista Por gallina con Mora (26), Nieve (23), Pompón (20), Canela (19) y Chapi (19)" width="440" height="956" loading="lazy" decoding="async"><figcaption>La puesta en gráficas por semana, mes y año</figcaption></figure>
+    <figure><img src="img/migallinero-es-3.webp" alt="Hoja «¿Cuántos huevos has recogido hoy?» con el número 9, los botones menos y más, Hoy, Ayer u otra fecha, «Elegir de qué gallinas son» y «No sé de cuáles · Guardar»" width="440" height="956" loading="lazy" decoding="async"><figcaption>Apunta los huevos en segundos</figcaption></figure>
+    <figure><img src="img/migallinero-es-4.webp" alt="Ficha de la gallina Azulita: raza Araucana, anilla E-014, plumas grises, comprada, 2 años, nacida el 09/11/2024, activa, 78 huevos en total, su huevo verde azulado con el botón «Editar huevo» y una nota" width="440" height="956" loading="lazy" decoding="async"><figcaption>Una ficha para cada gallina</figcaption></figure>
+    <figure><img src="img/migallinero-es-5.webp" alt="Pantalla Silo y agua: pienso con 20 días restantes (23 kg de 30 kg), 10,55 € este mes y 63,54 € este año, 1,1 kg al día para 10 aves, «Se acaba el jueves 17» y los botones «Rellenar silo» y «Ajustar nivel»; debajo, el agua con 5 días restantes" width="440" height="956" loading="lazy" decoding="async"><figcaption>Pienso y agua, siempre a tiempo</figcaption></figure>
+    <figure><img src="img/migallinero-es-6.webp" alt="Pantalla Repartos: 41 huevos en la cesta (3 docenas y 5), 113,40 € cobrados este año, vendidos, regalados, en casa y rotos por docenas, 303,00 € de valor de los huevos del año, precio de la docena 3,60 € y un reparto de ayer: 1 docena vendida a una vecina" width="440" height="956" loading="lazy" decoding="async"><figcaption>Lo que vendes y lo que regalas</figcaption></figure>
+  </div>
+
+  <h2 id="features">Lo que consigues</h2>
   <ul>
-    <li><strong>Gallinas:</strong> ficha de cada una con foto, raza, edad, anilla y notas.</li>
-    <li><strong>Huevos:</strong> apunta lo recogido y de qué gallina es; la cesta se llena y se vacía según lo que hay.</li>
-    <li><strong>Repartos:</strong> lo que vendes, regalas o gastas en casa, por docenas y con su precio.</li>
-    <li><strong>Pienso y agua:</strong> el silo y el bebedero como el depósito de un coche, con la autonomía estimada y un aviso antes de que se acaben.</li>
-    <li><strong>Gasto:</strong> pon el precio del kilo de pienso y del litro de agua y verás lo que cuesta el gallinero al día, al mes y al año.</li>
-    <li><strong>Copia de seguridad:</strong> exporta tus datos a un archivo y guárdalo donde quieras.</li>
-    <li><strong>Mi granja (Pro):</strong> comparte el gallinero con tu familia con un código: si uno anota un huevo, a los demás se les actualiza.</li>
+    <li><strong>Tu gallinero de un vistazo:</strong> Una sola pantalla con los días que quedan de pienso y de agua, lo gastado este mes, la cesta con los huevos que hay ahora y los recogidos hoy, este año y desde que empezaste.</li>
+    <li><strong>Gráficas de puesta:</strong> Los huevos de todo el gallinero o de cada gallina por semana (7 días), mes (30 días) o año (12 meses), con el total, la media al día y la lista por gallina para ver cuál pone más. Sin Pro, cada vez que abres una gráfica ves antes un anuncio corto con recompensa; dentro cambias de gallina y de periodo sin más anuncios.</li>
+    <li><strong>Apuntar huevos en dos pasos:</strong> «Añadir huevos»: cuántos has recogido (hoy, ayer u otro día) y de qué gallinas son. Si no lo sabes, se guardan sin gallina y cuentan igual en los totales y en la cesta.</li>
+    <li><strong>Una ficha por gallina:</strong> Nombre, foto de la cámara o de la galería, raza, anilla, plumaje, origen, edad exacta o aproximada, notas y su huevo: color de cáscara, motas y talla. Censo por razas. Si eliminas un perfil, sus huevos siguen contados como huevos sin gallina.</li>
+    <li><strong>Otras aves de corral:</strong> Patos, ocas, codornices, pavos y pintadas, con su huevo típico y lo que comen y beben al lado de una gallina (un pato bebe el doble; una codorniz come la cuarta parte), para que el cálculo del pienso y del agua salga bien.</li>
+    <li><strong>Pienso y agua con aviso:</strong> Días que quedan del silo y del bebedero según las aves activas y cómo viven. Aviso en el móvil 24 h antes de que se acabe el pienso y 8 h antes del agua, y al acabarse; lo que caería entre las 22:00 y las 8:00 llega a las 21:00. Apunta cada ración por tipo de alimento y kilos: si la echas al silo, lo rellena sola.</li>
+    <li><strong>Lo que cuesta el gallinero:</strong> Con el precio del kilo de pienso y del litro de agua (0 si es de pozo o de lluvia), la previsión de gasto al día, al mes y al año, lo que llevas gastado y el coste al mes por gallina.</li>
+    <li><strong>Repartos: vendidos, regalados y de casa:</strong> Por docenas (½, 1, 1½…), con el precio de la docena y el importe de cada venta calculado solo. La cesta se descuenta sola y ves lo cobrado en el año y lo que valen tus huevos.</li>
+    <li><strong>Cámara de la puerta, gratis:</strong> Un iPhone o iPad que no uses se queda enchufado en el gallinero mirando a la puerta. Una IA dentro del propio móvil reconoce las aves y cuenta como entrada o salida cada una que cruza la línea que pintas; le enseñas la puerta abierta y cerrada y dice en qué estado está. Desde otro móvil, con el código de la cámara y sin cuenta, ves cuántas hay dentro, las entradas y salidas de hoy y el vídeo en directo (hasta 2 móviles a la vez), y en iPhone puedes activar el aviso «Todas las gallinas están dentro», que dice también si la puerta sigue abierta.</li>
+    <li><strong>Mi granja para toda la familia (Pro):</strong> Crea una granja y pasa el código a los tuyos: todos apuntan huevos, gallinas y pienso desde su móvil y lo ven al momento. En Repartos sale quién anotó cada cosa. Lo que apuntes sin red se envía al volver la conexión.</li>
+    <li><strong>Copia de seguridad, idioma y moneda:</strong> Exporta tus datos a un archivo y guárdalo donde quieras (iCloud, Drive, correo) para restaurarlos en otro móvil. Idioma y moneda del precio de la docena se eligen en Ajustes.</li>
   </ul>
 
-  <h2>Gratis y Pro</h2>
-  <p>La app es gratuita con anuncios. La compra única Pro (1,99 €, sin suscripción) quita el banner y activa «Mi granja»; el anuncio que sale al abrir la app puede seguir apareciendo de vez en cuando.</p>
+  <h2 id="pricing">Gratis y Mi Gallinero Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col"></th><th scope="col">Gratis</th><th scope="col">Mi Gallinero Pro</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Precio (España)</th><td>0 €</td><td>1,99 € al mes o 14,99 € al año; 7 días gratis la primera vez</td></tr>
+      <tr><th scope="row">Fichas de gallinas y otras aves, huevos y cesta, repartos, pienso y agua con avisos, gasto y copia de seguridad</th><td>Sí</td><td>Sí</td></tr>
+      <tr><th scope="row">Cámara de la puerta: contar aves, estado de la puerta, vídeo en directo y aviso «todas dentro»</th><td>Sí</td><td>Sí</td></tr>
+      <tr><th scope="row">Gráficas de huevos</th><td>Sí, tras un anuncio corto con recompensa cada vez que abres una</td><td>Sí, sin anuncio</td></tr>
+      <tr><th scope="row">Mi granja (el gallinero compartido con la familia)</th><td>No</td><td>Sí</td></tr>
+      <tr><th scope="row">Banner abajo</th><td>Sí</td><td>No</td></tr>
+      <tr><th scope="row">Anuncio al abrir la app</th><td>1 de cada 4 aperturas (la 4.ª, la 8.ª, la 12.ª…)</td><td>No</td></tr>
+      <tr><th scope="row">Anuncio a pantalla completa al guardar una recogida de huevos o un reparto</th><td>Sí</td><td>No</td></tr>
+      <tr><th scope="row">Anuncio en el móvil que hace de cámara de la puerta (en media pantalla, normalmente 300×250; rotulado «Publicidad»)</th><td>Sí</td><td>Sí, también con Pro</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Precios de España. En otros países, el precio local que enseñan la app y el App Store antes de pagar.</p>
+  <p>Mi Gallinero Pro es una suscripción que se renueva sola, mensual o anual. La prueba gratis de 7 días es solo para quien no la ha usado antes; el cobro llega al confirmar o, con la prueba, al acabar los 7 días. Se renueva salvo que la canceles al menos 24 horas antes de que termine el periodo, y se gestiona y cancela en los ajustes de tu cuenta de Apple. Si cambias de móvil, «Restaurar compras» en la pantalla de Pro.</p>
+  <p>Pro no quita todos los anuncios: el móvil que se queda en el gallinero haciendo de cámara de la puerta enseña siempre su anuncio en la mitad de la pantalla, también con Pro. En esa pantalla nunca sale nada a pantalla completa, para no tapar la cámara.</p>
+  <p>Antes de enseñar anuncios, la app pide tu consentimiento donde la ley lo exige (formulario de Google) y, si procede, el permiso de rastreo de Apple. Lo elegido se cambia en Ajustes → «Privacidad de los anuncios».</p>
 
-  <h2 id="english">My Coop (English)</h2>
-  <p><strong>My Coop</strong> is the backyard-chicken notebook for your phone: log eggs at the nest box, keep a profile with a photo for every hen, track feed and water with an estimate of how long they will last, a reminder before they run out and what they cost, and work <strong>without any signal</strong>. Your data stays on your phone. The free version has ads; the one-time Pro purchase (€1.99, no subscription) removes the banner and adds «My Farm» to share the coop with your family; the ad shown when you open the app may still appear from time to time.</p>
-  <nav class="enlaces"><a href="privacy.html">Privacy policy</a><a href="support.html">Help &amp; support</a></nav>
+  <h2 id="platforms">Plataformas y requisitos</h2>
+  <ul>
+    <li><strong>iPhone y iPad:</strong> iOS o iPadOS 15.0 o posterior. La cámara de la puerta necesita iOS o iPadOS 16.4 o posterior.</li>
+    <li><strong>Sin cobertura:</strong> Apuntar huevos, fichas, cesta, repartos, pienso, agua y avisos funcionan sin conexión: todo va dentro de la app. Necesitan internet Mi granja (lo apuntado sin red se envía al volver), ver la cámara de la puerta desde otro móvil, los anuncios (también el que abre las gráficas sin Pro) y la compra de Pro.</li>
+    <li><strong>Cámara de la puerta:</strong> El móvil que hace de cámara tiene que estar enchufado, con la app abierta y en pantalla, mirando a la puerta entera. El aviso «Todas las gallinas están dentro» llega solo a iPhone o iPad, también con la app cerrada.</li>
+    <li><strong>Idiomas de la app:</strong> Español (España y Latinoamérica), inglés, portugués de Brasil, alemán, francés e italiano. Por defecto sigue el idioma del móvil; se cambia en Ajustes.</li>
+    <li><strong>Android:</strong> No está en Google Play: hoy es solo para iPhone y iPad.</li>
+  </ul>
 
-  <div class="foot">Mi Gallinero / My Coop · Gabriel Micó Victoria · <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a></div>
+  <h2 id="privacy">Privacidad</h2>
+  <p>Sin registro, correo ni contraseña. Tus gallinas, huevos, repartos, pienso y ajustes se guardan solo en tu móvil. Solo si usas Mi granja (Pro), los datos del gallinero se copian en Google Firebase, en servidores de la Unión Europea, bajo un código de granja que tú compartes y que puedes borrar de la nube desde la app. Con la cámara de la puerta, el reconocimiento de aves se hace dentro del móvil; salen solo los números y el estado de la puerta (Firebase, UE) y el vídeo en directo, que va cifrado de móvil a móvil y no se graba. Los anuncios de Google AdMob piden tu consentimiento donde la ley lo exige, RevenueCat comprueba la suscripción sin ver tus datos y Google Analytics para Firebase cuenta el uso sin identificador publicitario (en el Espacio Económico Europeo, el Reino Unido y Suiza, solo si lo aceptas). Los avisos de pienso y agua los programa tu propio móvil. Esta página no usa cookies ni rastreo. Todo el detalle, en la <a href="privacidad.html">política de privacidad</a>.</p>
 
-</div>
+  <h2 id="support">Soporte</h2>
+  <p>Si no llegan los avisos de pienso y agua, mira que las notificaciones de Mi Gallinero estén permitidas en los ajustes del móvil. Si la cámara de la puerta no arranca, comprueba el permiso de Cámara en Ajustes de iOS y que el móvil tenga iOS 16.4 o posterior. Si ya pagaste Pro y no lo ves (otro móvil o la app reinstalada), pulsa «Restaurar compras» en la pantalla de Pro. Antes de cambiar de móvil, exporta una copia de seguridad en Ajustes. Cuando hay una versión nueva en el App Store, la app pide actualizarla para seguir usándola. Guía de uso y preguntas técnicas en la <a href="soporte.html">página de soporte</a>. Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">Qué no hace Mi Gallinero</h2>
+  <ul>
+    <li>No es un programa de gestión para granjas avícolas profesionales: no lleva lotes, incubación, tratamientos veterinarios ni facturas.</li>
+    <li>La cámara de la puerta no graba ni guarda vídeo y no reconoce a cada gallina: cuenta cualquier ave que cruza la línea. Si se equivoca, el número de dentro se corrige con «−» y «+».</li>
+    <li>La cámara no abre ni cierra la puerta: solo dice si está abierta o cerrada.</li>
+    <li>En el móvil que hace de cámara no cuenta en segundo plano: necesita la app abierta y en pantalla, y enchufado.</li>
+    <li>Sin Mi granja no hay copia en la nube: si borras la app sin exportar una copia de seguridad, los datos se pierden.</li>
+    <li>No tiene cuentas ni inicio de sesión: el gallinero compartido y la cámara se enlazan con un código.</li>
+    <li>Pro no quita todos los anuncios: el móvil que hace de cámara de la puerta sigue enseñando su anuncio en media pantalla.</li>
+    <li>No está en Google Play: hoy es solo para iPhone y iPad.</li>
+  </ul>
+
+  <h2 id="faq">Preguntas frecuentes</h2>
+  <details><summary>¿Qué app sirve para llevar el control de gallinas ponedoras y huevos en casa?</summary><p>Mi Gallinero, para iPhone y iPad. Apuntas en dos pasos cuántos huevos recoges y de qué gallina son, y la app lleva la cesta, los totales de hoy, del año y de siempre, y gráficas de puesta por semana, mes y año de todo el gallinero o de cada gallina. Cada gallina tiene su ficha con foto, raza, anilla, edad y el color y la talla de su huevo.</p></details>
+  <details><summary>¿Hay alguna app que avise antes de que se acabe el pienso o el agua de las gallinas?</summary><p>Sí. Mi Gallinero calcula los días que quedan del silo y del bebedero según cuántas aves tienes y cómo viven (en libertad, semilibertad o solo dentro del gallinero) y te avisa en el móvil 24 horas antes de que se acabe el pienso y 8 horas antes del agua, y otra vez al acabarse. Nunca de madrugada: lo que caería entre las 22:00 y las 8:00 llega a las 21:00.</p></details>
+  <details><summary>¿Cuánto cuesta Mi Gallinero? ¿Es gratis?</summary><p>Es gratis, con anuncios, y trae todo lo básico: fichas, huevos, cesta, repartos, pienso y agua con avisos, gasto, copia de seguridad, la cámara de la puerta y las gráficas tras un anuncio corto. Mi Gallinero Pro cuesta 1,99 € al mes o 14,99 € al año en España, con 7 días gratis la primera vez: quita los anuncios (salvo el del móvil que hace de cámara), abre las gráficas sin anuncio y activa Mi granja para compartir el gallinero.</p></details>
+  <details><summary>¿Mi Gallinero Pro quita todos los anuncios?</summary><p>Casi todos. Con Pro no salen el banner, el anuncio al abrir la app ni el de pantalla completa al guardar, y las gráficas se abren sin anuncio. El único que sigue es el del móvil que se queda en el gallinero haciendo de cámara de la puerta: ocupa la mitad de esa pantalla, rotulado «Publicidad», también con Pro.</p></details>
+  <details><summary>¿Cómo comparto el gallinero con mi familia para que todos apunten los huevos?</summary><p>Con Mi granja, de Mi Gallinero Pro: en Ajustes creas una granja y pasas el código a los demás, que lo meten en «Unirme a una granja». Todos apuntan huevos, gallinas y pienso desde su móvil y lo ven al momento, sin crear cuentas. En Repartos se ve quién anotó cada venta o regalo.</p></details>
+  <details><summary>¿Se puede contar con el móvil cuántas gallinas han entrado al gallinero?</summary><p>Sí, con la cámara de la puerta de Mi Gallinero, que es gratis. Un iPhone o iPad que no uses se queda enchufado mirando a la puerta; una IA dentro del propio móvil reconoce las aves y cuenta las que cruzan una línea al entrar y al salir, y dice si la puerta está abierta o cerrada. Desde otro móvil ves cuántas hay dentro y el vídeo en directo, y puedes recibir el aviso «Todas las gallinas están dentro». El vídeo no se graba.</p></details>
+  <details><summary>¿Funciona sin cobertura en el corral?</summary><p>Sí. Todo va dentro de la app y se guarda en el móvil, así que puedes apuntar huevos, raciones y repartos sin red. Solo necesitan conexión Mi granja (lo apuntado sin red se envía al volver), ver la cámara de la puerta desde otro móvil, los anuncios y la compra de Pro.</p></details>
+  <details><summary>¿Sirve para patos, codornices u otras aves?</summary><p>Sí. Además de gallinas puedes dar de alta patos, ocas, codornices, pavos y pintadas. Cada especie lleva su huevo típico y su consumo de pienso y agua al lado de una gallina, y si tienes otras aves la pantalla pasa a llamarse «Aves».</p></details>
+  <details><summary>¿Qué pasa con mis datos si cambio de móvil o borro la app?</summary><p>Los datos viven en el móvil. Antes de cambiar, exporta una copia de seguridad en Ajustes y guárdala donde quieras; en el móvil nuevo, impórtala. Con Mi granja (Pro), los datos también están en la nube y vuelven al unirte con el código.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    <a href="https://apps.apple.com/app/id6823835041"><img src="img/app-store-es.svg" alt="Descárgalo en el App Store" width="120" height="40"></a>
+  </div>
+  <div class="foot">Mi Gallinero 1.0.1 · Gabriel Micó Victoria · App independiente para iPhone y iPad, pensada para gallineros de casa.<br><a href="soporte.html">Ayuda y soporte</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="https://cdpoma.github.io/migallinero/en.html" hreflang="en">English</a></div>
+</main>
 </body>
 </html>

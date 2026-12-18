@@ -1186,4 +1186,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/domotic/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/domotic/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/migallinero/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/migallinero/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/migallinero/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/migallinero/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/migallinero/en.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/migallinero/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/migallinero/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/migallinero/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/migallinero/soporte.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/migallinero/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/migallinero/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/migallinero/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/migallinero/support.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/migallinero/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/migallinero/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/migallinero/soporte.html"/>
+  </url>
 </urlset>
