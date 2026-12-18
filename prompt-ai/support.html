@@ -96,18 +96,18 @@
     <li><strong>Your alias, if you set one.</strong> It's the name others see in shared projects. It's optional and stored in Firebase. If you don't set one, you appear as “Anonymous”.</li>
     <li><strong>The projects you share</strong> (free after watching a rewarded ad, or with no ad with Pro). When you share a project, its name, notes and prompts are stored in Cloud Firestore (Google), along with the alias and anonymous identifier of whoever wrote each item. That's how it syncs between its members. Only people who joined with its six-character code can read it. The rest of your projects stay on your device.</li>
     <li><strong>The notes or prompts you share by link.</strong> A read-only copy with the title and text is stored so that whoever receives the link can open it. Anyone with the link can see it.</li>
-    <li><strong>The version check.</strong> When you open the app, when you return to it and at most once a day, the app asks which is the latest published version: on iPhone, Apple (App Store, itunes.apple.com, giving the app's identifier, not yours) and our Firebase Hosting site (prompt-ai-legal.web.app, a file with the minimum version), and on Android only that site. Only the normal network request is sent (at least your IP address), with no identifier of yours and nothing from your projects. If your version is too old, the app asks you to update it from the store.</li>
-    <li><strong>What stays only on your phone.</strong> The count of app openings (to know when the app-open ad is due, 1 in every 4) is stored only in the app's storage on your device: it isn't sent to any server.</li>
+    <li><strong>The version check.</strong> When you open the app, when you return to it (if more than 30 minutes have passed since the last check) and once a day while it stays open, the app asks which is the latest published version: on iPhone, Apple (App Store, itunes.apple.com, giving the app's identifier, not yours) and our Firebase Hosting site (prompt-ai-legal.web.app, a file with the minimum version), and on Android only that site. Only the normal network request is sent (at least your IP address), with no identifier of yours and nothing from your projects. If your version is too old, the app asks you to update it from the store.</li>
+    <li><strong>What stays only on your phone.</strong> The count of app openings (each launch and each return to the app from the background, to know when the app-open ad is due, 1 in every 4) is stored only in the app's storage on your device: it isn't sent to any server.</li>
     <li><strong>Reports.</strong> When you report content, it stops showing on your device and a record of the report is kept: a copy of that content as it was, the reason, and the anonymous identifiers and aliases of who wrote it and who reported it. Nobody reviews reports one by one; the record is used to handle a complaint if one arrives.</li>
   </ul>
 
   <h2>The AI: generating prompts and organizing notes</h2>
   <p>When you write an idea and tap to generate a prompt, or save a note in the Notes tab (the AI only organizes it, without adding or changing anything), that text is sent to a server function that we run, hosted on Supabase. That function passes it to Claude, Anthropic's AI, and returns the result to you.</p>
-  <p>It goes through there, rather than straight to Anthropic, so that the AI key doesn't have to ship inside the app. <strong>We don't store your text</strong>: not on that server and not in any database. It's discarded as soon as the result is returned.</p>
+  <p>It goes through there, rather than straight to Anthropic, so that the AI key doesn't have to ship inside the app. <strong>We don't store your text</strong>: not on that server and not in any database. It's discarded as soon as the result is returned. To limit use (60 requests per hour per IP address), the function reads the IP address of each request; it keeps it only in the function's memory, not in any database.</p>
   <p>Anthropic handles that data under its commercial terms and privacy policy (<a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>), so <strong>don't write confidential information or other people's personal data there</strong>. If you don't use that feature, nothing is sent.</p>
 
   <h3>With your own AI (optional)</h3>
-  <p>In Settings → <strong>Your own AI (optional)</strong> you can add the API key from your own AI account: Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google) or, on Android only, an OpenAI-compatible service you choose (for example DeepSeek, Mistral, xAI, Groq, OpenRouter, Azure OpenAI, or Ollama and LM Studio on a computer on your own network). On iPhone only Claude, ChatGPT and Gemini are offered, and the app does not ask for local network access. It's optional; without a key everything works as described above.</p>
+  <p>In Settings → <strong>Your own AI (optional)</strong> you can add the API key from your own AI account: Claude (Anthropic), ChatGPT (OpenAI), Gemini (Google) or, on Android only, an OpenAI-compatible service you choose (for example DeepSeek, Mistral, xAI, Groq, OpenRouter, Azure OpenAI, or Ollama and LM Studio on a computer on your own network). On iPhone only Claude, ChatGPT and Gemini are offered, and the app does not ask for local network access. In the App Store in mainland China, “Your own AI” isn't offered, and a saved key is ignored (the app generates with Prompt AI's AI). It's optional; without a key everything works as described above.</p>
   <ul>
     <li><strong>What is sent, and to whom.</strong> With your key, the text of your idea or note and the app's instructions are sent <strong>directly from your phone to the provider you chose</strong>, with your key. They don't go through our Supabase server and our key isn't used. Before the first send to each provider the app shows a notice saying what is sent and to whom, and sends nothing unless you accept.</li>
     <li><strong>Your key.</strong> It's stored encrypted in your device's keychain (Keychain on iPhone; storage encrypted with the Android Keystore on Android), isn't synced to iCloud or moved to another device when restoring a backup, and is only sent to the provider you chose. We never see or receive it, and it doesn't appear in logs or statistics.</li>
@@ -117,12 +117,12 @@
   </ul>
 
   <h2>Ads</h2>
-  <p>The app shows Google AdMob ads: in the free version, a banner; from time to time one when you open the app (1 in every 4 openings, never the first one); and rewarded ads, which have to be watched to the end. One plays while the AI works, when generating or regenerating a prompt and when organizing a note (the button says so: “Includes a short ad”): the result is saved when the ad ends and, if you close it early or none is available, it waits with “Try again” or with Pro. You ask for the other three: to create a new project (every time you create one), to share a project (once per project, when you turn it into a shared one) and to join one with its code (every time you join); if you close it early or no ad is available, nothing is created, shared or joined: you can try again or get Pro. With Pro, you only see a short full-screen ad while the AI works (when generating, regenerating or organizing a note): it doesn't hold back the result, which is saved when the AI finishes, whether you watch the ad or not. Before any ad is shown:</p>
+  <p>The app shows Google AdMob ads, which AdMob serves through mediation with other advertising networks (named below): in the free version, a banner; from time to time one when you open the app or return to it after leaving it in the background (1 in every 4 openings, never the first one); and rewarded ads, which have to be watched to the end. One plays while the AI works, when generating or regenerating a prompt and when organizing a note (the button says so: “Includes a short ad”): the result is saved when the ad ends and, if you close it early or none is available, it waits with “Try again” or with Pro. You ask for the other three: to create a new project (every time you create one), to share a project (once per project, when you turn it into a shared one) and to join one with its code (every time you join); if you close it early or no ad is available, nothing is created, shared or joined: you can try again or get Pro. With Pro, you only see a short full-screen ad while the AI works (when generating, regenerating or organizing a note): it doesn't hold back the result, which is saved when the AI finishes, whether you watch the ad or not. Before any ad is shown:</p>
   <ul>
     <li>In the European Economic Area, the United Kingdom and Switzerland, Google shows you its consent form.</li>
     <li>On iPhone and iPad, Apple asks whether you allow the app to track your activity.</li>
   </ul>
-  <p>If you allow it, Google can use your device's advertising identifier to personalize and measure ads. If you don't, ads still appear, but they aren't personalized. On Android outside Europe you aren't asked: Google applies your device's ad settings. In every case AdMob receives technical data from the device, such as the IP address, model or operating system. It uses it to show the ad, limit how often it appears and prevent fraud. How Google uses it: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+  <p>If you allow it, Google can use your device's advertising identifier to personalize and measure ads. If you don't, ads still appear, but they aren't personalized. On Android outside Europe you aren't asked: Google applies your device's ad settings. In every case AdMob receives technical data from the device, such as the IP address, model or operating system. It uses it to show the ad, limit how often it appears and prevent fraud. How Google uses it: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. The advertising networks in AdMob's mediation (Unity Ads, Liftoff, Moloco, Meta Audience Network, InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange and PubMatic), whose SDKs are inside the app, can receive similar technical data and, if you allow it, the advertising identifier; each handles it under its own policy.</p>
   <p>You can change your mind at any time:</p>
   <ul>
     <li>In Europe, from the app: <strong>Settings</strong> (the gear, top right) → <strong>Ad privacy options</strong>.</li>
@@ -132,7 +132,7 @@
   <p>With the Pro subscription (also during its 7 free days), the banner, the app-open ad and all the rewarded ads (generating, creating new projects, sharing a project and joining one) go away. Only a short full-screen ad shown while the AI works when generating, regenerating or organizing a note stays, also with Pro; it doesn't hold back the result.</p>
 
   <h2>Usage statistics</h2>
-  <p>The app uses Google Analytics for Firebase only to know how many people use it and which screens are used. It records only what Firebase measures on its own: that the app opens, when a session starts and ends, which screens are viewed and how long it is active. It also receives technical data from the device (model, system version, language and approximate country) and a random installation identifier, which changes if you reinstall the app.</p>
+  <p>The app uses Google Analytics for Firebase only to know how many people use it and which screens are used. It records what Firebase measures on its own (that the app opens, when a session starts and ends, which screens are viewed and how long it is active) and a few events of its own, with no personal data or content: when you generate a prompt (with which tool and where it came from), that the Pro screen was shown and why, which ad format was shown (banner, app-open, interstitial or rewarded) and Pro purchases (product, amount and currency). It also receives technical data from the device (model, system version, language and approximate country) and a random installation identifier, which changes if you reinstall the app.</p>
   <p><strong>It doesn't use the advertising identifier</strong>, doesn't receive your name, email or any user identifier, doesn't see the content of your projects, notes or prompts, and isn't used to personalize ads. That installation identifier is also shared with RevenueCat so that purchases show up in the same statistics.</p>
   <p>In the European Economic Area, the United Kingdom and Switzerland it's only turned on if you allow it in Google's consent form, and you can change that at any time in <strong>Ad privacy options</strong> (Settings, the gear, top right). Outside that area the law doesn't require asking and it's turned on without a form. Google Analytics keeps that data for a limited time, at most 14 months. When you uninstall the app, everything stops being sent.</p>
 
@@ -144,8 +144,8 @@
 
   <h2>What the app does NOT do</h2>
   <ul>
-    <li>We don't record the content of your projects, notes or prompts, or what you type: the usage statistics only count that the app opens and which screens are used.</li>
-    <li>It has no tracking of its own: the only tracking is Google's, for ads, explained above. The usage statistics don't use the advertising identifier.</li>
+    <li>We don't record the content of your projects, notes or prompts, or what you type: the usage statistics only count that the app opens, which screens are used and those few events of its own (generating a prompt, seeing the Pro screen, seeing an ad and buying Pro), with no content.</li>
+    <li>It has no tracking of its own: the only tracking is that of the ads (Google AdMob and the advertising networks in its mediation), explained above. The usage statistics don't use the advertising identifier.</li>
     <li>We don't sell or hand over your data to anyone.</li>
     <li>It doesn't ask for access to your camera, microphone, contacts or location. If you dictate, your device's keyboard does it.</li>
   </ul>
@@ -157,7 +157,7 @@
     <li>You leave other people's projects, and what you wrote in them is deleted; they keep the rest.</li>
     <li>Your alias is deleted and your device starts over with a new identifier.</li>
   </ul>
-  <p>Anything that's only on your device isn't touched, and it disappears when you uninstall the app.</p>
+  <p>Anything that's only on your device isn't touched, and it disappears when you uninstall the app. Your projects, notes and prompts live in the app's storage, which the system may include in your backups (iCloud on iPhone, Google's automatic backup on Android) and which can come back when you reinstall or change phones. The key for “Your own AI” stays out of backups, as explained above.</p>
   <p>Until November 27, 2026 the Android free trial was tied to the phone with a record in Cloud Firestore (the encrypted digest of the phone identifier and its start date). The app no longer creates or reads it. Records made before then remain on the server, with nothing that identifies you by itself, and we don't use them for anything; if you want us to delete them, email us.</p>
   <p>Copies shared by link and reports can't be deleted from the app. Email us at the address below with the link or whatever you want removed, and we'll delete it.</p>
 
@@ -179,6 +179,7 @@
   <p>Only with the services that make the app work:</p>
   <ul>
     <li>Google: Firebase Authentication, Cloud Firestore, Firebase Analytics and Firebase Hosting (the minimum-version file), and AdMob.</li>
+    <li>Advertising networks in AdMob's mediation (Unity Ads, Liftoff, Moloco, Meta Audience Network, InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange and PubMatic): technical data from the device, to show ads.</li>
     <li>Anthropic: the AI (Claude) that generates the prompts and organizes the notes.</li>
     <li>If you add your own AI key: the provider you choose (Anthropic, OpenAI, Google or another), only with the text you send to generate or organize.</li>
     <li>Supabase: the AI's intermediate server.</li>
@@ -190,7 +191,7 @@
   <h2>Controller and support</h2>
   <p>The controller is the developer of Prompt AI listed on its App Store and Google Play pages. Questions about your data, something not working, or a feature you'd like? Email <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
 
-  <p class="foot">Last updated: December 4, 2026 · Prompt AI · <a href="soporte.html" hreflang="es" lang="es">Español</a></p>
+  <p class="foot">Last updated: December 18, 2026 · Prompt AI · <a href="soporte.html" hreflang="es" lang="es">Español</a></p>
 </div>
 </body>
 </html>
