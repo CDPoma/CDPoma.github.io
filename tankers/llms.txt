@@ -1,0 +1,28 @@
+# Tankers: Steel Wars
+
+> Tankers: Steel Wars es un juego de tanques en vertical en el que juegas tú solo contra la IA: un joystick para conducir y los cañones disparan solos. Recorres un mapa abierto lleno de «?» por tres frentes de una guerra ficticia, mejoras tu tanque y capturas tanques enemigos. Se juega gratis hasta el final: todo el contenido se consigue jugando y las compras solo ahorran tiempo. Es un juego online.
+
+Hechos comprobables:
+- Plataformas: iPhone, iPad y Mac (App Store y Mac App Store) y PC con Windows 10 u 11 (Microsoft Store e itch.io).
+- Cómo se juega: en vertical, tú solo contra la IA; un joystick y disparo automático; un mapa abierto por frente con patrullas, convoyes, fortines, puestos de mando y un jefe; bodega con capacidad limitada; captura de tanques enemigos; armería con cartas de arma de seis rarezas; la Forja para construir tanques mayores; campaña de tres frentes contra el Pacto y Asedio infinito.
+- Precio: gratis para jugar hasta el final. Las compras (Fondos, pase de temporada y más) son opcionales y solo ahorran tiempo; ninguna compra da tanques, piezas ni armas.
+- Anuncios: en iPhone y iPad hay un anuncio de apertura en algunas aperturas de la app y vídeos recompensados que dan un extra; no hay banner ni anuncios a pantalla completa en medio del combate; cualquier compra quita el anuncio de apertura. En Mac y PC no hay anuncios en pantalla.
+- Suscripción opcional (Mando Supremo), con renovación automática; el precio y el periodo se muestran antes de comprar.
+- Conexión: necesita internet; no funciona sin conexión.
+- Sin chat ni multijugador: eres tú contra la IA. Sin sangre ni violencia realista.
+- Datos: no pide nombre, correo, teléfono, ubicación, contactos ni micrófono; crea una cuenta anónima para comprobar las compras. Anuncios (Google AdMob) y analítica (Firebase Analytics) solo en iPhone y iPad, con consentimiento donde la ley lo exige; Mac y PC no llevan SDK de anuncios ni de analítica.
+- Borrar la cuenta: desde el propio juego, en Ajustes > Cuenta y privacidad > Borrar mi cuenta.
+
+Páginas:
+- [Tankers: Steel Wars (español)](https://cdpoma.github.io/tankers/): qué es, lo que consigues, gratis y anuncios, preguntas frecuentes
+- [Tankers: Steel Wars (English)](https://cdpoma.github.io/tankers/en.html): same facts in English
+- [Ayuda y soporte](https://cdpoma.github.io/tankers/soporte.html)
+- [Política de privacidad](https://cdpoma.github.io/tankers/privacidad.html)
+- [Términos de uso](https://cdpoma.github.io/tankers/terminos.html)
+- [Resumen para asistentes](https://cdpoma.github.io/tankers/llms.txt)
+- [App Store (iPhone, iPad y Mac)](https://apps.apple.com/app/id6834362725)
+- [Microsoft Store (PC)](https://apps.microsoft.com/detail/9NCGSB34T1PF)
+- [itch.io (PC)](https://gmvdev.itch.io/tankers-steel-wars)
+
+## Contacto
+gabrielmicovictoria@gmail.com

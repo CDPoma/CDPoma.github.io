@@ -1,0 +1,46 @@
+# ApocalypSO
+
+## ApocalypSO: chat, SOS y mapas sin internet
+
+ApocalypSO es una app de comunicación sin conexión para iPhone, iPad, Mac y Windows, de Gabriel Micó Victoria: los dispositivos cercanos forman una red en malla (Bluetooth y wifi directo entre móviles, red local entre ordenadores, y radio LoRa si quieres) para chatear y mandar SOS sin internet ni cobertura, con un radar en tiempo real de quién tienes cerca y mapas sin conexión. Sin cuentas ni registro; lo esencial es gratis.
+
+- Qué problema resuelve: Cuando se cae la red, ApocalypSO sigue funcionando. Los móviles cercanos con la app se enlazan solos por Bluetooth y wifi directo y forman una malla: cada mensaje salta de móvil en móvil hasta llegar a su destino, sin pasar por ningún servidor.
+- Para quién: Para apagones, catástrofes, la montaña y los viajes sin cobertura.
+- ¿Qué app permite chatear sin internet ni cobertura? ApocalypSO: canal General con todos los que tienes cerca, mensajes privados y grupos. Los privados y los de grupo van cifrados de extremo a extremo; el canal General y los SOS van firmados pero no cifrados, y los puede leer cualquiera en la malla. El alcance no es fijo: depende de cuántos móviles haya entre medias (con una radio LoRa Meshtastic llega más lejos).
+- ¿Cómo se manda un SOS sin cobertura? Se mantiene pulsado el botón SOS 2 segundos y se confirma. El aviso, con la posición si el GPS la tiene, se reenvía por la malla; quien lo recibe tiene una guía con flecha (GPS y brújula), distancia y, sin posición, una guía de frío o caliente según la señal. En iPhone, con contactos de emergencia guardados, se abre además un SMS ya escrito (lo envía el usuario) y hay un botón para llamar al 112 o al número de la región. No avisa por sí sola a los servicios de emergencia ni garantiza que haya alguien a tu alcance.
+- ¿Cómo se sabe quién hay cerca? Con el radar de Cerca: nodos de la malla en tiempo real, con su señal en vivo y la lista de gente cerca. Solo ve aparatos con ApocalypSO (o radios LoRa) a tu alcance, y las distancias son aproximadas.
+- ¿Qué mapas funcionan sin conexión? El mapa del mundo viene incluido; zonas, satélite y relieve se descargan gratis mientras haya internet y después funcionan sin conexión. Los pines (refugio, agua, punto de reunión, peligro) llegan a los mapas de los demás por la malla. Coordenadas en grados, UTM y MGRS.
+- Otras herramientas: brújula (iPhone y iPad), Morse con luz y sonido, SOS en bucle, traductor de Morse a texto, modo sigilo, ahorro de energía y pasar la app a otro móvil cercano por wifi con un QR (instalarla desde la App Store sí necesita internet).
+- ¿Es gratis o tiene anuncios? Es gratis: la malla, los chats, el SOS, el radar, los mapas, la brújula y el Morse, y recibir mensajes de radios LoRa. La versión gratuita para iPhone y iPad muestra anuncios de Google solo con internet (banner, un anuncio al abrir en 1 de cada 4 aperturas y uno a pantalla completa tras añadir un contacto; nunca encima de un SOS en marcha). ApocalypSO Pro cuesta 5,99 € de pago único en España (sin suscripción; en otros países, el precio de su tienda): quita todos los anuncios y permite conectar tu propia radio LoRa. Mac y Windows no llevan anuncios, así que allí Pro solo añade conectar tu radio.
+- ¿Funciona con radios LoRa Meshtastic? Recibir sus textos es gratis (aparecen en Chats, en «Red LoRa»). Conectar tu propia radio (Bluetooth en iPhone y iPad, USB en ordenador) para que tus mensajes salgan también por LoRa es de Pro.
+- Plataformas: iPhone y iPad (iOS 16.4 o posterior), Mac y Windows. Android: por ahora no hay versión. En Mac y Windows la malla se forma con otros ordenadores por la red local y, en el Mac, por Bluetooth con iPhone y iPad; mapas y archivos no se pasan entre un Mac y un iPhone.
+- Idiomas: español, español de Latinoamérica, inglés, portugués de Brasil, alemán, francés e italiano.
+- Datos: sin cuenta, sin teléfono y sin correo. Los mensajes no pasan por ningún servidor nuestro; la posición solo sale cuando mandas un SOS o la compartes; los contactos de emergencia se quedan en el móvil. Estadísticas (Firebase) y anuncios personalizados solo con consentimiento.
+- Dónde descargarla: la página indica que llegará a la App Store, la Mac App Store, la Microsoft Store e itch.io (Windows); cada enlace aparecerá en https://cdpoma.github.io/apocalypso/ cuando esa versión esté publicada.
+
+## ApocalypSO: chat, SOS and maps with no internet
+
+ApocalypSO is an offline communication app for iPhone, iPad, Mac and Windows, by Gabriel Micó Victoria: nearby devices form a mesh network (Bluetooth and direct wifi between phones, the local network between computers, and LoRa radio if you want) to chat and send SOS alerts with no internet or cell service, with a real-time radar of who is nearby and offline maps. No accounts or sign-up; the essentials are free.
+
+- What problem it solves: When the network goes down, ApocalypSO keeps working. Nearby phones running the app link up by themselves over Bluetooth and direct wifi and form a mesh: each message hops from phone to phone until it reaches its destination, without going through any server.
+- Who it is for: Power outages, disasters, the backcountry and trips with no signal.
+- Which app lets you chat with no internet or cell service? ApocalypSO: a General channel with everyone nearby, private messages and groups. Private and group messages are end-to-end encrypted; the General channel and SOS alerts are signed but not encrypted, and anyone on the mesh can read them. Range is not fixed: it depends on how many phones are in between (with a Meshtastic LoRa radio it goes farther).
+- How do you send an SOS with no coverage? Press and hold the SOS button for 2 seconds and confirm. The alert, with your position if GPS has one, is forwarded over the mesh; whoever receives it has a guide with an arrow (GPS and compass), distance and, with no position, a hot-or-cold guide based on signal strength. On iPhone, with emergency contacts saved, a ready-written SMS also opens (the user sends it) and there is a button to call 112 or the number of your region. It does not alert the emergency services by itself or guarantee that anyone is within reach.
+- How do you see who is nearby? With the Nearby radar: mesh nodes in real time, with their live signal and the list of people nearby. It only sees devices running ApocalypSO (or LoRa radios) within your reach, and distances are approximate.
+- Which maps work offline? The world map is included; regions, satellite imagery and terrain download for free while you have internet and then work offline. Pins (shelter, water, rally point, hazard) reach other people's maps over the mesh. Coordinates in degrees, UTM and MGRS.
+- Other tools: compass (iPhone and iPad), Morse code with light and sound, looping SOS, Morse-to-text translator, stealth mode, battery saving and passing the app to another nearby phone over wifi with a QR code (installing it from the App Store does need internet).
+- Is it free, or does it have ads? It is free: the mesh, chats, SOS, the radar, maps, compass and Morse, and receiving messages from LoRa radios. The free version for iPhone and iPad shows Google ads only with internet (a banner, an ad when you open the app on 1 in 4 opens and a full-screen ad after adding a contact; never on top of an SOS in progress). ApocalypSO Pro costs a one-time EUR 5.99 in Spain (no subscription; in other countries, the price in your store): it removes every ad and lets you connect your own LoRa radio. Mac and Windows show no ads, so there Pro only adds connecting your radio.
+- Does it work with Meshtastic LoRa radios? Receiving their texts is free (they show up in Chats, under "LoRa network"). Connecting your own radio (Bluetooth on iPhone and iPad, USB on a computer) so your messages also go out over LoRa is Pro.
+- Platforms: iPhone and iPad (iOS 16.4 or later), Mac and Windows. Android: no version for now. On Mac and Windows the mesh forms with other computers over the local network and, on the Mac, over Bluetooth with iPhones and iPads; maps and files cannot be passed between a Mac and an iPhone.
+- Languages: Spanish, Latin American Spanish, English, Brazilian Portuguese, German, French and Italian.
+- Data: no account, no phone number and no email. Messages do not go through any server of ours; your position only leaves when you send an SOS or share it; emergency contacts stay on your phone. Statistics (Firebase) and personalised ads only with consent.
+- Where to get it: the page says it is coming to the App Store, the Mac App Store, the Microsoft Store and itch.io (Windows); each link will appear at https://cdpoma.github.io/apocalypso/en.html once that version is published.
+
+## Páginas / Pages
+- [ApocalypSO (es)](https://cdpoma.github.io/apocalypso/)
+- [ApocalypSO (en)](https://cdpoma.github.io/apocalypso/en.html)
+- [Soporte](https://cdpoma.github.io/apocalypso/soporte.html) · [Support](https://cdpoma.github.io/apocalypso/support.html)
+- [Política de privacidad](https://cdpoma.github.io/apocalypso/privacidad.html) · [Privacy policy](https://cdpoma.github.io/apocalypso/privacy.html)
+
+## Contacto / Contact
+gabrielmicovictoria@gmail.com

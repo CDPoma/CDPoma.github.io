@@ -1,0 +1,40 @@
+# SimOs
+
+> SimOs: simulador de móvil, tableta y ordenador para Windows 10 y 11. Abres tu app web o híbrida y la ves en cada aparato con las medidas exactas de las tiendas; sacas las capturas y los vídeos de tu ficha y, con Pro, la compilas para el móvil sin Mac. / SimOs: phone, tablet and desktop simulator for Windows 10 and 11. Open your web or hybrid app and see it on each device at the exact app store sizes; take your listing screenshots and videos and, with Pro, build it for mobile without a Mac.
+
+## Español
+
+- Qué es: un simulador de móvil (6,9″, 1320×2868), tableta (13″, 2064×2752) y ordenador (2880×1800) para PC con Windows 10 y 11 de 64 bits, en vertical y en horizontal.
+- Para quién: quien prepara su primera app y quien publica cada semana. Vale para webs, PWA, React, Vite y apps de Capacitor, Ionic o Cordova; al guardar un archivo, la app se recarga sola.
+- Motores: el del teléfono (WebKit), que se descarga la primera vez (176 MB), o el de Chrome (Chromium). Incluye el emulador oficial de Android dentro de SimOs (hace falta el de Android Studio).
+- Gratis y sin anuncios: abrir tu app, verla en cada aparato, girarla, probarla, usar el emulador de Android y ver tu iPhone por cable.
+- SimOs Pro: Captura (PNG al tamaño exacto de la tienda), Grabar (vídeo de vista previa de 15 a 30 s, a 30 fps; 886×1920 en el teléfono), preparar el vídeo y Compilar. 7 días gratis en tu PC, una prueba por equipo.
+- Precio de Pro: suscripción dentro de la app pagada con la Microsoft Store, 1,99 € al mes o 14,99 € al año en España.
+- Tu iPhone real por cable, sin Mac: espejo con ratón (iOS 27 o posterior), registros e informes de fallos gratis; capturas y vídeo con Pro. Hace falta el controlador USB de iTunes o de la app Dispositivos Apple.
+- Compilar sin Mac (Pro): en la nube con tu propia cuenta de Codemagic (500 minutos gratis al mes), GitHub o Xcode Cloud, y subida a TestFlight con tu clave de App Store Connect; hace falta una cuenta de Apple Developer. SimOs nunca activa la facturación de ningún servicio. También compila para Android en tu PC.
+- Privacidad: tu código no sale de tu PC salvo que elijas compilar en tu cuenta de GitHub o de Codemagic; las claves se guardan en el Administrador de credenciales de Windows; estadísticas de uso sin datos personales, solo con tu permiso.
+- Idiomas de la guía integrada: es-ES, es-419, en-US, pt-BR, de-DE, fr-FR e it.
+- Qué no hace: no abre apps nativas de iPhone (Swift) en Windows; SimOs lo explica y muestra alternativas. Solo Windows 10 y 11 de 64 bits: no hay versión para Mac ni para móvil.
+- Dónde conseguirla: Microsoft Store (https://apps.microsoft.com/detail/9NX4R86BTZK4) e itch.io (https://gmvdev.itch.io/simos). En itch.io es gratis y sin anuncios, con la prueba de 7 días; Pro solo se compra en la copia de la Microsoft Store.
+
+## English
+
+- What it is: a phone (6.9″, 1320×2868), tablet (13″, 2064×2752) and desktop (2880×1800) simulator for 64-bit Windows 10 and 11 PCs, in portrait and landscape.
+- Who it is for: people preparing their first app and people who publish every week. It works with websites, PWAs, React, Vite and Capacitor, Ionic or Cordova apps; the app reloads by itself when you save a file.
+- Engines: the phone engine (WebKit), downloaded the first time (176 MB), or the Chrome engine (Chromium). It includes the official Android emulator inside SimOs (the Android Studio one is required).
+- Free and no ads: opening your app, viewing it on every device, rotating it, testing it, using the Android emulator and viewing your iPhone over USB.
+- SimOs Pro: Capture (PNG at the exact store size), Record (15 to 30 s preview video at 30 fps; 886×1920 on the phone), video preparation and Build. 7 days free on your PC, one trial per computer.
+- Pro price: an in-app subscription paid through the Microsoft Store, €1.99 a month or €14.99 a year in Spain.
+- Your real iPhone over USB, no Mac: mirror with the mouse (iOS 27 or later), logs and crash reports for free; screenshots and video with Pro. The USB driver that comes with iTunes or the Apple Devices app is required.
+- Build without a Mac (Pro): in the cloud with your own Codemagic (500 free minutes a month), GitHub or Xcode Cloud account, and upload to TestFlight with your App Store Connect key; an Apple Developer account is required. SimOs never turns on billing for any service. It also builds for Android on your PC.
+- Privacy: your code does not leave your PC unless you choose to build in your GitHub or Codemagic account; keys are stored in Windows Credential Manager; usage statistics without personal data, only with your permission.
+- Languages of the built-in guide: es-ES, es-419, en-US, pt-BR, de-DE, fr-FR and it.
+- What it does not do: it does not open native iPhone (Swift) apps on Windows; SimOs explains it and shows alternatives. 64-bit Windows 10 and 11 only: no Mac or mobile version.
+- Where to get it: Microsoft Store (https://apps.microsoft.com/detail/9NX4R86BTZK4) and itch.io (https://gmvdev.itch.io/simos). On itch.io it is free with no ads, with the 7-day trial; Pro is only sold in the Microsoft Store copy.
+
+## Enlaces / Links
+
+- [SimOs (es)](https://cdpoma.github.io/simos/)
+- [SimOs (en)](https://cdpoma.github.io/simos/en.html)
+- [Soporte](https://cdpoma.github.io/simos/soporte.html) · [Support](https://cdpoma.github.io/simos/support.html)
+- [Política de privacidad](https://cdpoma.github.io/simos/privacidad.html) · [Privacy policy](https://cdpoma.github.io/simos/privacy.html)

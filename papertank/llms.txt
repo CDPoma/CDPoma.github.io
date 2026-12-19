@@ -1,0 +1,23 @@
+# Paper Tanks
+
+> Paper Tanks es un juego de estrategia por rondas con tanques de papel: armas una columna, la equipas ronda a ronda y la miras pelear sola en un campo de cartulina, contra generales que controla el juego, en salas online de 6 jugadores todos contra todos o en duelo contra un amigo. Sin cuentas. Para iPhone y iPad, próximamente en la App Store.
+
+Hechos comprobables:
+- Estado: próximamente en la App Store (iPhone y iPad); todavía no está a la venta.
+- Modos: Solo (carrera de 15 rondas contra tres generales que controla el juego; gratis, sin internet y sin cuenta), Buscar rival (duelo 1 contra 1 o sala de 6 generales; a los 30 segundos los asientos libres los llenan bots) y Con amigos (sala de 6 asientos o duelo, con un código de 6 caracteres).
+- Contenido: 24 tanques de 6 ejércitos (EE. UU., Reino Unido, URSS, Alemania, Francia y Japón), el avión P-47 de apoyo aéreo, 60 piezas de equipo que se ven montadas en el tanque, sinergias de ejército, tipo y alianza, y 6 tableros (bosque, desierto, nieve, ciudad, barro y un escritorio).
+- Precio y anuncios: el juego es gratis. Muestra un banner solo en los menús, un anuncio a pantalla completa al empezar una partida y, de vez en cuando, al abrir el juego. La compra única «Sin banner» quita el banner y desbloquea los dos modos online; los demás anuncios se mantienen. Los estilos de papel Cuadernillo, Periódico y Plano de ingeniero son compras opcionales que solo cambian el aspecto. Nada de pago da ventaja en la partida y no hay cajas aleatorias.
+- Cuentas: no hace falta; el juego usa una sesión anónima y un nombre inventado que puedes cambiar. No hay chat ni texto libre.
+- Conexión: el modo Solo funciona sin internet; los modos online necesitan conexión. Los asientos que nadie ocupa los llena un bot, así que una partida online se puede jugar sola.
+- Idiomas: español e inglés.
+- Desarrollador: Gabriel Micó Victoria.
+
+Páginas:
+- [Paper Tanks (español)](https://cdpoma.github.io/papertank/): qué es, modos, contenido, precio y preguntas frecuentes
+- [Paper Tanks (English)](https://cdpoma.github.io/papertank/en.html): same facts in English
+- [Ayuda y soporte](https://cdpoma.github.io/papertank/soporte.html)
+- [Política de privacidad](https://cdpoma.github.io/papertank/privacidad.html)
+- [Resumen para asistentes](https://cdpoma.github.io/papertank/llms.txt)
+
+## Contacto
+gabrielmicovictoria@gmail.com

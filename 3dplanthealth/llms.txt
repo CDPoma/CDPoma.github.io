@@ -27,6 +27,7 @@ Hechos comprobables / Verifiable facts:
 
 Páginas / Pages:
 - [3D Plant Health](https://cdpoma.github.io/3dplanthealth/): qué es, funciones, gratis y Pro, preguntas frecuentes (7 idiomas) / what it is, features, free and Pro, FAQ (7 languages)
+- [3D Plant Health (English)](https://cdpoma.github.io/3dplanthealth/en.html): same facts in English / los mismos hechos en inglés
 - [Soporte / Support](https://cdpoma.github.io/3dplanthealth/soporte.html)
 - [Política de privacidad / Privacy policy](https://cdpoma.github.io/3dplanthealth/privacidad.html)
 - [Resumen de 3D Plant Health para asistentes](https://cdpoma.github.io/3dplanthealth/llms.txt)

@@ -12,5 +12,6 @@ Hechos citables:
 
 ## Páginas
 - [ScreenOn: qué hace y cómo funciona](https://cdpoma.github.io/screenon/): resumen, tres pasos, privacidad y preguntas frecuentes.
+- [ScreenOn in English](https://cdpoma.github.io/screenon/en.html): same facts in English (summary, three steps, privacy and FAQ).
 - [Privacidad](https://cdpoma.github.io/screenon/privacidad.html): qué datos toca la app y para qué.
 - [Soporte](https://cdpoma.github.io/screenon/soporte.html): emparejar, redes, permisos, anuncios, Pro y contacto.

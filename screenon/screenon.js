@@ -192,7 +192,9 @@
     montarDescargas();
     montarNombreDelQr();
     var elegido = guardado();
-    ponerIdioma(esValido(elegido) ? elegido : deNavegador(), false);
+    // Una página con idioma propio (en.html) arranca en él y no en el del navegador; el selector sigue mandando.
+    var propio = document.documentElement.getAttribute("data-idioma-inicial");
+    ponerIdioma(esValido(elegido) ? elegido : (esValido(propio) ? propio : deNavegador()), false);
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", arrancar);

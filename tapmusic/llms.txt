@@ -23,12 +23,13 @@ Hechos comprobables:
 - Privacidad: TapMusic graba con el micrófono solo cuando tú pulsas grabar, y lo grabado se queda en tu aparato: no se envía a ningún servidor. Las canciones se guardan en el aparato y en tu iCloud; los sonidos grabados van en la copia de seguridad del aparato y en la copia completa que tú exportes. Sin cuentas ni registro.
 - Qué no hace: No trae muestras grabadas de fábrica: los pads empiezan vacíos y usan lo que tú grabes; el sintetizador crea sus sonidos por síntesis. No envía ni recibe MIDI en directo por cable o Bluetooth: exporta archivos MIDI. No graba el audio de otras apps. No está en Android, Mac ni Windows.
 
-Páginas:
-- [TapMusic](https://cdpoma.github.io/tapmusic/): qué es, funciones, precio, plataformas y preguntas frecuentes
+Páginas / Pages:
+- [TapMusic (es)](https://cdpoma.github.io/tapmusic/): qué es, funciones, precio, plataformas y preguntas frecuentes
+- [TapMusic (en)](https://cdpoma.github.io/tapmusic/en.html): what it is, features, price, platforms and FAQ (same facts; the app itself is in Spanish)
 - [Soporte](https://cdpoma.github.io/tapmusic/soporte.html)
 - [Política de privacidad](https://cdpoma.github.io/tapmusic/privacidad.html)
 - [Resumen de TapMusic para asistentes](https://cdpoma.github.io/tapmusic/llms.txt)
 - [App Store (iPhone y iPad)](https://apps.apple.com/app/id6823804313)
 
-## Contacto
+## Contacto / Contact
 gabrielmicovictoria@gmail.com
