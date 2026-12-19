@@ -43,29 +43,40 @@
   <p class="sub">Soporte y privacidad</p>
 
   <div class="card">
-    <p><strong>Resumen rápido:</strong> no se recoge ningún dato personal. La app habla directamente con el ordenador de tu coche por Bluetooth y te enseña lo que él dice. No hay cuenta, ni registro, ni servidor donde acabe nada tuyo.</p>
+    <p><strong>Resumen rápido:</strong> la app no recoge datos personales ni tiene cuentas; solo los servicios de anuncios (versión gratuita) y de suscripción (Pro) tratan datos técnicos, según se explica abajo. La app habla directamente con el ordenador de tu coche, a través del adaptador, por Bluetooth, Wi-Fi o cable USB, y te enseña lo que él dice. No hay cuenta, ni registro, ni servidor nuestro donde acabe nada tuyo.</p>
   </div>
 
   <h2>Qué hace la app</h2>
-  <p>DataScanner OBD se conecta por Bluetooth a un adaptador OBD2 (ELM327 y compatibles) enchufado al conector de diagnóstico de tu coche, y lee los códigos de avería que tiene guardados la centralita: qué significa cada uno, en qué sistema está y si está activo o pendiente. También muestra en vivo los datos del motor —revoluciones, temperatura, carga, sondas— y permite borrar los códigos y apagar el testigo de avería una vez arreglado el problema.</p>
+  <p>DataScanner OBD se conecta a un adaptador OBD2 (ELM327 y compatibles) enchufado al conector de diagnóstico de tu coche, y lee los códigos de avería que tiene guardados la centralita: qué significa cada uno, en qué sistema está y si está activo o pendiente. También muestra en vivo los datos del motor —revoluciones, temperatura, carga, sondas— y, con la suscripción Pro, permite borrar los códigos y apagar el testigo de avería una vez arreglado el problema (los códigos permanentes no los borra ninguna herramienta, y la app te dice de cada código si se puede borrar antes de que pagues). El resto de funciones de Pro se explica en «Suscripción y compras».</p>
+  <p>La conexión con el adaptador puede ser por Bluetooth LE (iPhone y Android), Bluetooth clásico (solo Android), Wi-Fi (iPhone y Android) o cable USB (solo Android). Los adaptadores Wi-Fi crean su propia red local y la app les habla por ella; los datos del coche solo viajan entre el móvil y el adaptador, no salen a internet.</p>
 
   <h2>Qué datos se guardan y dónde</h2>
-  <p>No se pide ni se guarda nombre, correo, contraseña, matrícula ni número de bastidor. La app no tiene cuentas.</p>
-  <p>Los códigos leídos y las lecturas del motor se muestran en pantalla y, si guardas un informe, se almacenan <strong>solo en tu propio dispositivo</strong>. No se suben a ningún servidor, ni nuestro ni de terceros. Si desinstalas la app, desaparecen; no tenemos copia.</p>
+  <p>No se pide ni se guarda nombre, correo, contraseña ni matrícula. La app no tiene cuentas. Sí se guarda, solo en tu dispositivo, el vehículo que das de alta: marca, modelo, año, combustible, cilindrada, el kilometraje que apuntes y el número de bastidor (VIN) que la propia centralita le dice a la app; también se recuerda el identificador del adaptador OBD con el que conectaste cada coche.</p>
+  <p>Los códigos leídos y las lecturas del motor se muestran en pantalla y, además, la app guarda sola, sin que tengas que pedirlo, en una base de datos <strong>solo en tu propio dispositivo</strong>: el historial de averías de cada escaneo (código, descripción, gravedad, fecha y cuándo se borraron), los trayectos mientras estás conectado (distancia, velocidades, revoluciones máximas, consumo y muestras del motor cada pocos segundos), los repostajes que apuntas, las pruebas de aceleración y lo que la app aprende del motor de cada coche. Borrar un coche del garaje borra todo su historial, y en Ajustes hay un botón «Borrar todos mis datos». No se suben a ningún servidor, ni nuestro ni de terceros. Si desinstalas la app, desaparecen; no tenemos copia.</p>
+  <p>Si exportas un informe en PDF o CSV (función Pro), se escribe en la carpeta Documentos de la app y lo compartes tú con el menú del sistema; no se envía a ningún servidor nuestro. En Android esa carpeta es la de Documentos del dispositivo, así que el archivo exportado puede seguir ahí aunque desinstales la app.</p>
   <p>La app no accede a la ubicación del vehículo ni la registra.</p>
 
   <h2>Servicios de terceros</h2>
   <table>
     <thead><tr><th>Servicio</th><th>Para qué</th></tr></thead>
     <tbody>
-      <tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a></td><td>Muestra un banner de publicidad en la versión gratuita. Puede usar el identificador publicitario del dispositivo, sujeto a los ajustes de seguimiento de tu sistema operativo. No recibe ningún dato de tu vehículo.</td></tr>
-      <tr><td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> + Apple / Google</td><td>Gestiona la compra opcional que quita los anuncios. Solo procesa el estado de la compra.</td></tr>
+      <tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a></td><td>Muestra publicidad en la versión gratuita, en tres formatos: un banner fijo en la parte inferior; un anuncio a pantalla completa al escanear averías (cada vez que se escanea, no en el cuadro de mandos ni al volver a escanear tras borrar); y un anuncio de apertura en 1 de cada 4 aperturas de la app (arranque o vuelta tras 30 minutos o más fuera), nunca el día de la instalación y nunca con el adaptador OBD conectado, conectando o leyendo. Pro los quita todos. Antes de pedir anuncios, Google muestra su formulario de consentimiento (UMP) donde la ley lo exige (EEE, Reino Unido, Suiza) y, en iPhone, aparece después el aviso de seguimiento de Apple (ATT) para el identificador publicitario del dispositivo; si no lo permites sigues viendo anuncios, pero sin personalizar, y sin consentimiento válido de Google no se pide ningún anuncio. No recibe ningún dato de tu vehículo.</td></tr>
+      <tr><td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> + Apple / Google</td><td>Gestiona la suscripción opcional Pro (mensual o anual), que da las funciones Pro y quita los anuncios (banner, anuncio al escanear y anuncio de apertura). Solo procesa el estado de la suscripción, con un identificador anónimo (la app no tiene cuentas).</td></tr>
+      <tr><td>Apple (App Store)</td><td>En iPhone, al abrir la app y al volver a ella, consulta de forma anónima (solo el identificador de la app y el país) qué versión hay a la venta, para pedirte actualizar si la tuya es antigua. Apple recibe la dirección IP de la conexión, como en cualquier petición web; no se envía ningún dato tuyo ni del vehículo.</td></tr>
     </tbody>
   </table>
+
+  <h2>Suscripción y compras</h2>
+  <p>Pro es una suscripción de renovación automática: 1,99 €/mes o 14,99 €/año (en tu tienda el precio aparece en tu moneda). Se cobra en tu cuenta de Apple o de Google al confirmar y se renueva al mismo precio salvo que la canceles al menos 24 horas antes de que termine el periodo. Puedes gestionarla o cancelarla cuando quieras en los ajustes de tu cuenta de la tienda. En la pantalla de Pro hay un botón «Restaurar compras». El reembolso se pide en reportaproblem.apple.com (iPhone) o en el historial de pedidos de Google Play (Android). Quien tuvo el pago único antiguo conserva Pro sin pagar más.</p>
+  <p>Pro no es solo quitar anuncios: también incluye borrar códigos, datos congelados, cuadro de mandos personalizable, códigos de fabricante, kilometraje de la centralita, histórico de consumo y costes, pruebas de aceleración (0-100 km/h y 1/4 de milla), exportar informes PDF/CSV y varios vehículos. Escanear averías, saber si cada código se puede borrar, el cuadro de mandos con 4 medidores, el consumo instantáneo, un vehículo y los repostajes son gratis.</p>
 
   <h2>Permisos</h2>
   <ul>
     <li><code>Bluetooth</code> — para buscar y conectar con el adaptador OBD2.</li>
+    <li><code>Red local</code> (iPhone) — para hablar con los adaptadores OBD2 Wi-Fi, que crean su propia red; no sale ningún dato de tu red.</li>
+    <li><code>Internet y estado de la red o de la Wi-Fi</code> (Android) — internet solo se usa para los anuncios de la versión gratuita y la tienda de compras; el estado de la Wi-Fi, para hablar con el adaptador Wi-Fi.</li>
+    <li><code>USB</code> (Android, opcional) — para adaptadores por cable; el permiso de acceso lo concede el sistema aparato por aparato.</li>
+    <li><code>Seguimiento</code> (iPhone) — el aviso de Apple (ATT) de los anuncios de la versión gratuita; si lo rechazas, la app funciona igual y los anuncios no se personalizan.</li>
     <li><code>Ubicación</code> (solo Android anterior a la versión 12) — exigido por el propio sistema operativo para poder buscar dispositivos Bluetooth en esas versiones. La app no lee ni usa tu ubicación para nada.</li>
   </ul>
   <p>No se pide permiso de cámara, micrófono, contactos ni fotos.</p>
@@ -79,7 +90,7 @@
   <h2>Contacto y soporte</h2>
   <p>¿Dudas, fallos o sugerencias? Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
 
-  <div class="foot">DataScanner OBD v1.0 · Vigente desde 2026-09-09 · Gabriel Micó Victoria</div>
+  <div class="foot">DataScanner OBD v1.0 · Vigente desde 18 de diciembre de 2026 · Gabriel Micó Victoria</div>
 </div>
 </body>
 </html>
