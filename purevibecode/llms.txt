@@ -1,0 +1,36 @@
+# PureVibeCode
+
+> Empareja tu iPhone o tu iPad con un QR y tu IA trabaja en tu ordenador, con tus proyectos, tu chat y tus permisos. Gratis; Pro quita los anuncios.
+
+PureVibeCode es un editor de código con IA y control remoto. Desde el iPhone o el iPad controlas el ordenador (Mac o PC con Windows) con la IA que elijas, y decides cuánto puede hacer sin preguntarte.
+
+## Qué hace
+- Chat con tu IA dentro del proyecto: la IA lee y cambia los archivos, y ves qué ha cambiado.
+- Emparejamiento por QR: el iPhone o el iPad controlan el ordenador.
+- Editor, explorador de archivos y vista previa que se actualiza.
+- Terminal por proyecto y plan de trabajo (Pro).
+- Guías del método para llevar la app de la idea a la tienda.
+- Compilar para iPhone y iPad y subir a TestFlight (Pro).
+- Tu propia IA: tu cuenta o tu clave de API. Ni el iPhone ni el iPad guardan claves.
+- Modos de permiso para decidir cuánto puede hacer la IA sin preguntarte.
+
+## Plataformas y requisitos
+- Mando: iPhone y iPad (App Store).
+- Ordenador: macOS 12 o posterior, o PC de 64 bits con Windows 10 o posterior (Microsoft Store y itch.io).
+- Necesitas una cuenta o una clave de API de la IA que vayas a usar.
+
+## Precio
+- Gratis, con anuncios en iPhone y iPad.
+- Pro mensual: 1,99 € en España. Quita todos los anuncios y el límite de tiempo.
+
+## Enlaces
+- Inicio: https://cdpoma.github.io/purevibecode/
+- English: https://cdpoma.github.io/purevibecode/en.html
+- Soporte: https://cdpoma.github.io/purevibecode/soporte.html
+- Privacidad: https://cdpoma.github.io/purevibecode/privacidad.html
+- App Store: https://apps.apple.com/app/id6835378554
+- Microsoft Store: https://apps.microsoft.com/detail/9N4SFHSFL3LD
+- itch.io: https://gmvdev.itch.io/purevibecode
+
+## Contacto
+gabrielmicovictoria@gmail.com (Gabriel Micó Victoria)
