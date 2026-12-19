@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidad de HottCoffe: noticias financieras, cuenta, análisis con IA, anuncios y Pro</title>
+<meta name="description" content="Qué datos usa HottCoffe: cuenta con correo, tu perfil de inversor sin cantidades, análisis con IA de Claude, anuncios de AdMob, estadísticas, suscripción Pro y cómo borrar tu cuenta.">
+<link rel="canonical" href="https://cdpoma.github.io/hottcoffe/privacidad.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/hottcoffe/privacidad.html">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/hottcoffe/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/hottcoffe/privacidad.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0E0E10">
+<style>
+  :root{
+    --bg:#0E0E10; --surface:#17161A; --ink:#F2EFEA; --ink-light:#A9A196;
+    --accent:#D19A66; --claro:#E8B87F; --line:#2E2A27; --card:#16151A;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:680px;margin:0 auto;padding:3rem 1.5rem 5rem}
+  h1{font-size:2.4rem;font-weight:800;margin:0 0 .25rem;text-wrap:balance;letter-spacing:-0.01em}
+  .sub{color:var(--ink-light);margin:0 0 2.5rem;font-size:1.05rem}
+  h3{font-size:1.05rem;font-weight:700;margin:1.4rem 0 .3rem}
+  h2{font-size:1.3rem;font-weight:700;margin:2.2rem 0 .6rem;color:var(--claro)}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:1.4rem 1.6rem;margin:0 0 1.4rem}
+  .aviso{background:#241B13;border:2px solid var(--accent);border-radius:14px;padding:1.2rem 1.4rem;margin:0 0 1.6rem}
+  .aviso strong{color:var(--claro)}
+  a{color:var(--accent)}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 2rem;font-size:.95rem}
+  nav.enlaces a{margin-right:1rem}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  tbody th{font-weight:700}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <a class="idioma" href="privacy.html" hreflang="en" lang="en">English</a>
+  <h1>HottCoffe</h1>
+  <p class="sub">Política de privacidad</p>
+  <nav class="enlaces"><a href="soporte.html">Ayuda y soporte</a></nav>
+
+  <div class="card">
+    <p><strong>Resumen:</strong> HottCoffe muestra noticias financieras con una tacita de café del color de su importancia (roja, naranja o verde) y, si lo pides, un análisis hecho con inteligencia artificial. Las noticias se leen sin cuenta. Para pedir análisis necesitas una <strong>cuenta con correo y contraseña</strong>. Guardamos tu correo, tu perfil (si inviertes en cripto, en acciones o todavía no, y los temas que quieres seguir) y tus análisis; <strong>nunca te pedimos cantidades, importes ni datos de tus cuentas o inversiones</strong>. Para el análisis, nuestro servidor envía a Claude, de Anthropic, titulares y resúmenes de noticias públicas y una frase sobre tu perfil, sin tu nombre, tu correo ni tu identificador. La versión gratuita muestra anuncios de Google AdMob (un banner y un vídeo con recompensa antes de tu análisis diario). HottCoffe Pro es una suscripción con renovación automática gestionada por Apple, con RevenueCat para comprobarla. Las estadísticas de uso son anónimas y solo con tu consentimiento. Puedes borrar tu cuenta y todos tus datos desde la app. <strong>HottCoffe no es asesoramiento financiero.</strong></p>
+  </div>
+
+  <div class="aviso">
+    <p><strong>No es asesoramiento financiero:</strong> los análisis los genera una IA a partir de noticias públicas y no constituyen asesoramiento ni recomendación de inversión. La información puede contener errores o retrasos. Decide siempre con tu propio criterio.</p>
+  </div>
+
+  <h2>Quién es el responsable</h2>
+  <p>Gabriel Micó Victoria, desarrollador de HottCoffe. Para cualquier duda sobre tus datos, o para ejercer tus derechos, escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2>Tu cuenta</h2>
+  <p>Las noticias se pueden leer sin cuenta. Para pedir análisis, ver tu perfil o suscribirte a Pro necesitas una cuenta con tu <strong>correo electrónico y una contraseña</strong> (de al menos 8 caracteres). La cuenta se gestiona con Supabase Auth: tu contraseña se guarda protegida por Supabase y no la vemos nosotros. Puede que debas confirmar tu correo con un enlace que te enviamos, y si olvidas la contraseña te mandamos un correo para restablecerla. La sesión se guarda en el almacenamiento de la propia app, en tu aparato, para que no tengas que entrar cada vez.</p>
+  <p>Tu cuenta y tus datos se guardan en Supabase, en un servidor de la Unión Europea (Fráncfort, Alemania). La cuenta de acceso (correo y contraseña) se gestiona en un servicio de cuentas que comparten varias apps del mismo desarrollador: si usas el mismo correo en otra de ellas, es la misma cuenta de acceso, y por eso borrar tu cuenta desde HottCoffe elimina también ese acceso. Los datos propios de cada app (como tu perfil y tus análisis de HottCoffe) están separados.</p>
+
+  <h2>Qué datos guardamos</h2>
+  <ul>
+    <li><strong>Tu correo electrónico</strong> y tu contraseña (protegida), para identificarte.</li>
+    <li><strong>Tu perfil:</strong> si inviertes en criptomonedas, en acciones, en ambas o todavía no, y hasta 8 temas que quieres seguir (por ejemplo bolsa española, divisas o tipos de interés). Lo usamos solo para adaptar tus análisis. <strong>No guardamos cantidades, importes, carteras, bróker ni ningún dato financiero real tuyo.</strong></li>
+    <li><strong>Tus análisis:</strong> el texto de cada análisis que generas, qué noticias se usaron, un resumen de tu perfil en ese momento y la fecha. Solo tú los ves en la app.</li>
+    <li><strong>Datos del plan:</strong> si tu cuenta tiene Pro, hasta cuándo y si la compra fue real o de pruebas, que nos manda RevenueCat.</li>
+    <li><strong>Vales de anuncio:</strong> para dar el análisis gratuito tras ver el anuncio guardamos un código aleatorio de un solo uso ligado a tu cuenta, con la hora en que se creó, se vio el anuncio y se usó.</li>
+    <li><strong>Contadores:</strong> cuántos análisis has hecho hoy, que sale de tus propios análisis, para aplicar el límite diario. Para frenar abusos, el servidor puede ver tu dirección IP al conectarte, como cualquier servidor web.</li>
+  </ul>
+  <p>Las respuestas de la presentación inicial (dónde inviertes y qué temas te interesan) se guardan primero en tu aparato y, cuando tienes cuenta, se copian a tu perfil. Si pulsas «Saltar», no se guarda ninguna respuesta. Puedes cambiarlas cuando quieras en la pestaña Perfil.</p>
+
+  <h2>Análisis con inteligencia artificial</h2>
+  <p>Cuando pides un análisis, la app lo solicita a nuestro servidor con tu sesión. El servidor elige las noticias públicas de las últimas 48 horas (hasta 25, las más importantes primero) y las envía al servicio de inteligencia artificial de Anthropic (Claude), junto con una frase sobre tu perfil (por ejemplo, «invierte en criptomonedas») y los temas que has elegido. Claude devuelve un resumen que guardamos en tu cuenta y te enseñamos, con el aviso legal al final.</p>
+  <ul>
+    <li><strong>A Anthropic no le enviamos tu correo, tu nombre, tu identificador de cuenta ni tu dirección IP</strong> (la IP de la petición es la de nuestro servidor).</li>
+    <li>Lo que sí llega a Anthropic son los titulares y resúmenes de las noticias (que son públicas), tu situación como inversor en términos generales (cripto, acciones o ninguna) y tus temas de interés.</li>
+    <li>El análisis <strong>nunca recomienda comprar ni vender</strong> y no da precios objetivo. Puede contener errores o retrasos. No es asesoramiento financiero.</li>
+    <li>La importancia de cada noticia (la tacita roja, naranja o verde) es una estimación automática por palabras clave, no una garantía.</li>
+  </ul>
+
+  <h2>Las noticias</h2>
+  <p>Un proceso automático de nuestro servidor lee cada 15 minutos los canales RSS públicos de medios económicos y de criptomonedas (respetando su archivo robots.txt) y guarda el titular, el resumen, el enlace y la fecha. Son datos públicos, no personales, y los lee cualquiera sin cuenta. Al abrir una noticia, la app abre el medio original en un navegador dentro de la app: esa web aplica su propia política de privacidad.</p>
+
+  <h2>Anuncios</h2>
+  <p>La versión gratuita muestra anuncios de <strong>Google AdMob</strong>: un <strong>banner</strong> abajo, sobre la barra de pestañas, y un <strong>anuncio en vídeo con recompensa</strong> antes de tu análisis gratuito del día (el botón dice «Analizar y ver anuncio»). Para comprobar que has visto el anuncio, la app le pasa a AdMob un identificador aleatorio de tu cuenta y el código de un solo uso del vale, y AdMob avisa a nuestro servidor. Con Pro no hay banner ni vídeos.</p>
+  <p>En el Espacio Económico Europeo, el Reino Unido y Suiza, Google te pide tu consentimiento con su formulario (UMP) antes de mostrar anuncios. Después, iOS te pregunta si permites que la app te siga para mostrarte anuncios más relevantes (App Tracking Transparency, ATT). <strong>El identificador de publicidad solo se usa si lo permites</strong>; si no, sigues viendo anuncios, pero no personalizados. Puedes cambiar tu respuesta cuando quieras en los ajustes del iPhone (Privacidad y seguridad › Rastreo) y, donde Google lo exige, con el botón «Privacidad de los anuncios» de la app. AdMob puede recibir datos de tu aparato y de los anuncios según la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad de Google</a>.</p>
+
+  <h2>Estadísticas de uso</h2>
+  <p>Usamos <strong>Firebase Analytics</strong> (Google) de forma anónima, <strong>sin el identificador de publicidad</strong>, para saber qué funciones se usan y mejorar la app: eventos como pedir un análisis, ver un anuncio, suscribirse a Pro o un error. Nunca enviamos tu correo, tus respuestas del perfil ni el texto de tus análisis. Solo se activan si el formulario de consentimiento de Google lo permite (en el Espacio Económico Europeo, el Reino Unido y Suiza, solo si lo aceptas), y no se usan para publicidad. Firebase identifica la instalación con un identificador propio, no personal.</p>
+
+  <h2>HottCoffe Pro: la suscripción</h2>
+  <p><strong>HottCoffe Pro</strong> es una suscripción con <strong>renovación automática</strong>, mensual o anual, que se compra y se cobra a través de tu cuenta de Apple. Apple gestiona el pago y nosotros no vemos tus datos de pago. Usamos <strong>RevenueCat</strong> para comprobar tu compra: recibe el identificador aleatorio de tu cuenta de HottCoffe y los datos de tu compra, no tu correo ni tu nombre. RevenueCat avisa a nuestro servidor para marcar tu cuenta como Pro o no. El precio y el periodo se muestran siempre en la pantalla de compra, antes de pagar. Se renueva sola salvo que la canceles al menos 24 horas antes del final del periodo, en Ajustes del iPhone › tu nombre › Suscripciones; ahí mismo puedes gestionarla. Los <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">términos de uso</a> son el contrato estándar de Apple. Puedes recuperar tus compras con «Restaurar compras» en la pantalla de HottCoffe Pro.</p>
+
+  <h2>Qué se guarda en tu dispositivo</h2>
+  <p>La sesión de tu cuenta, si ya aceptaste el aviso inicial, tus respuestas de la presentación inicial y si tu cuenta es Pro (la última respuesta de RevenueCat, para no quitarte Pro por un fallo de conexión) se guardan en el almacenamiento de la propia app, para que vuelva como la dejaste.</p>
+
+  <h2>Con quién se comparten los datos</h2>
+  <p>Solo con los servicios que hacen funcionar la app; no vendemos tus datos ni los usamos para otra cosa:</p>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col">Servicio</th><th scope="col">Para qué</th><th scope="col">Qué recibe</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Supabase (UE, Fráncfort)</th><td>Tu cuenta, tu perfil, tus análisis, los vales de anuncio y las noticias</td><td>Todo lo que guardas en la app, con reglas de acceso que solo dejan a cada persona ver lo suyo</td></tr>
+      <tr><th scope="row">Anthropic (Claude)</th><td>Generar el análisis</td><td>Titulares y resúmenes de noticias públicas, tu perfil en términos generales y tus temas; nunca tu correo, tu nombre ni tu identificador</td></tr>
+      <tr><th scope="row">Google AdMob (y el formulario de consentimiento UMP)</th><td>Anuncios en la versión gratuita</td><td>Datos de tu aparato y de los anuncios según su política; si permites el seguimiento, también el identificador de publicidad; y, en el vídeo con recompensa, un identificador aleatorio de tu cuenta y el código del vale</td></tr>
+      <tr><th scope="row">Google Firebase Analytics</th><td>Estadísticas de uso anónimas</td><td>Eventos sin datos personales y sin identificador de publicidad</td></tr>
+      <tr><th scope="row">Apple</th><td>Compras (App Store) y descarga de la app</td><td>Lo que Apple recibe de cualquier app que vende suscripciones</td></tr>
+      <tr><th scope="row">RevenueCat</th><td>Comprobar tu compra de Pro</td><td>El identificador aleatorio de tu cuenta y los datos de tus compras; no tu correo ni tu nombre</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Borrar tu cuenta y tus datos</h2>
+  <p>Puedes borrar tu cuenta cuando quieras desde la propia app: <strong>Perfil › «Borrar mi cuenta»</strong> (al final de la pantalla) y confirmas con «Borrar para siempre». No se puede deshacer. Se borran:</p>
+  <ul>
+    <li>tu cuenta de acceso (correo y contraseña);</li>
+    <li>tu perfil, con tus preferencias y tus temas de interés;</li>
+    <li>todos tus análisis;</li>
+    <li>tus vales de anuncio.</li>
+  </ul>
+  <p><strong>Borrar la cuenta no cancela la suscripción Pro:</strong> el cobro lo gestiona Apple, así que cancélala antes en Ajustes del iPhone › tu nombre › Suscripciones. RevenueCat y Apple conservan sus propios registros de la compra según sus políticas. Si no puedes entrar en la app, escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a> y borramos tu cuenta.</p>
+
+  <h2>Base legal, conservación y transferencias</h2>
+  <p>Tratamos tus datos para prestarte el servicio que pides (la cuenta, los análisis, el límite diario y la suscripción Pro), con tu consentimiento (los anuncios personalizados, el seguimiento y las estadísticas, que puedes retirar cuando quieras desde los ajustes del aparato o el formulario de Google) y por nuestro interés legítimo en la seguridad y en evitar abusos (el límite diario y la verificación de los anuncios). Conservamos tu cuenta, tu perfil y tus análisis mientras tengas la cuenta; al borrarla, se borran. Algunos servicios de la tabla (Anthropic, Google, Apple, RevenueCat) están en Estados Unidos o fuera del Espacio Económico Europeo; cada uno aplica las garantías que indica en su política de privacidad. Políticas: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a>, <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic</a>, <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a> (AdMob y Firebase), <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple</a> y <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Puedes pedir acceso, rectificación, supresión, oposición, limitación o portabilidad de tus datos escribiendo a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>, aunque casi todo lo puedes hacer tú desde la app (cambiar tu perfil, borrar tu cuenta). Si crees que tus datos no se han tratado bien, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>) o ante la autoridad de control de tu país.</p>
+
+  <h2>Menores</h2>
+  <p>HottCoffe habla de mercados e inversión y no está dirigida a menores de 16 años: no recogemos a sabiendas datos de menores de esa edad. Si crees que un menor tiene una cuenta y quieres que la borremos, escríbenos a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2>Cambios en esta política</h2>
+  <p>Si cambia algo importante (por ejemplo, un servicio nuevo que reciba datos), actualizaremos esta página y la fecha que figura abajo. Última actualización: <time datetime="2026-12-19">19 de diciembre de 2026</time>.</p>
+
+  <div class="aviso">
+    <p><strong>Aviso:</strong> HottCoffe es informativa. Los análisis los genera una IA a partir de noticias públicas, pueden contener errores o retrasos y no constituyen asesoramiento ni recomendación de inversión. Invertir conlleva riesgo de pérdida.</p>
+  </div>
+  <div class="foot">HottCoffe · Gabriel Micó Victoria · Actualizado el 19 de diciembre de 2026</div>
+</div>
+</body>
+</html>
