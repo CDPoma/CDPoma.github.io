@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AllergyZone — Política de privacidad</title>
+<meta name="description" content="Qué datos trata AllergyZone: tus alergias se quedan en el dispositivo; ubicación aproximada para fuentes y polen; anuncios en la versión gratis.">
+<link rel="canonical" href="https://cdpoma.github.io/allergyzone/privacidad.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/allergyzone/privacidad.html">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/allergyzone/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/allergyzone/privacidad.html">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --bg:#eef4fb; --ink:#0f1a2e; --ink-light:#55647e;
+    --accent:#1f8a4c; --line:#d9e3f2; --card:#e2ecf8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0b1322; --ink:#e6eefb; --ink-light:#8fa0bf;
+      --accent:#5fd68f; --line:#1f2d48; --card:#15213a;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0b1322; --ink:#e6eefb; --ink-light:#8fa0bf;
+    --accent:#5fd68f; --line:#1f2d48; --card:#15213a;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:680px;margin:0 auto;padding:3rem 1.5rem 5rem}
+  h1{font-size:2.2rem;font-weight:800;margin:0 0 .25rem;letter-spacing:-0.01em}
+  .sub{color:var(--ink-light);margin:0 0 2rem;font-size:1.02rem}
+  h2{font-size:1.2rem;font-weight:700;margin:2rem 0 .5rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.5rem;margin:0 0 1.4rem}
+  a{color:var(--accent)}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 2rem;font-size:.95rem}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="idioma" href="privacy.html" hreflang="en" lang="en">English</a>
+  <h1>AllergyZone</h1>
+  <p class="sub">Política de privacidad · Fecha: 25 de diciembre de 2026</p>
+
+  <div class="card"><p><strong>Resumen:</strong> sin cuentas ni registro. Tus alergias y lo que escaneas se quedan en tu dispositivo. Para mostrar fuentes y polen se envía una ubicación aproximada. La versión gratis lleva anuncios; AllergyZone Pro los quita.</p></div>
+
+  <h2>Quién es el responsable</h2>
+  <p>Gabriel Micó Victoria, desarrollador de AllergyZone. Para cualquier duda sobre tus datos, o para ejercer tus derechos, escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2>Lo que se queda en tu dispositivo</h2>
+  <p>Tus categorías de alergia, tipos de polen, «otras alergias», ajustes y los últimos lugares encontrados se guardan solo en tu dispositivo. Las fotos de etiquetas que haces o eliges se analizan en el dispositivo: ni la foto ni el texto se envían a ningún sitio.</p>
+
+  <h2>Ubicación</h2>
+  <p>Se usa para buscar posibles fuentes de alérgenos cerca de ti y el pronóstico de polen. Para eso salen de tu dispositivo coordenadas aproximadas: a los servidores de OpenStreetMap (Overpass), con unos 100 metros de precisión, y al servidor del desarrollador (Supabase), que calcula el polen, con alrededor de 1 km; ese servidor no las guarda. El mapa y la búsqueda de destinos usan Apple Maps. Cualquier servidor web ve la dirección IP del dispositivo.</p>
+  <p>Los avisos de proximidad (función Pro) necesitan el permiso de ubicación «Siempre». iOS vigila las zonas en tu dispositivo y las notificaciones son locales. Puedes retirar el permiso en Ajustes.</p>
+
+  <h2>Analítica</h2>
+  <p>Usamos Firebase Analytics (Google), sin identificador publicitario, para contar el uso de la app, los anuncios vistos y las compras (valor y moneda). No incluye tus alergias, tu ubicación ni el texto escaneado. En el Espacio Económico Europeo, el Reino Unido y Suiza solo se guarda si lo aceptas en el aviso de consentimiento de Google.</p>
+
+  <h2>Anuncios</h2>
+  <p>La versión gratis muestra anuncios de Google AdMob y sus socios de mediación (Unity Ads, Liftoff, Moloco, Meta, InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange y PubMatic). Para servirlos pueden recibir la dirección IP, datos del dispositivo y de la interacción con el anuncio y, solo si aceptas el seguimiento en la pregunta de Apple, el identificador de publicidad (IDFA). La app no les envía tus alergias, tu ubicación ni el texto escaneado.</p>
+  <p>Antes de mostrar anuncios se usa el aviso de consentimiento de Google donde lo exige la ley; puedes cambiar tu elección en la app («Privacidad de los anuncios») y el seguimiento en Ajustes de iOS. AllergyZone Pro quita los anuncios.</p>
+
+  <h2>Compras</h2>
+  <p>AllergyZone Pro es una suscripción que se compra y se gestiona con Apple. La app no ve los datos de tu pago. Puedes cancelarla en Ajustes, en tu nombre y Suscripciones.</p>
+
+  <h2>Actualizaciones</h2>
+  <p>La app pregunta a la App Store de Apple (itunes.apple.com) si hay una versión nueva; envía el identificador de la app.</p>
+
+  <h2>Aviso importante</h2>
+  <p>AllergyZone muestra posibles fuentes según mapas públicos y pronósticos orientativos. No es un producto médico ni garantiza que un lugar o un alimento sea seguro.</p>
+
+  <h2>Tus derechos</h2>
+  <p>Puedes pedir información, corrección o supresión de tus datos escribiendo a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>. Si cambia esta política, cambiará la fecha de arriba.</p>
+
+  <div class="foot"><a href="privacy.html">Privacy policy (English)</a> · Gabriel Micó Victoria</div>
+</div>
+</body>
+</html>
