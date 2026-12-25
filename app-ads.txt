@@ -1182,3 +1182,7 @@ pangleglobal.com, 5048209, DIRECT
 
 # InMobi cuenta DIRECT (Google SDK Bidding), 25/12/2026
 inmobi.com, ccdae6b0c2e543fbaa2133a299ca5e10, DIRECT, 83e75a7ae333ca9d
+
+# BIGO Ads, líneas nuevas 25/12/2026
+genieesspv.jp, s29, RESELLER
+triplelift.com, 14860, RESELLER, 6c33edb13117fd86
