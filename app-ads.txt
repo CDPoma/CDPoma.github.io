@@ -1179,3 +1179,6 @@ genieesspv.jp, s39, RESELLER
 
 # Pangle (pangleglobal.com/integration/app-ads-txt; ID de cuenta del panel), 17/12/2026
 pangleglobal.com, 5048209, DIRECT
+
+# InMobi cuenta DIRECT (Google SDK Bidding), 25/12/2026
+inmobi.com, ccdae6b0c2e543fbaa2133a299ca5e10, DIRECT, 83e75a7ae333ca9d
