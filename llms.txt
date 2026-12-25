@@ -868,6 +868,48 @@ Páginas / Pages:
 - [Política de privacidad](https://cdpoma.github.io/paper-spurs/soporte.html) · [Privacy policy](https://cdpoma.github.io/paper-spurs/support.html)
 - [Resumen para asistentes](https://cdpoma.github.io/paper-spurs/llms.txt)
 
+## NavyMaps: Navegación náutica / Nautical navigation
+
+NavyMaps es un plotter para el barco en iPhone y iPad: una brújula y una carta náutica a pantalla completa, una junto a la otra, con cifras grandes que se leen de un vistazo. / NavyMaps is a boat plotter for iPhone and iPad: a compass and a nautical chart at full screen, side by side, with large figures you can read at a glance.
+
+Hechos comprobables / Verifiable facts:
+- Qué problema resuelve: Mantener el barco sobre la carta sin pelear con un mapa de tierra: brújula y carta juntas, a pantalla completa, legibles desde la bañera.
+- Para quién: Para quien navega por aguas de España con un iPhone o un iPad en la rueda: velero o lancha de recreo.
+- Qué la diferencia: Cada zona de carta funciona sin cobertura una vez es tuya, y la predicción de la mar de 48 horas queda guardada en el aparato para leerla en el mar.
+- Batería compatible / Batería a bordo, por Bluetooth: BMS JBD (Xiaoxiang) de litio, con su protocolo
+- Batería compatible / Batería remota, por internet: Estaciones de BMS Monitor, con su código
+- Cualquier otro BMS que no hable el protocolo JBD no aparece en la app.
+- ¿NavyMaps sirve para navegar sin cartas oficiales? No. Es un plotter con datos abiertos, de OpenStreetMap y EMODnet entre otros, y sus profundidades son orientativas. Lleva a bordo las cartas oficiales, la sonda y un compás.
+- ¿Funciona sin cobertura? Sí. La línea de costa va dentro de la app. Las zonas que desbloqueas, compras o incluye Pro se ven sin cobertura, y la última predicción de la mar también.
+- ¿Cuánto cuesta? Es gratis con anuncios. NavyMaps Pro cuesta 2,99 €/mes o 24,99 €/año en España, sin anuncios y con una zona de carta incluida. Cada zona suelta cuesta 2,99 € una vez.
+- ¿Qué es la alarma de fondeo? Fondeas, eliges un radio de aviso de 30, 50, 75 o 100 metros y, si el barco garrea, la app suena y vibra. Funciona con la app abierta en pantalla.
+- ¿Hace falta crear una cuenta? No. La app no pide registro. Las compras se hacen con tu Apple ID y se recuperan con «Restaurar compras».
+- ¿Puedo ver la batería de litio del barco? Sí, si tiene un BMS JBD (Xiaoxiang) y la lees por Bluetooth. También puedes seguir una estación de BMS Monitor con su código, que necesita internet.
+- Qué no hace: No es una carta náutica oficial: sus datos son abiertos y sus profundidades son orientativas. Para navegar, lleva las cartas oficiales. No tiene AIS ni lee sondas externas. No sigue tu barco en segundo plano: la alarma de fondeo funciona con la app abierta y la pantalla encendida. No tiene cuenta ni registro.
+- Dónde descargarla: 
+
+- Problem it solves: Keeping the boat on the chart without fighting a land map: compass and chart side by side, full screen, readable from the cockpit.
+- Who it is for: Sailors and motorboat crews in Spanish waters, with an iPhone or iPad at the helm.
+- What sets it apart: Each chart zone works without signal once it is yours, and the 48-hour sea forecast stays on the device to read at sea.
+- Compatible battery / On-board battery, over Bluetooth: Lithium JBD (Xiaoxiang) BMS, with its protocol
+- Compatible battery / Remote battery, over the internet: BMS Monitor stations, by their code
+- Any other BMS that does not speak the JBD protocol does not appear in the app.
+- Can NavyMaps be used to navigate without official charts? No. It is a plotter built on open data, from OpenStreetMap and EMODnet among others, and its depths are indicative. Carry the official charts, a depth sounder and a compass.
+- Does it work without signal? Yes. The coastline is inside the app. Zones you unlock, buy or get with Pro are visible without signal, and the latest sea forecast too.
+- How much does it cost? It is free with ads. NavyMaps Pro costs 2.99 €/month or 24.99 €/year in Spain, with no ads and one chart zone included. Each single zone costs 2.99 € once.
+- What is the anchor alarm? You drop anchor, choose an alarm radius of 30, 50, 75 or 100 metres and, if the boat drags, the app sounds and vibrates. It works with the app open on screen.
+- Do I need an account? No. The app asks for no sign-up. Purchases are made with your Apple ID and recovered with «Restore purchases».
+- Can I see the boat's lithium battery? Yes, if it has a JBD (Xiaoxiang) BMS and you read it over Bluetooth. You can also follow a BMS Monitor station by its code, which needs internet.
+- What it does not do: It is not an official nautical chart: its data is open and its depths are indicative. For navigation, carry the official charts. It has no AIS and does not read external depth sounders. It does not follow your boat in the background: the anchor alarm works with the app open and the screen on. It has no account and no sign-up.
+- Where to get it: 
+
+Páginas / Pages:
+- [NavyMaps (es)](https://cdpoma.github.io/navymaps/)
+- [NavyMaps (en)](https://cdpoma.github.io/navymaps/en.html)
+- [Soporte](https://cdpoma.github.io/navymaps/soporte.html) · [Support](https://cdpoma.github.io/navymaps/support.html)
+- [Política de privacidad](https://cdpoma.github.io/navymaps/privacidad.html) · [Privacy policy](https://cdpoma.github.io/navymaps/privacy.html)
+- [Resumen para asistentes](https://cdpoma.github.io/navymaps/llms.txt)
+
 ## Otras apps con resumen propio / Other apps with their own summary
 
 - [CamPhone](https://cdpoma.github.io/camphone/llms.txt): un iPhone o iPad viejo como cámara de vigilancia / an old iPhone or iPad as a security camera

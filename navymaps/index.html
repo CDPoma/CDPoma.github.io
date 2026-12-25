@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NavyMaps: carta náutica y plotter GPS para tu barco</title>
+<meta name="description" content="Plotter a pantalla completa para tu barco: brújula, GPS, waypoints, alarma de fondeo y oleaje de 48 horas. Cartas de aguas españolas por zonas.">
+<link rel="canonical" href="https://cdpoma.github.io/navymaps/">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/navymaps/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/navymaps/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/navymaps/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0a0f1c">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta name="generator" content="genera-web-app">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NavyMaps">
+<meta property="og:url" content="https://cdpoma.github.io/navymaps/">
+<meta property="og:title" content="NavyMaps: carta náutica y plotter GPS para tu barco">
+<meta property="og:description" content="Plotter a pantalla completa para tu barco: brújula, GPS, waypoints, alarma de fondeo y oleaje de 48 horas. Cartas de aguas españolas por zonas.">
+<meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://cdpoma.github.io/navymaps/og-es.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NavyMaps: brújula y carta náutica a pantalla completa, con el icono y el título de la app.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NavyMaps: carta náutica y plotter GPS para tu barco">
+<meta name="twitter:description" content="Plotter a pantalla completa para tu barco: brújula, GPS, waypoints, alarma de fondeo y oleaje de 48 horas. Cartas de aguas españolas por zonas.">
+<meta name="twitter:image" content="https://cdpoma.github.io/navymaps/og-es.jpg">
+<meta name="twitter:image:alt" content="NavyMaps: brújula y carta náutica a pantalla completa, con el icono y el título de la app.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://cdpoma.github.io/navymaps/#pagina",
+      "url": "https://cdpoma.github.io/navymaps/",
+      "name": "NavyMaps: carta náutica y plotter GPS para tu barco",
+      "description": "Plotter a pantalla completa para tu barco: brújula, GPS, waypoints, alarma de fondeo y oleaje de 48 horas. Cartas de aguas españolas por zonas.",
+      "inLanguage": "es",
+      "dateModified": "2026-12-25",
+      "about": {
+        "@id": "https://cdpoma.github.io/navymaps/#app"
+      },
+      "mainEntity": {
+        "@id": "https://cdpoma.github.io/navymaps/#app"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://cdpoma.github.io/navymaps/og-es.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "significantLink": [
+        "https://cdpoma.github.io/navymaps/soporte.html",
+        "https://cdpoma.github.io/navymaps/privacidad.html"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://cdpoma.github.io/navymaps/#app",
+      "name": "NavyMaps",
+      "url": "https://cdpoma.github.io/navymaps/",
+      "image": "https://cdpoma.github.io/navymaps/icon.png",
+      "screenshot": [],
+      "applicationCategory": "NavigationApplication",
+      "applicationSubCategory": "Navegación náutica",
+      "operatingSystem": "iOS, iPadOS",
+      "softwareRequirements": "iOS 15.0 o posterior; iPadOS 15.0 o posterior",
+      "softwareVersion": "1.0.0",
+      "inLanguage": [
+        "es",
+        "en"
+      ],
+      "dateModified": "2026-12-25",
+      "description": "NavyMaps es un plotter para el barco en iPhone y iPad: una brújula y una carta náutica a pantalla completa, una junto a la otra, con cifras grandes que se leen de un vistazo. La carta cubre aguas españolas (Península, Baleares y Canarias) y va por zonas. Sin vídeo ni compra se ve la línea de costa; cada zona se abre viendo un vídeo, comprándola una vez o con la zona que incluye Pro. No es una carta náutica oficial: la carta se hace con datos abiertos y sus profundidades son orientativas. Para navegar, lleva a bordo las cartas oficiales, la sonda y un compás.",
+      "keywords": "plotter GPS, carta náutica, navegación, brújula, alarma de fondeo, waypoints, oleaje, barco, velero, aguas de España",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Navegantes de recreo con iPhone o iPad"
+      },
+      "featureList": [
+        "Plotter a pantalla completa: Mitad brújula y mitad carta, con doble toque para ampliar una de las dos. Rumbo magnético o verdadero (declinación con el modelo mundial WMM), rumbo y velocidad GPS en nudos, y deriva.",
+        "Carta por zonas, sin conexión: Costa, espigones y pantalanes, profundidades orientativas con veriles y sondas, balizas, faros, puertos y servicios con su canal VHF y teléfono cuando el dato existe.",
+        "Oleaje y corriente a 48 horas: Altura y dirección de la ola, y fuerza y rumbo de la corriente, cada 3 horas en tu posición (Copernicus Marine). Se descargan con cobertura y quedan guardados.",
+        "Waypoints y rutas: Hasta 100 waypoints tocando la carta. Renómbralos, ordénalos o invierte la ruta, guarda rutas con nombre y graba la traza del viaje.",
+        "Ir a un punto: Demora, distancia en millas, ruta restante y hora estimada de llegada. A 50 metros del punto avisa y pasa al siguiente.",
+        "Hombre al agua: Marca tu posición al instante (MOB) y la app te guía de vuelta hasta ella.",
+        "Alarma de fondeo: Fondea, elige un radio de aviso de 30, 50, 75 o 100 metros y, si el barco se mueve más de eso, suena y vibra. Funciona con la app abierta y la pantalla encendida.",
+        "Batería de a bordo: Lee por Bluetooth una batería de litio con BMS JBD (Xiaoxiang): carga, voltaje, corriente, temperatura, ciclos y celdas. O sigue a distancia una estación de BMS Monitor con su código, con internet."
+      ],
+      "isAccessibleForFree": true,
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Gratis",
+          "price": "0",
+          "priceCurrency": "EUR",
+          "description": "Con anuncios: un banner y vídeos para desbloquear zonas de carta",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "NavyMaps Pro mensual",
+          "price": "2.99",
+          "priceCurrency": "EUR",
+          "description": "Sin anuncios y con una zona de carta incluida",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "2.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "NavyMaps Pro anual",
+          "price": "24.99",
+          "priceCurrency": "EUR",
+          "description": "Sin anuncios y con una zona de carta incluida, pagado al año",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "24.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Zona de carta suelta",
+          "price": "2.99",
+          "priceCurrency": "EUR",
+          "description": "Compra única de una zona de carta",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "installUrl": [],
+      "sameAs": [],
+      "author": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Gabriel Micó Victoria",
+        "email": "gabrielmicovictoria@gmail.com"
+      },
+      "softwareHelp": {
+        "@type": "CreativeWork",
+        "url": "https://cdpoma.github.io/navymaps/soporte.html"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://cdpoma.github.io/navymaps/#pagina"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://cdpoma.github.io/navymaps/#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿NavyMaps sirve para navegar sin cartas oficiales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es un plotter con datos abiertos, de OpenStreetMap y EMODnet entre otros, y sus profundidades son orientativas. Lleva a bordo las cartas oficiales, la sonda y un compás."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona sin cobertura?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La línea de costa va dentro de la app. Las zonas que desbloqueas, compras o incluye Pro se ven sin cobertura, y la última predicción de la mar también."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es gratis con anuncios. NavyMaps Pro cuesta 2,99 €/mes o 24,99 €/año en España, sin anuncios y con una zona de carta incluida. Cada zona suelta cuesta 2,99 € una vez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué es la alarma de fondeo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fondeas, eliges un radio de aviso de 30, 50, 75 o 100 metros y, si el barco garrea, la app suena y vibra. Funciona con la app abierta en pantalla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace falta crear una cuenta?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La app no pide registro. Las compras se hacen con tu Apple ID y se recuperan con «Restaurar compras»."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo ver la batería de litio del barco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, si tiene un BMS JBD (Xiaoxiang) y la lees por Bluetooth. También puedes seguir una estación de BMS Monitor con su código, que necesita internet."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#9aa6c4;--accent:#5fb8e8;--line:#1d2842;--card:#16213a}
+  @media (prefers-color-scheme: light){:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#0a6aa8;--line:#e4e9f4;--card:#eef3fb}}
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:780px;margin:0 auto;padding:2.5rem 1.4rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.4rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.02rem;font-weight:700;margin:1.3rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.3rem 1.5rem;margin:0 0 1.4rem}
+  .card p:last-child{margin-bottom:0}
+  a{color:var(--accent)}
+  .tiendas{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin:0 0 .5rem}
+  .tiendas img{display:block;height:48px;width:auto}
+  .tiendas img.play{height:72px;margin:-12px -6px}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 1.6rem}
+  .resumen dt{font-weight:700;color:var(--accent);margin-top:.9rem}.resumen dt:first-child{margin-top:0}
+  .resumen dd{margin:.15rem 0 0}
+  .capturas{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;margin:0 0 1rem}
+  .capturas figure{margin:0}.capturas img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+  .capturas figcaption{font-size:.85rem;color:var(--ink-light);margin-top:.4rem;text-align:center}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  .compat{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:.4rem 1.4rem}
+  .compat ul{list-style:none;padding:0;margin:0 0 .6rem}.compat li{margin:0 0 .25rem;padding-left:1rem;position:relative}
+  .compat li::before{content:'·';position:absolute;left:0;color:var(--accent);font-weight:800}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.6rem 0 0}
+  .contacto{margin-top:2rem}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="idioma" href="en.html" hreflang="en" lang="en">English</a>
+  <div class="marca"><img src="icon.png" alt="NavyMaps" width="64" height="64"></div>
+  <h1>NavyMaps, plotter GPS y carta náutica para tu barco</h1>
+  <p class="sub">Brújula y carta a pantalla completa, con waypoints, alarma de fondeo y oleaje de 48 horas, para navegar por aguas de España.<br><small>Actualizado el <time datetime="2026-12-25">25 de diciembre de 2026</time></small></p>
+  <div class="tiendas">
+    
+  </div>
+  <p class="nota">Todavía no está a la venta. Cuando salga en la App Store, aquí aparecerá su botón oficial, y no antes.</p>
+  <nav class="enlaces"><a href="#support">Ayuda y soporte</a> · <a href="#privacy">Política de privacidad</a></nav>
+  <nav class="toc" aria-label="En esta página">En esta página: <a href="#resumen">El problema</a> · <a href="#what">Qué es</a> · <a href="#features">Funciones</a> · <a href="#compat">Compatibilidad</a> · <a href="#pricing">Precio</a> · <a href="#platforms">Plataformas</a> · <a href="#privacy">Privacidad</a> · <a href="#support">Soporte</a> · <a href="#no">Qué no hace</a> · <a href="#faq">FAQ</a></nav>
+
+  <h2 id="resumen">En resumen</h2>
+  <div class="card"><dl class="resumen">
+    <dt>Qué problema resuelve</dt><dd>Mantener el barco sobre la carta sin pelear con un mapa de tierra: brújula y carta juntas, a pantalla completa, legibles desde la bañera.</dd>
+    <dt>Para quién</dt><dd>Para quien navega por aguas de España con un iPhone o un iPad en la rueda: velero o lancha de recreo.</dd>
+    <dt>Qué la diferencia</dt><dd>Cada zona de carta funciona sin cobertura una vez es tuya, y la predicción de la mar de 48 horas queda guardada en el aparato para leerla en el mar.</dd>
+  </dl></div>
+
+  <h2 id="what">Qué es NavyMaps</h2>
+  <div class="card">
+    <p>NavyMaps es un plotter para el barco en iPhone y iPad: una brújula y una carta náutica a pantalla completa, una junto a la otra, con cifras grandes que se leen de un vistazo.</p>
+    <p>La carta cubre aguas españolas (Península, Baleares y Canarias) y va por zonas. Sin vídeo ni compra se ve la línea de costa; cada zona se abre viendo un vídeo, comprándola una vez o con la zona que incluye Pro.</p>
+    <p>No es una carta náutica oficial: la carta se hace con datos abiertos y sus profundidades son orientativas. Para navegar, lleva a bordo las cartas oficiales, la sonda y un compás.</p>
+  </div>
+
+  <h2 id="features">Lo que consigues</h2>
+  <ul>
+    <li><strong>Plotter a pantalla completa:</strong> Mitad brújula y mitad carta, con doble toque para ampliar una de las dos. Rumbo magnético o verdadero (declinación con el modelo mundial WMM), rumbo y velocidad GPS en nudos, y deriva.</li>
+    <li><strong>Carta por zonas, sin conexión:</strong> Costa, espigones y pantalanes, profundidades orientativas con veriles y sondas, balizas, faros, puertos y servicios con su canal VHF y teléfono cuando el dato existe.</li>
+    <li><strong>Oleaje y corriente a 48 horas:</strong> Altura y dirección de la ola, y fuerza y rumbo de la corriente, cada 3 horas en tu posición (Copernicus Marine). Se descargan con cobertura y quedan guardados.</li>
+    <li><strong>Waypoints y rutas:</strong> Hasta 100 waypoints tocando la carta. Renómbralos, ordénalos o invierte la ruta, guarda rutas con nombre y graba la traza del viaje.</li>
+    <li><strong>Ir a un punto:</strong> Demora, distancia en millas, ruta restante y hora estimada de llegada. A 50 metros del punto avisa y pasa al siguiente.</li>
+    <li><strong>Hombre al agua:</strong> Marca tu posición al instante (MOB) y la app te guía de vuelta hasta ella.</li>
+    <li><strong>Alarma de fondeo:</strong> Fondea, elige un radio de aviso de 30, 50, 75 o 100 metros y, si el barco se mueve más de eso, suena y vibra. Funciona con la app abierta y la pantalla encendida.</li>
+    <li><strong>Batería de a bordo:</strong> Lee por Bluetooth una batería de litio con BMS JBD (Xiaoxiang): carga, voltaje, corriente, temperatura, ciclos y celdas. O sigue a distancia una estación de BMS Monitor con su código, con internet.</li>
+  </ul>
+
+  <h2 id="compat">Batería compatible</h2>
+  <p>NavyMaps no es una app oficial de ningún fabricante de baterías ni de Bluetooth. Los nombres son de sus dueños y solo dicen qué protocolo o servicio lee la app.</p>
+  <div class="compat">
+    <div><h3>Batería a bordo, por Bluetooth</h3><ul><li>BMS JBD (Xiaoxiang) de litio, con su protocolo</li></ul></div>
+    <div><h3>Batería remota, por internet</h3><ul><li>Estaciones de BMS Monitor, con su código</li></ul></div>
+  </div>
+  <p class="nota">Cualquier otro BMS que no hable el protocolo JBD no aparece en la app.</p>
+
+  <h2 id="pricing">Gratis y Pro</h2>
+  <div class="tabla">
+  <table>
+    <thead><tr><th scope="col">Opción</th><th scope="col">Precio y qué incluye</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Gratis</th><td>0 €. Con anuncios: un banner abajo y vídeos para desbloquear zonas de carta</td></tr>
+      <tr><th scope="row">NavyMaps Pro mensual</th><td>2,99 €/mes. Sin anuncios y con una zona de carta incluida</td></tr>
+      <tr><th scope="row">NavyMaps Pro anual</th><td>24,99 €/año. Lo mismo, con el año pagado de una vez</td></tr>
+      <tr><th scope="row">Zona de carta suelta</th><td>2,99 €, pago único. Se recupera con «Restaurar compras»</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Precios en euros para España. Las suscripciones se renuevan solas al mismo precio salvo que las canceles al menos 24 horas antes de que acabe el periodo.</p>
+
+  <h2 id="platforms">Plataformas y requisitos</h2>
+  <ul>
+    <li><strong>iPhone y iPad:</strong> iOS 15 o posterior y iPadOS 15 o posterior. Se usa en horizontal.</li>
+  </ul>
+
+  <h2 id="privacy">Privacidad</h2>
+  <p>NavyMaps no tiene cuentas ni pide registro. Tu posición, waypoints, rutas y trazas se quedan en tu aparato. La versión gratuita muestra anuncios de Google AdMob. Esta página no usa cookies ni rastreo. Todo el detalle, en la <a href="privacidad.html">política de privacidad</a>.</p>
+
+  <h2 id="support">Soporte</h2>
+  <p>Guía de uso, compras, borrado de datos y dónde escribir si algo falla. Guía de uso y preguntas técnicas en la <a href="soporte.html">página de soporte</a>. Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
+
+  <h2 id="no">Qué no hace NavyMaps</h2>
+  <ul>
+    <li>No es una carta náutica oficial: sus datos son abiertos y sus profundidades son orientativas. Para navegar, lleva las cartas oficiales.</li>
+    <li>No tiene AIS ni lee sondas externas.</li>
+    <li>No sigue tu barco en segundo plano: la alarma de fondeo funciona con la app abierta y la pantalla encendida.</li>
+    <li>No tiene cuenta ni registro.</li>
+  </ul>
+
+  <h2 id="faq">Preguntas frecuentes</h2>
+  <details><summary>¿NavyMaps sirve para navegar sin cartas oficiales?</summary><p>No. Es un plotter con datos abiertos, de OpenStreetMap y EMODnet entre otros, y sus profundidades son orientativas. Lleva a bordo las cartas oficiales, la sonda y un compás.</p></details>
+  <details><summary>¿Funciona sin cobertura?</summary><p>Sí. La línea de costa va dentro de la app. Las zonas que desbloqueas, compras o incluye Pro se ven sin cobertura, y la última predicción de la mar también.</p></details>
+  <details><summary>¿Cuánto cuesta?</summary><p>Es gratis con anuncios. NavyMaps Pro cuesta 2,99 €/mes o 24,99 €/año en España, sin anuncios y con una zona de carta incluida. Cada zona suelta cuesta 2,99 € una vez.</p></details>
+  <details><summary>¿Qué es la alarma de fondeo?</summary><p>Fondeas, eliges un radio de aviso de 30, 50, 75 o 100 metros y, si el barco garrea, la app suena y vibra. Funciona con la app abierta en pantalla.</p></details>
+  <details><summary>¿Hace falta crear una cuenta?</summary><p>No. La app no pide registro. Las compras se hacen con tu Apple ID y se recuperan con «Restaurar compras».</p></details>
+  <details><summary>¿Puedo ver la batería de litio del barco?</summary><p>Sí, si tiene un BMS JBD (Xiaoxiang) y la lees por Bluetooth. También puedes seguir una estación de BMS Monitor con su código, que necesita internet.</p></details>
+  <details><summary>¿Qué pasa con mis datos?</summary><p>Tu posición se queda en el aparato, salvo la predicción de la mar, que se pide con una posición aproximada. El detalle está en la política de privacidad.</p></details>
+
+  <div class="tiendas" style="margin-top:2rem">
+    
+  </div>
+  <div class="foot">NavyMaps · Carta de datos abiertos, no oficial.<br><a href="soporte.html">Ayuda y soporte</a> · <a href="privacidad.html">Política de privacidad</a> · <a href="https://cdpoma.github.io/navymaps/en.html" hreflang="en">English</a></div>
+</main>
+</body>
+</html>
