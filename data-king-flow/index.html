@@ -127,7 +127,7 @@
         {
           "@type": "Offer",
           "name": "Pro mensual",
-          "price": "1.99",
+          "price": "2.99",
           "priceCurrency": "EUR",
           "description": "Quita todos los anuncios menos el de la pantalla de estación y abre siempre gráficas y diagrama de flujo. Precio en España.",
           "eligibleRegion": {
@@ -137,7 +137,7 @@
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": "1.99",
+            "price": "2.99",
             "priceCurrency": "EUR",
             "billingDuration": "P1M",
             "unitCode": "MON"
@@ -146,7 +146,7 @@
         {
           "@type": "Offer",
           "name": "Pro anual",
-          "price": "14.99",
+          "price": "24.99",
           "priceCurrency": "EUR",
           "description": "Lo mismo que el mensual, pagado por año. Precio en España.",
           "eligibleRegion": {
@@ -156,7 +156,7 @@
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": "14.99",
+            "price": "24.99",
             "priceCurrency": "EUR",
             "billingDuration": "P1Y",
             "unitCode": "ANN"
@@ -263,7 +263,7 @@
           "name": "¿La app del inversor solar es gratis? ¿Qué quita Pro?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La app es gratis con anuncios: un banner abajo, un anuncio al abrir (1 de cada 4 aperturas) y anuncios con recompensa que tú eliges ver para abrir las gráficas o el diagrama de flujo, para enlazar la estación o el remoto y tras enlazar a mano por Bluetooth. Pro (en España 1,99 €/mes o 14,99 €/año) quita todos los anuncios menos el de la pantalla de estación y deja siempre abiertas las gráficas y el diagrama."
+            "text": "La app es gratis con anuncios: un banner abajo, un anuncio al abrir (1 de cada 4 aperturas) y anuncios con recompensa que tú eliges ver para abrir las gráficas o el diagrama de flujo, para enlazar la estación o el remoto y tras enlazar a mano por Bluetooth. Pro (en España 2,99 €/mes o 24,99 €/año) quita todos los anuncios menos el de la pantalla de estación y deja siempre abiertas las gráficas y el diagrama."
           }
         },
         {
@@ -405,7 +405,7 @@
       <tr><th scope="row">Banner abajo (modo normal y remoto)</th><td>Sí</td><td>No</td></tr>
       <tr><th scope="row">Anuncio al abrir la app</th><td>1 de cada 4 aperturas, nunca la primera ni con la estación puesta</td><td>No</td></tr>
       <tr><th scope="row">Anuncio de la pantalla de estación</th><td>Sí</td><td>Sí: es el único anuncio que se ve con Pro</td></tr>
-      <tr><th scope="row">Precio en España</th><td>0 €</td><td>1,99 €/mes o 14,99 €/año</td></tr>
+      <tr><th scope="row">Precio en España</th><td>0 €</td><td>2,99 €/mes o 24,99 €/año</td></tr>
     </tbody>
   </table>
   </div>
@@ -443,7 +443,7 @@
   <details><summary>¿Puedo controlar o configurar el inversor solar desde la app?</summary><p>No. Es de solo lectura: solo manda consultas de datos (QPIGS y similares en los Voltronic, lecturas Modbus 0x03/0x04 en el resto) y nunca escribe ajustes. Para cambiar la configuración usa la pantalla del inversor o la herramienta de su fabricante.</p></details>
   <details><summary>¿Por qué el porcentaje de batería de la app no coincide con el del inversor?</summary><p>El del inversor sale de una fórmula de voltaje y en baterías de litio se equivoca mucho (puede marcar 0 % con la batería a media carga). La app cuenta los amperios-hora que entran y salen y aprende la curva de tu batería. Para que acierte, pon en Ajustes la capacidad real de tu banco: la suma de los amperios-hora de las baterías conectadas en paralelo.</p></details>
   <details><summary>¿Necesito el módulo WiFi del Axpert o una cuenta en la nube del fabricante?</summary><p>No. La app habla directamente con el aparato por Bluetooth o por tu red local, sin servidores del fabricante. Al revés: no sabe leer esas tarjetas WiFi propias. Por WiFi entra con una pasarela serie-WiFi conectada al puerto del inversor o con un Victron GX.</p></details>
-  <details><summary>¿La app del inversor solar es gratis? ¿Qué quita Pro?</summary><p>La app es gratis con anuncios: un banner abajo, un anuncio al abrir (1 de cada 4 aperturas) y anuncios con recompensa que tú eliges ver para abrir las gráficas o el diagrama de flujo, para enlazar la estación o el remoto y tras enlazar a mano por Bluetooth. Pro (en España 1,99 €/mes o 14,99 €/año) quita todos los anuncios menos el de la pantalla de estación y deja siempre abiertas las gráficas y el diagrama.</p></details>
+  <details><summary>¿La app del inversor solar es gratis? ¿Qué quita Pro?</summary><p>La app es gratis con anuncios: un banner abajo, un anuncio al abrir (1 de cada 4 aperturas) y anuncios con recompensa que tú eliges ver para abrir las gráficas o el diagrama de flujo, para enlazar la estación o el remoto y tras enlazar a mano por Bluetooth. Pro (en España 2,99 €/mes o 24,99 €/año) quita todos los anuncios menos el de la pantalla de estación y deja siempre abiertas las gráficas y el diagrama.</p></details>
   <details><summary>¿Cómo conecto mi inversor solar por WiFi sin el módulo del fabricante?</summary><p>Con una pasarela serie-WiFi (por ejemplo una Elfin EW11) en el puerto RS232 o RS485 del inversor, configurada a su velocidad (2400 o 9600 baudios en los Voltronic, 9600 en Renogy, SRNE y Lumiax, 115200 en EPEVER). En la app pulsa Inversor, elige WiFi y busca en tu red o escribe la IP y el puerto (8899 u 8088). Un Victron GX se lee por Modbus TCP en el puerto 502 tras activar Modbus TCP en el GX. El móvil y la pasarela tienen que estar en la misma WiFi.</p></details>
   <details><summary>¿Qué PIN pide el Bluetooth del inversor o del adaptador?</summary><p>Suele ser 123456 o 000000. Si no es ninguno de los dos, míralo en el manual del inversor o del adaptador.</p></details>
 

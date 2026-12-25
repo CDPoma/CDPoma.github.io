@@ -127,7 +127,7 @@
         {
           "@type": "Offer",
           "name": "Pro monthly",
-          "price": "1.99",
+          "price": "2.99",
           "priceCurrency": "EUR",
           "description": "Removes every ad except the one on the station screen and keeps charts and flow diagram always open. Price in Spain.",
           "eligibleRegion": {
@@ -137,7 +137,7 @@
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": "1.99",
+            "price": "2.99",
             "priceCurrency": "EUR",
             "billingDuration": "P1M",
             "unitCode": "MON"
@@ -146,7 +146,7 @@
         {
           "@type": "Offer",
           "name": "Pro yearly",
-          "price": "14.99",
+          "price": "24.99",
           "priceCurrency": "EUR",
           "description": "Same as monthly, billed yearly. Price in Spain.",
           "eligibleRegion": {
@@ -156,7 +156,7 @@
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": "14.99",
+            "price": "24.99",
             "priceCurrency": "EUR",
             "billingDuration": "P1Y",
             "unitCode": "ANN"
@@ -263,7 +263,7 @@
           "name": "Is the solar inverter app free? What does Pro remove?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The app is free with ads: a bottom banner, an app-open ad (1 in every 4 openings) and rewarded ads you choose to watch to open the charts or the flow diagram, to link the station or the remote, and after manually linking over Bluetooth. Pro (in Spain €1.99/month or €14.99/year) removes every ad except the one on the station screen and keeps the charts and diagram always open."
+            "text": "The app is free with ads: a bottom banner, an app-open ad (1 in every 4 openings) and rewarded ads you choose to watch to open the charts or the flow diagram, to link the station or the remote, and after manually linking over Bluetooth. Pro (in Spain €2.99/month or €24.99/year) removes every ad except the one on the station screen and keeps the charts and diagram always open."
           }
         },
         {
@@ -405,7 +405,7 @@
       <tr><th scope="row">Bottom banner (normal and remote mode)</th><td>Yes</td><td>No</td></tr>
       <tr><th scope="row">App-open ad</th><td>1 in every 4 openings, never the first one or with the station on</td><td>No</td></tr>
       <tr><th scope="row">Ad on the station screen</th><td>Yes</td><td>Yes: the only ad you see with Pro</td></tr>
-      <tr><th scope="row">Price in Spain</th><td>€0</td><td>€1.99/month or €14.99/year</td></tr>
+      <tr><th scope="row">Price in Spain</th><td>€0</td><td>€2.99/month or €24.99/year</td></tr>
     </tbody>
   </table>
   </div>
@@ -443,7 +443,7 @@
   <details><summary>Can I control or change my solar inverter&#x27;s settings from the app?</summary><p>No. It is read-only: it only sends data queries (QPIGS and similar on Voltronic units, Modbus 0x03/0x04 reads on the rest) and never writes settings. To change the configuration, use the inverter&#x27;s display or the maker&#x27;s tool.</p></details>
   <details><summary>Why does the app&#x27;s battery percentage not match the inverter&#x27;s?</summary><p>The inverter&#x27;s figure comes from a voltage formula, and on lithium batteries it can be far off (it may show 0% with the battery half full). The app counts the amp-hours going in and out and learns your battery&#x27;s curve. For it to be accurate, enter your bank&#x27;s real capacity in Settings: the sum of the amp-hours of the batteries connected in parallel.</p></details>
   <details><summary>Do I need the Axpert Wi-Fi module or a cloud account from the maker?</summary><p>No. The app talks directly to the device over Bluetooth or your local network, with no maker servers. In fact it cannot read those brand Wi-Fi cards. Over Wi-Fi it works through a serial-to-Wi-Fi gateway on the inverter&#x27;s port or through a Victron GX.</p></details>
-  <details><summary>Is the solar inverter app free? What does Pro remove?</summary><p>The app is free with ads: a bottom banner, an app-open ad (1 in every 4 openings) and rewarded ads you choose to watch to open the charts or the flow diagram, to link the station or the remote, and after manually linking over Bluetooth. Pro (in Spain €1.99/month or €14.99/year) removes every ad except the one on the station screen and keeps the charts and diagram always open.</p></details>
+  <details><summary>Is the solar inverter app free? What does Pro remove?</summary><p>The app is free with ads: a bottom banner, an app-open ad (1 in every 4 openings) and rewarded ads you choose to watch to open the charts or the flow diagram, to link the station or the remote, and after manually linking over Bluetooth. Pro (in Spain €2.99/month or €24.99/year) removes every ad except the one on the station screen and keeps the charts and diagram always open.</p></details>
   <details><summary>How do I connect my solar inverter over Wi-Fi without the maker&#x27;s module?</summary><p>With a serial-to-Wi-Fi gateway (for example an Elfin EW11) on the inverter&#x27;s RS232 or RS485 port, set to its baud rate (2400 or 9600 on Voltronic units, 9600 on Renogy, SRNE and Lumiax, 115200 on EPEVER). In the app tap Inverter, choose Wi-Fi and search your network or type the IP and port (8899 or 8088). A Victron GX is read over Modbus TCP on port 502 after enabling Modbus TCP on the GX. The phone and the gateway must be on the same Wi-Fi.</p></details>
   <details><summary>Which PIN does the inverter&#x27;s or adapter&#x27;s Bluetooth ask for?</summary><p>It is usually 123456 or 000000. If neither works, check the inverter&#x27;s or adapter&#x27;s manual.</p></details>
 
