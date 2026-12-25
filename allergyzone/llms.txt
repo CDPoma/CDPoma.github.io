@@ -1,0 +1,42 @@
+# AllergyZone
+
+## AllergyZone: mapa de alérgenos, polen en Europa y escáner
+
+AllergyZone es una app para iPhone y iPad que te enseña, de un vistazo, qué hay cerca de ti que puede importarte si tienes alergia: parques y zonas verdes, lugares de comida, granjas y otros animales, colmenas y zonas húmedas. Los lugares salen de OpenStreetMap, se agrupan por las categorías que elijas y se ordenan del más cercano al más lejano, con un radio de búsqueda de 2 a 8 km.
+
+- Qué problema resuelve: Responde a «¿qué hay a mi alrededor que puede importarme con mi alergia?»: te enseña en un mapa lugares que pueden ser una fuente de alérgenos, el polen previsto en Europa y las menciones de tus alérgenos en la etiqueta de un alimento, antes de salir de casa o de comprar.
+- Para quién: Para personas con alergia al polen o a alimentos, o con intolerancias, que quieren una ayuda orientativa para el día a día y para viajar. No es un producto sanitario ni sustituye el consejo de tu médico.
+- Qué la diferencia: Reúne en una sola app el mapa de posibles fuentes, el pronóstico de polen europeo y un escáner de etiquetas que funciona en el propio aparato, sin registro: tus alergias se guardan solo en tu iPhone o iPad.
+- ¿Qué es AllergyZone y qué hace? Es una app para iPhone y iPad con un mapa de posibles fuentes de alérgenos cerca de ti (parques, restaurantes, granjas, colmenas, zonas húmedas), el pronóstico de polen de las próximas 24 horas en Europa y un escáner que busca tus alérgenos en la etiqueta de un alimento. Es una ayuda orientativa, no un producto sanitario.
+- ¿Por qué pide mi ubicación? Para buscar los lugares cercanos y el polen de tu zona. Salen coordenadas aproximadas: a OpenStreetMap (unos 100 m de precisión) y a un servidor propio que calcula el polen (unos 1 km de precisión) y no las guarda. Los destinos se buscan con Apple Maps. Sin permiso de ubicación, el mapa de tu entorno no se puede rellenar.
+- ¿Hay pronóstico de polen en toda Europa y fuera de ella? Solo en Europa: el pronóstico viene de CAMS (Copernicus) y cubre Europa. Fuera de Europa la app no muestra polen; el mapa de lugares y el escáner funcionan igual.
+- ¿El escáner me dice si un alimento es seguro? No. El escáner reconoce el texto de la etiqueta en tu aparato y marca las menciones de los alérgenos de la UE, del trigo sarraceno y de tus palabras, pero puede leer mal u omitir texto, marca también menciones negadas como «sin leche» y no detecta trazas ni contaminación cruzada. Comprueba siempre el envase original y, si tienes dudas, consulta al fabricante.
+- ¿Qué incluye AllergyZone Pro y cuánto cuesta? Pro quita los anuncios y añade los avisos de proximidad y la exploración de otros lugares antes de viajar. Cuesta 2,99 €/mes o 24,99 €/año en España, con 7 días gratis la primera vez si Apple te ofrece la prueba. El mapa, el polen y el escáner son gratis.
+- ¿Cómo cancelo la suscripción? En Ajustes del iPhone: toca tu nombre, luego Suscripciones, AllergyZone y Cancelar suscripción, al menos 24 horas antes de la renovación. La app no puede cancelarla por ti.
+- Qué no hace: No es un producto sanitario, no diagnostica nada y no sustituye el consejo de tu médico. No dice si un alimento o un lugar es seguro para ti: el escáner solo marca menciones en la etiqueta, puede leer mal u omitir texto, marca también menciones negadas («sin leche») y no detecta trazas ni contaminación cruzada. Comprueba siempre el envase original. No mide lo que hay en el aire: el mapa enseña lugares registrados en OpenStreetMap que pueden ser una fuente de alérgenos, puede estar incompleto, y que un lugar no aparezca no significa que allí no haya alérgenos. No conoce los ingredientes de un restaurante ni confirma que un humedal tenga moho. No hay pronóstico de polen fuera de Europa.
+- Dónde descargarla: https://apps.apple.com/app/id6852147733
+
+## AllergyZone: allergen map, Europe pollen and label scanner
+
+AllergyZone is an iPhone and iPad app that shows you at a glance what is near you that may matter if you have allergies: parks and green spaces, places to eat, farms and other animals, beehives and wetlands. Places come from OpenStreetMap, are grouped by the categories you choose and are listed from the closest to the farthest, within a search radius of 2 to 8 km (about 1 to 5 miles).
+
+- What problem it solves: It answers "what is around me that may matter with my allergy?": it shows on a map places that may be a source of allergens, the expected pollen in Europe and mentions of your allergens on a food label, before you leave home or buy something.
+- Who it is for: People with pollen or food allergies, or intolerances, who want a general guide for everyday life and for travel. It is not a medical device and does not replace your doctor's advice.
+- What makes it different: One app brings together a map of possible sources, the European pollen forecast and a label scanner that runs on the device itself, with no sign-up: your allergies stay on your iPhone or iPad.
+- What is AllergyZone and what does it do? It is an iPhone and iPad app with a map of possible allergen sources near you (parks, restaurants, farms, beehives, wetlands), a 24-hour pollen forecast for Europe and a scanner that looks for your allergens on a food label. It is a general guide, not a medical device.
+- Why does it ask for my location? To find nearby places and the pollen for your area. Approximate coordinates are sent: to OpenStreetMap (about 100 m precision) and to our own server that computes pollen (about 1 km precision) and does not store them. Destinations are searched with Apple Maps. Without location access, the map of your surroundings cannot be filled in.
+- Is there a pollen forecast outside Europe? No, Europe only: the forecast comes from CAMS (Copernicus) and covers Europe. Outside Europe the app shows no pollen; the places map and the scanner work the same.
+- Does the scanner tell me whether a food is safe? No. The scanner recognizes the label text on your device and highlights mentions of EU allergens, buckwheat and your own words, but it can misread or miss text, also flags negated mentions such as "milk-free" and does not detect traces or cross-contact. Always check the original package and, if in doubt, ask the manufacturer.
+- What does AllergyZone Pro include and how much is it? Pro removes the ads and adds nearby alerts and exploring other places before you travel. It costs €2.99/month or €24.99/year in Spain, with 7 days free the first time if Apple offers you the trial. The map, pollen and the scanner are free.
+- How do I cancel the subscription? In iPhone Settings: tap your name, then Subscriptions, AllergyZone and Cancel Subscription, at least 24 hours before it renews. The app cannot cancel it for you.
+- What it does not do: It is not a medical device, it does not diagnose anything and it does not replace your doctor's advice. It does not tell you whether a food or a place is safe for you: the scanner only highlights mentions on the label, can misread or miss text, also flags negated mentions ("milk-free") and does not detect traces or cross-contact. Always check the original package. It does not measure what is in the air: the map shows places listed on OpenStreetMap that may be a source of allergens, may be incomplete, and a place not being shown does not mean there are no allergens there. It does not know a restaurant's ingredients or confirm that a wetland has mold. There is no pollen forecast outside Europe.
+- Where to get it: https://apps.apple.com/app/id6852147733
+
+## Páginas / Pages
+- [AllergyZone (es)](https://cdpoma.github.io/allergyzone/)
+- [AllergyZone (en)](https://cdpoma.github.io/allergyzone/en.html)
+- [Soporte](https://cdpoma.github.io/allergyzone/soporte.html) · [Support](https://cdpoma.github.io/allergyzone/support.html)
+- [Política de privacidad](https://cdpoma.github.io/allergyzone/privacidad.html) · [Privacy policy](https://cdpoma.github.io/allergyzone/privacy.html)
+
+## Contacto / Contact
+gabrielmicovictoria@gmail.com

@@ -1242,4 +1242,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/navymaps/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/navymaps/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/allergyzone/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/allergyzone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/allergyzone/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/allergyzone/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/allergyzone/en.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/allergyzone/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/allergyzone/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/allergyzone/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/allergyzone/soporte.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/allergyzone/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/allergyzone/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/allergyzone/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/allergyzone/support.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/allergyzone/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/allergyzone/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/allergyzone/soporte.html"/>
+  </url>
 </urlset>

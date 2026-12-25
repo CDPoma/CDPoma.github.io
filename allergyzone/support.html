@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AllergyZone — Help and support</title>
+<!-- web-app -->
+<meta name="description" content="AllergyZone help: location, pollen in Europe only, label scanner, restoring purchases, cancelling Pro, nearby alerts and the allergen map.">
+<link rel="canonical" href="https://cdpoma.github.io/allergyzone/support.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/allergyzone/soporte.html">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/allergyzone/support.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/allergyzone/soporte.html">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="robots" content="index,follow">
+<meta name="author" content="Gabriel Micó Victoria">
+<style>
+  :root{
+    --bg:#eef4fb; --ink:#0f1a2e; --ink-light:#55647e;
+    --accent:#1f8a4c; --line:#d9e3f2; --card:#e2ecf8;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0b1322; --ink:#e6eefb; --ink-light:#8fa0bf;
+      --accent:#5fd68f; --line:#1f2d48; --card:#15213a;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#0b1322; --ink:#e6eefb; --ink-light:#8fa0bf;
+    --accent:#5fd68f; --line:#1f2d48; --card:#15213a;
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:680px;margin:0 auto;padding:3rem 1.5rem 5rem}
+  h1{font-size:2.2rem;font-weight:800;margin:0 0 .25rem;letter-spacing:-0.01em}
+  .sub{color:var(--ink-light);margin:0 0 2rem;font-size:1.02rem}
+  h2{font-size:1.2rem;font-weight:700;margin:2rem 0 .5rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.4rem}
+  a{color:var(--accent)}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 2rem;font-size:.95rem}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="idioma" href="soporte.html" hreflang="es" lang="es">Español</a>
+  <h1>AllergyZone: help and support</h1>
+  <p class="sub">Answers to the most common questions.</p>
+  <p class="volver"><a href="https://cdpoma.github.io/allergyzone/en.html">← AllergyZone: what it is and who it is for</a></p>
+  <nav class="enlaces"><a href="en.html">AllergyZone</a> · <a href="privacy.html">Privacy policy</a></nav>
+
+  <h2>Why does AllergyZone ask for my location?</h2>
+  <p>To find nearby places that may be a source of allergens and the pollen for your area. Approximate coordinates are sent: to OpenStreetMap (about 100 meters of precision) and to our server, which computes the pollen (about 1 km) and does not store them. Destinations are searched with Apple Maps. Without location access, the map of your surroundings cannot be filled in; you can grant it in Settings, AllergyZone, Location. Details in the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Why don't I see pollen?</h2>
+  <p>The pollen forecast is for Europe only: it comes from CAMS (Copernicus) and there is no free source for the rest of the world. Outside Europe no pollen is shown; the places map and the scanner work the same. Inside Europe, check that you are online and that you have picked at least one pollen type in your profile.</p>
+
+  <h2>Does the scanner tell me whether a food is safe?</h2>
+  <p>No. The scanner recognizes the label text on your device (the photo and the text are not sent anywhere) and highlights mentions of the 14 allergens that must be declared in the EU, buckwheat and the words you add to your profile. It can misread or miss text, also flags negated mentions such as "milk-free" and does not detect traces or cross-contact. Always check the original package and, if in doubt, ask the manufacturer or a healthcare professional.</p>
+
+  <h2>How do I get a better label reading?</h2>
+  <p>Take the photo in good light, straight on and with the text in focus, or pick a sharp image from your library. If the package lists ingredients in several languages, photograph the part you need to check.</p>
+
+  <h2>How do I restore AllergyZone Pro on another device?</h2>
+  <p>Open the Pro screen and tap "Restore purchases", with the same Apple Account you bought it with. If Apple cannot confirm it right away, try again after a few minutes.</p>
+
+  <h2>How do I cancel AllergyZone Pro?</h2>
+  <p>Cancel it in iPhone Settings: tap your name, then Subscriptions, AllergyZone and Cancel Subscription, at least 24 hours before it renews. The app cannot cancel it for you. Pro costs €2.99 a month or €24.99 a year in Spain, with 7 days free the first time if Apple offers you the trial; other countries see the local App Store price.</p>
+
+  <h2>Why am I not getting nearby alerts?</h2>
+  <p>Alerts are a Pro feature and need notifications turned on and location set to "Always" (Settings, AllergyZone, Location). The app watches up to 20 nearby places in the categories you choose, with the radius you set (100 to 1,000 m) and at most one alert per place every 6 hours. iOS may delay an alert or skip it if you force-quit the app or limit location.</p>
+
+  <h2>Why is a place missing from the map?</h2>
+  <p>The map shows places listed on OpenStreetMap, which may be incomplete or out of date, especially in rural areas: widen the search radius in your profile. A place not being shown does not mean there are no allergens there, and a place being shown does not confirm that there are.</p>
+
+  <h2>Is AllergyZone a medical device?</h2>
+  <p>No. It is a general guide: it does not diagnose, does not measure what is in the air, does not know a restaurant's ingredients and does not tell you whether something is safe for you. It does not replace your doctor's advice.</p>
+
+  <h2>Contact</h2>
+  <p>Questions, bugs or suggestions: <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>. Tell us your iPhone or iPad model, your system version and what you see on screen.</p>
+
+  <div class="foot"><a href="soporte.html">Ayuda y soporte (español)</a> · <a href="privacy.html">Privacy policy</a> · Gabriel Micó Victoria</div>
+</div>
+</body>
+</html>
