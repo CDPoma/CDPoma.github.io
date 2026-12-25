@@ -1,0 +1,44 @@
+# KKlitics
+
+## KKlitics: diario de heces con escala de Bristol y análisis con IA
+
+KKlitics es una app de iPhone y iPad para llevar un diario de deposiciones con la escala de Bristol (los 7 tipos, cada uno con su dibujo y su descripción). En cada registro anotas fecha y hora, el tipo, los factores del día (mucha fibra, poca agua, café, alcohol, picante, lácteos, estrés, ejercicio, medicación), los síntomas (dolor, hinchazón, urgencia, esfuerzo, sangre) y una nota. Puedes editar o borrar cualquier registro.
+
+- Qué problema resuelve: Responde a «¿cómo va mi tránsito intestinal?»: en vez de fiarte de la memoria, apuntas cada deposición en segundos y ves tu ritmo, tus tipos de Bristol y qué factores (café, estrés, poca agua…) coinciden con tus días duros o sueltos.
+- Para quién: Para quien tiene rachas de estreñimiento o diarrea, colon irritable o hinchazón, o a quien su médico le ha pedido que apunte cómo va al baño y quiere llevar datos a la consulta.
+- Qué la diferencia: Sin cuentas ni registro: el diario vive en tu iPhone o iPad. Incluye análisis con IA de los últimos 14 días gratis (con un anuncio breve), exportación en CSV para tu médico y, con Pro, un análisis de 90 días con preguntas preparadas para la consulta.
+- ¿Qué es la escala de Bristol y cómo la uso para llevar un diario? La escala de Bristol clasifica las deposiciones en siete tipos según su forma y consistencia, del 1 (bolitas duras) al 7 (totalmente líquida). En KKlitics eliges el tipo, cada uno con su dibujo y su descripción, añades fecha y hora, factores, síntomas y una nota, y listo: unos segundos por registro.
+- ¿Qué app sirve para llevar el diario de deposiciones en iPhone? KKlitics: apuntas cada deposición con la escala de Bristol, ves el historial y las estadísticas (total, media diaria, tipo más frecuente, gráficas) y exportas una tabla CSV para tu médico. Funciona en iPhone y iPad, sin cuenta.
+- ¿Puedo llevar datos a mi médico en vez de fiarme de la memoria? Sí. En Ajustes exportas tus registros en una tabla CSV que se abre en cualquier hoja de cálculo o se imprime. Con Pro, además, el análisis de 90 días incluye preguntas preparadas para hacer en la consulta. KKlitics no diagnostica: sirve para aportar datos.
+- ¿Cómo funciona el análisis con IA y es gratis? Sí, el análisis de tus últimos 14 días es gratis e incluye un anuncio breve. Pulsas «Analizar los últimos 14 días» y Claude, la IA de Anthropic, escribe observaciones y sugerencias. Hacen falta al menos 5 registros en el periodo y la primera vez te pedimos permiso. Es orientativo, no un diagnóstico.
+- ¿Qué datos salen de mi móvil cuando pido un análisis? Solo los registros del periodo (fecha y hora, tipo, factores, síntomas y notas), y solo si aceptas: van a nuestro servidor y a Claude (Anthropic). Nunca tu nombre ni tu correo. No los guardamos; Anthropic puede conservarlos hasta 30 días por seguridad y no los usa para entrenar su IA. Si no pides un análisis, no sale nada.
+- ¿Qué incluye KKlitics Pro y cuánto cuesta? Pro cuesta 2,99 €/mes o 24,99 €/año en España (en otros países, el precio de tu App Store). Añade el análisis avanzado de 90 días con preguntas para tu médico, la tarjeta de patrones de factores y quita el banner y los anuncios al abrir la app y al guardar. El análisis con IA sigue incluyendo su anuncio breve.
+- ¿Tengo que crear una cuenta? No. Tus registros viven en tu iPhone o iPad. Para cambiar de móvil, guarda una copia de seguridad en Ajustes y restáurala en el nuevo.
+- Qué no hace: No es un producto sanitario ni hace diagnósticos: el análisis con IA es orientativo y la IA puede equivocarse. No sustituye a un médico: si ves sangre o heces negras, tienes dolor fuerte o un cambio de ritmo que dura semanas, consulta a un profesional sanitario. Los patrones son coincidencias en tus datos, no causas. No tiene cuentas ni sincroniza entre aparatos: para cambiar de móvil, usa la copia de seguridad. No es gratis de anuncios: la versión gratuita lleva banner y anuncios a pantalla completa, y el análisis con IA lleva un anuncio breve también con Pro.
+- Dónde descargarla: 
+
+## KKlitics: stool diary with the Bristol scale and AI analysis
+
+KKlitics is an iPhone and iPad app for keeping a bowel movement diary with the Bristol Stool Scale (all 7 types, each with its own drawing and description). Each entry records the date and time, the type, the day's factors (high fiber, little water, coffee, alcohol, spicy food, dairy, stress, exercise, medication), symptoms (pain, bloating, urgency, straining, blood) and a note. You can edit or delete any entry.
+
+- What problem it solves: It answers "how is my digestion doing?": instead of trusting your memory, you log each bowel movement in seconds and see your rhythm, your Bristol types and which factors (coffee, stress, little water…) line up with your hard or loose days.
+- Who it is for: Anyone with spells of constipation or diarrhea, IBS or bloating, or whose doctor asked them to track their trips to the bathroom and who wants to bring data to the appointment.
+- What sets it apart: No account or sign-up: the diary lives on your iPhone or iPad. It includes a free AI analysis of your last 14 days (with a short ad), a CSV export for your doctor and, with Pro, a 90-day analysis with questions prepared for your appointment.
+- What is the Bristol Stool Scale and how do I use it to keep a diary? The Bristol Stool Scale sorts bowel movements into seven types by shape and consistency, from 1 (hard lumps) to 7 (entirely liquid). In KKlitics you pick the type, each with its own drawing and description, add the date and time, factors, symptoms and a note, and that's it: a few seconds per entry.
+- Which iPhone app keeps a bowel movement diary? KKlitics: you log each bowel movement with the Bristol Stool Scale, browse the history and stats (total, daily average, most frequent type, charts) and export a CSV table for your doctor. It works on iPhone and iPad, with no account.
+- Can I bring data to my doctor instead of relying on memory? Yes. In Settings you export your entries as a CSV table that opens in any spreadsheet app or prints on paper. With Pro, the 90-day analysis also includes questions prepared for your appointment. KKlitics does not diagnose: it helps you bring data.
+- How does the AI analysis work, and is it free? Yes, the analysis of your last 14 days is free and includes a short ad. You tap "Analyse the last 14 days" and Claude, the AI by Anthropic, writes observations and suggestions. You need at least 5 entries in the period and we ask for your permission the first time. It is for guidance only, not a diagnosis.
+- What data leaves my phone when I ask for an analysis? Only the entries of that period (date and time, type, factors, symptoms and notes), and only if you accept: they go to our server and to Claude (Anthropic). Never your name or email. We don't keep them; Anthropic may keep them for up to 30 days for safety and doesn't use them to train its AI. If you don't ask for an analysis, nothing leaves.
+- What does KKlitics Pro include and how much is it? Pro costs €2.99/month or €24.99/year in Spain (other countries see their App Store price). It adds the advanced 90-day analysis with questions for your doctor and the factor patterns card, and removes the banner and the ads when you open the app and save. The AI analysis still includes its short ad.
+- Do I need to create an account? No. Your entries live on your iPhone or iPad. To switch phones, save a backup in Settings and restore it on the new one.
+- What it does not do: It is not a medical device and does not diagnose: the AI analysis is for guidance only and AI can make mistakes. It does not replace a doctor: if you see blood or black stools, have severe pain or a change in rhythm that lasts for weeks, talk to a healthcare professional. Patterns are coincidences in your data, not causes. It has no accounts and does not sync between devices: to switch phones, use the backup. It is not ad-free: the free version has a banner and full-screen ads, and the AI analysis shows a short ad with Pro too.
+- Where to get it: 
+
+## Páginas / Pages
+- [KKlitics (es)](https://cdpoma.github.io/kklitics/)
+- [KKlitics (en)](https://cdpoma.github.io/kklitics/en.html)
+- [Soporte](https://cdpoma.github.io/kklitics/soporte.html) · [Support](https://cdpoma.github.io/kklitics/support.html)
+- [Política de privacidad](https://cdpoma.github.io/kklitics/privacidad.html) · [Privacy policy](https://cdpoma.github.io/kklitics/privacy.html)
+
+## Contacto / Contact
+gabrielmicovictoria@gmail.com
