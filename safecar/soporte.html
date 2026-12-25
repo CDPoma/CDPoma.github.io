@@ -1,107 +1,122 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SafeCar — Soporte y privacidad</title>
+<title>ItSafe: soporte</title>
+<meta name="description" content="Ayuda de ItSafe: empezar un trayecto, añadir a tu gente, códigos, alertas, suscripción Pro, borrar la cuenta y contacto.">
+<link rel="canonical" href="https://cdpoma.github.io/safecar/soporte.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/safecar/soporte.html">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/safecar/support.html">
 <style>
   :root{
     --bg:#f6f8fc; --surface:#ffffff; --ink:#12182b; --ink-light:#5b6580;
-    --accent:#0c74c9; --line:#e4e9f4; --card:#eef3fb;
+    --accent:#0b7a53; --line:#e0e6f0; --card:#eef3fb;
   }
   @media (prefers-color-scheme: dark){
-    :root:not([data-theme="light"]){
-      --bg:#0a0f1c; --surface:#111827; --ink:#e7ecf7; --ink-light:#8b96b5;
-      --accent:#4fb6fa; --line:#1d2842; --card:#16213a;
+    :root{
+      --bg:#0a0f1c; --surface:#111827; --ink:#e7ecf7; --ink-light:#9aa5c2;
+      --accent:#34d399; --line:#1d2842; --card:#16213a;
     }
   }
-  :root[data-theme="dark"]{
-    --bg:#0a0f1c; --surface:#111827; --ink:#e7ecf7; --ink-light:#8b96b5;
-    --accent:#4fb6fa; --line:#1d2842; --card:#16213a;
-  }
   *{box-sizing:border-box}
-  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
-  .wrap{max-width:680px;margin:0 auto;padding:3rem 1.5rem 5rem}
-  h1{font-size:2.4rem;font-weight:800;margin:0 0 .25rem;text-wrap:balance;letter-spacing:-0.01em}
-  .sub{color:var(--ink-light);margin:0 0 2.5rem;font-size:1.05rem}
-  h2{font-size:1.3rem;font-weight:700;margin:2.2rem 0 .6rem}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+  .wrap{max-width:720px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+  nav{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;margin:0 0 2rem;font-size:.95rem}
+  h1{font-size:2.1rem;font-weight:800;margin:0 0 .25rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.2}
+  .sub{color:var(--ink-light);margin:0 0 2rem;font-size:1.05rem}
+  h2{font-size:1.3rem;font-weight:700;margin:2.4rem 0 .6rem;line-height:1.3}
+  h3{font-size:1.05rem;font-weight:700;margin:1.4rem 0 .3rem}
   p{margin:0 0 1rem}
-  ul{margin:0 0 1rem;padding-left:1.3rem}
-  li{margin-bottom:.4rem}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.6rem;margin:0 0 1.4rem}
-  a{color:var(--accent)}
-  code{background:var(--card);padding:.1em .4em;border-radius:4px;font-size:.9em}
-  table{width:100%;border-collapse:collapse;font-size:.95rem;margin:0 0 1rem}
-  th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
-  th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  ul,ol{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.45rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.4rem;margin:0 0 1.4rem}
+  .card :last-child{margin-bottom:0}
+  a{color:var(--accent);overflow-wrap:anywhere}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.95rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
   .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>SafeCar</h1>
-  <p class="sub">Soporte y privacidad</p>
+  <nav><a href="privacidad.html">Privacidad</a><a href="support.html" hreflang="en" lang="en">English</a></nav>
+  <h1>Soporte de ItSafe</h1>
+  <p class="sub">Ayuda y contacto</p>
 
   <div class="card">
-    <p><strong>Resumen rápido:</strong> SafeCar detecta si has tenido un accidente y avisa a las personas que tú elijas, con tu posición. Para eso necesita saber dónde estás mientras conduces. Esa información se usa solo para eso, se comparte solo con los contactos que tú añades, y puedes borrarla entera cuando quieras.</p>
+    <p><strong>ItSafe no es un servicio de emergencias.</strong> Avisa a tu gente y te deja la llamada al 112 a un toque, pero no puede llamar sola. Si estás en peligro, llama al 112 o al número de emergencias de tu país.</p>
   </div>
 
-  <h2>Qué hace la app</h2>
-  <p>SafeCar vigila tu viaje en segundo plano. Si detecta un impacto —por el acelerómetro del teléfono, por el sonido, o por la información del vehículo si tienes un adaptador OBD2 conectado— te da unos segundos para cancelar la alarma. Si no cancelas, avisa a tus contactos de emergencia con tu última posición conocida. También lleva el ordenador de a bordo: kilómetros, consumo y avisos de mantenimiento.</p>
+  <h2>Contacto</h2>
+  <p>¿Dudas, fallos o sugerencias? Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>. Cuéntanos qué iPhone tienes, su versión de iOS y qué estabas haciendo. No mandes nunca tu contraseña ni tu código.</p>
 
-  <h2>Qué datos se recogen</h2>
-  <table>
-    <thead><tr><th>Dato</th><th>Para qué</th><th>Dónde va</th></tr></thead>
-    <tbody>
-      <tr><td>Correo electrónico y contraseña</td><td>Crear tu cuenta y que tu familia pueda vincularse contigo</td><td>Supabase (servidor de la app)</td></tr>
-      <tr><td>Ubicación, también en segundo plano</td><td>Saber dónde estás si hay un accidente, y calcular el recorrido del viaje</td><td>Se procesa en el teléfono; solo se envía al servidor si salta una alerta o si guardas el viaje</td></tr>
-      <tr><td>Datos del vehículo por OBD2</td><td>Velocidad, revoluciones, consumo y códigos de avería que muestra el ordenador de a bordo</td><td>Se procesa en el teléfono; los kilómetros y el mantenimiento se guardan en tu cuenta</td></tr>
-      <tr><td>Micrófono</td><td>Detectar el ruido de un impacto</td><td><strong>No sale del teléfono.</strong> El audio se analiza en el momento y se descarta; no se graba, ni se guarda, ni se envía a ningún sitio</td></tr>
-      <tr><td>Teléfonos de tus contactos de emergencia</td><td>Poder avisarles si tienes un accidente</td><td>Tu cuenta, y el SMS de aviso cuando salta la alerta</td></tr>
-    </tbody>
-  </table>
+  <h2>Empezar</h2>
+  <ol>
+    <li>Crea tu cuenta con tu correo y acepta los permisos.</li>
+    <li>Toca tu perfil (arriba a la derecha) &gt; «Quién te cuida» y comparte tu código con alguien de confianza.</li>
+    <li>Esa persona instala ItSafe, crea su cuenta y, en «Mi gente», toca «Cuidar de alguien con su código» y lo escribe.</li>
+    <li>Acepta su solicitud en «Quién te cuida». Desde ese momento recibe tus avisos.</li>
+    <li>En «Yo», elige «De camino a casa» o «Me voy de viaje», cómo te mueves y cada cuántos minutos quieres confirmar, y pulsa «Iniciar». La primera vez creas tu código de 4 cifras.</li>
+    <li>Deja ItSafe abierta: la pantalla se queda encendida con el brillo a cero y puedes guardar el móvil. Al llegar, pulsa «He llegado» y pon tu código.</li>
+  </ol>
 
-  <h2>Qué NO se hace</h2>
+  <h2>Preguntas frecuentes</h2>
+
+  <h3>¿Qué pasa si no pongo el código?</h3>
+  <p>Hay un margen de unos 90 segundos. Después, tu gente recibe un aviso con tu posición, y si sigues sin ponerlo el aviso sube de gravedad. Pon tu código para decirles que estás bien. Conduciendo o en moto no te lo pide en marcha, sino cuando paras.</p>
+
+  <h3>He olvidado mi código</h3>
+  <p>En el teclado del código, toca «¿Lo has olvidado?» y escribe la contraseña de tu cuenta para crear uno nuevo.</p>
+
+  <h3>He olvidado mi contraseña</h3>
+  <p>En la pantalla de entrada, toca «¿Has olvidado la contraseña?». Te llegará un enlace al correo; mira también en no deseado.</p>
+
+  <h3>¿Para qué sirve el código de emergencia?</h3>
+  <p>Es un segundo código por si alguien te obliga a poner el tuyo. La pantalla dice que es correcto, pero tu gente recibe en silencio un aviso grave con tu posición.</p>
+
+  <h3>¿Qué hago si salta una alerta y estoy bien?</h3>
+  <p>Tienes 25 segundos para cancelarla. A pie o de pasajero, con tu código; conduciendo o en moto, también tocando la pantalla. Si ya se ha enviado, pon tu código y tu gente sabrá que estás bien.</p>
+
+  <h3>Mi gente no recibe los avisos</h3>
   <ul>
-    <li>No se vende ni se cede tu ubicación a nadie, ni a anunciantes, ni a aseguradoras, ni a terceros de ningún tipo.</li>
-    <li>No se graba audio. El micrófono se usa para reconocer un patrón de sonido en el instante y nada más.</li>
-    <li>No se rastrea tu posición cuando no estás conduciendo. El seguimiento arranca al empezar un viaje y se para al terminarlo.</li>
-    <li>No se comparte tu posición con nadie salvo con los contactos de emergencia que tú hayas añadido, y solo cuando salta una alerta.</li>
+    <li>Comprueba que aparece en «Quién te cuida» como aceptada, no como solicitud pendiente.</li>
+    <li>Pídele que abra ItSafe, inicie sesión y tenga las notificaciones activadas en Ajustes &gt; Notificaciones &gt; ItSafe.</li>
+    <li>Revisa que su móvil tenga conexión y que un modo de concentración no esté silenciando ItSafe.</li>
   </ul>
 
-  <h2>Servicios de terceros</h2>
-  <table>
-    <thead><tr><th>Servicio</th><th>Para qué</th></tr></thead>
-    <tbody>
-      <tr><td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a></td><td>Tu cuenta, tus vehículos, tus viajes y las alertas de accidente. Es la base de datos de la app.</td></tr>
-      <tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Firebase</a></td><td>Notificaciones push a los familiares vinculados.</td></tr>
-      <tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a></td><td>Banner de publicidad en la versión gratuita. No recibe tu ubicación ni ningún dato del vehículo.</td></tr>
-      <tr><td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> + Apple / Google</td><td>Gestiona la compra opcional que desbloquea el OBD2 y quita los anuncios.</td></tr>
-    </tbody>
-  </table>
+  <h3>La app no detecta nada o dice que falta la ubicación</h3>
+  <p>En Ajustes &gt; ItSafe, pon Ubicación en «Siempre» con «Ubicación exacta», y activa Movimiento y forma física, Micrófono y Notificaciones. La detección usa los sensores del móvil y puede fallar: no te fíes solo de ella.</p>
 
-  <h2>Permisos</h2>
+  <h3>¿Quién ve dónde estoy?</h3>
+  <p>Solo la gente que has aceptado, y en directo solo si dejas activado «Compartir mi posición en directo». Si lo apagas, la ven únicamente cuando salta un aviso. Más detalle en la <a href="privacidad.html">política de privacidad</a>.</p>
+
+  <h3>¿Cómo funcionan las fotos de seguridad?</h3>
+  <p>Son opcionales y vienen apagadas. Se activan en tu perfil &gt; «Fotos de seguridad». Tu gente solo las ve si el trayecto pasa a alarma y se borran a los 30 días.</p>
+
+  <h3>No encuentro mi adaptador OBD2</h3>
+  <p>ItSafe funciona con adaptadores OBD2 Bluetooth de bajo consumo (BLE). Enchúfalo, da el contacto y búscalo desde tu perfil &gt; «Mis dispositivos», no desde los Ajustes del iPhone. El adaptador no hace falta para los avisos.</p>
+
+  <h3>¿Y el Apple Watch?</h3>
+  <p>Con el iPhone cerca, el reloj te enseña la alerta y te deja pedir ayuda. Si el trayecto lleva código, para cancelarla ponlo en el iPhone. Ver el estado del trayecto y el botón SOS del reloj son de Pro.</p>
+
+  <h2>Anuncios y suscripción ItSafe Pro</h2>
+  <p>Toda la seguridad se puede usar sin pagar, con anuncios: un banner y un anuncio corto antes de empezar un trayecto, de compartir tu código o de unirte a alguien. Nunca salen durante una alerta. Pro quita todos los anuncios y añade los datos del coche.</p>
   <ul>
-    <li><code>Ubicación, incluida en segundo plano</code> — para poder avisar de dónde estás si tienes un accidente con la pantalla apagada. Sin este permiso la función de emergencia no puede funcionar.</li>
-    <li><code>Micrófono</code> — para detectar el ruido de un impacto. No se graba nada.</li>
-    <li><code>Bluetooth</code> — para hablar con el adaptador OBD2 del coche.</li>
-    <li><code>Enviar SMS</code> (solo Android) — para avisar a tus contactos si no hay datos móviles. En iPhone esto no es posible y el aviso va solo por internet.</li>
-    <li><code>Notificaciones</code> — para la cuenta atrás de la alarma y los avisos de mantenimiento.</li>
+    <li><strong>Suscribirte:</strong> pulsa «Iniciar» y, en la pantalla del anuncio, «Hacerme Pro». Verás el precio de tu país, mensual o anual, antes de confirmar.</li>
+    <li><strong>Prueba gratis:</strong> si te corresponde, la app te enseña cuántos días son y cuándo sería el primer cobro. Para no pagar, cancela al menos 24 horas antes de que acabe.</li>
+    <li><strong>Cancelar:</strong> Ajustes &gt; tu nombre &gt; Suscripciones &gt; ItSafe. Sigues con Pro hasta el final del periodo pagado. <a href="https://support.apple.com/es-es/118428" target="_blank" rel="noopener">Cómo cancelar una suscripción</a>.</li>
+    <li><strong>Recuperar tu compra:</strong> en la pantalla de Pro, toca «Restaurar compras» con la misma cuenta de Apple.</li>
+    <li><strong>Reembolsos:</strong> los gestiona Apple en <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</li>
   </ul>
+  <p>Condiciones: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">contrato de licencia estándar de Apple (EULA)</a>.</p>
 
-  <h2>Cuánto se guarda y cómo se borra</h2>
-  <p>Tus viajes y alertas se guardan mientras tengas la cuenta abierta. Puedes borrar cualquier viaje desde la app, y puedes pedir la eliminación completa de tu cuenta y de todo lo asociado escribiendo a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>. Se elimina todo en un plazo máximo de 30 días.</p>
+  <h2>Borrar tu cuenta</h2>
+  <p>Perfil &gt; «Eliminar mi cuenta» &gt; escribe BORRAR &gt; confirma. Se borran tus trayectos, vehículos, alertas, fotos y vínculos. No cancela la suscripción: hazlo aparte en Ajustes. Todos los detalles, <a href="privacidad.html#borrar">aquí</a>.</p>
 
-  <h2>Privacidad infantil</h2>
-  <p>SafeCar está pensada para personas con permiso de conducir y no está dirigida a menores. No se recogen datos de menores de edad a sabiendas.</p>
-
-  <h2>Aviso importante</h2>
-  <p>SafeCar es una ayuda, no un sistema de emergencia homologado. La detección de accidentes puede fallar, tanto por no detectar un impacto real como por saltar sin motivo. No sustituye a llamar al 112. No dependas de ella como único medio de auxilio.</p>
-
-  <h2>Contacto y soporte</h2>
-  <p>¿Dudas, fallos o sugerencias? Escribe a <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovictoria@gmail.com</a>.</p>
-
-  <div class="foot">SafeCar v1.0 · Vigente desde 2026-09-09 · Gabriel Micó Victoria</div>
+  <div class="foot">ItSafe para iPhone, iPad y Apple Watch · Gabriel Micó Victoria · Actualizada el 25 de diciembre de 2026</div>
 </div>
 </body>
 </html>
