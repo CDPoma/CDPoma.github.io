@@ -8,19 +8,24 @@
 </head>
 <body>
 <h1>ItsObjective: privacy policy</h1>
-<p>Last updated: 25 December 2026.</p>
+<p>Last updated: 26 December 2026.</p>
+<p>It covers iPhone, iPad and Windows. What is specific to the Windows version is in <a href="#windows">its own section</a>.</p>
 <h2>No accounts</h2>
 <p>There is no sign-up. Saved stories, topics and the outlets you turn off stay only on your device; deleting the app deletes them.</p>
 <h2>News</h2>
 <p>The app requests news directly from each outlet through its RSS feeds. Each outlet receives your IP address, as with any visit to its website. Opening a story takes you to the outlet’s site, which has its own policy.</p>
 <h2>AI analysis</h2>
 <p>When you tap “Analyze”, the app sends our server (Supabase) the public headlines and excerpts of that story, a random installation identifier and, if you have Pro, the anonymous purchase identifier, to count analyses and check the subscription. The text is written by Anthropic’s Claude model, which receives only the story and outlet data, nothing about you. If you watch an ad to open it, Google tells our server the ad was seen. The usage log is deleted after 30 days.</p>
-<h2>Translation</h2>
+<h2>Translation (iPhone and iPad)</h2>
 <p>Translation is done by your iPhone or iPad with Apple’s translator: the text never leaves your device.</p>
-<h2>Ads</h2>
+<h2>Ads (iPhone and iPad)</h2>
 <p>The free version shows ads from Google AdMob and partner networks, which may use device identifiers and technical data according to your choice in the consent form and in the iOS tracking permission. Where the law requires it, you can change your choice in Settings, under “Ad privacy”. Pro has no ads.</p>
-<h2>Purchases and usage statistics</h2>
+<h2>Purchases and usage statistics (iPhone and iPad)</h2>
 <p>Subscriptions are billed by Apple and managed by RevenueCat with an anonymous identifier. With your consent, Firebase Analytics (Google) counts app usage data, without the advertising identifier.</p>
+<h2 id="windows">Windows version</h2>
+<p>On Windows there are no ads, purchases, subscriptions or translator. News is requested directly from each outlet.</p>
+<p>When you click “Analyze”, the app sends our server (Supabase) the public headlines and excerpts of that story and a random installation identifier. To limit the number of analyses, the server also stores a fingerprint of your IP address computed with its own key (not the address itself). The usage log, including that fingerprint, is deleted after 30 days.</p>
+<p>Anonymous usage statistics (Google Analytics 4: a random number per installation, that the app was opened, the language, the system and the app version) are sent only if you allow them when the app asks, and you can change this in Settings. Google receives the IP address, as with any connection. No advertising identifier.</p>
 <h2>Children</h2>
 <p>The app is not directed at children under 13.</p>
 <h2>Your rights and contact</h2>
