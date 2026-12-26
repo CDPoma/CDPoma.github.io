@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BikeFuel — Contraseña nueva</title>
+<title>BikeFuel — New password</title>
 <style>
   :root{
     --bg:#f6f8f1; --surface:#ffffff; --ink:#131a12; --ink-light:#5a6556;
@@ -55,7 +55,6 @@
     th,td{padding:.45rem .35rem;font-size:.88rem}
   }
 
-  .en{display:block;color:var(--ink-light);font-size:.9em;margin-top:.15rem;font-weight:400}
   label{display:block;font-weight:600;margin:1rem 0 .3rem}
   input[type=password],input[type=text]{width:100%;font:inherit;padding:.7rem .8rem;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
   input:focus-visible,button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
@@ -63,47 +62,275 @@
   button.principal:disabled{opacity:.55;cursor:not-allowed}
   .oculto{display:none !important}
   .error{color:var(--danger);font-weight:600;margin:.8rem 0 0}
-  .error .en{color:var(--danger);opacity:.85;font-weight:400}
   .tecnico{font-size:.85rem;color:var(--ink-light);overflow-wrap:anywhere;margin-top:.4rem}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>BikeFuel</h1>
-  <p class="sub">Contraseña nueva<span class="en">New password</span></p>
+  <p class="sub" data-t="sub">New password</p>
 
   <!-- Estado: comprobando el enlace -->
   <div id="vista-cargando" class="card">
-    <p>Comprobando el enlace…<span class="en">Checking the link…</span></p>
+    <p data-t="comprobando">Checking the link…</p>
   </div>
 
   <!-- Estado: enlace inválido, caducado o sin token. Aquí no se enseña el formulario -->
   <div id="vista-invalido" class="card peligro oculto">
-    <p id="invalido-es"></p>
-    <p id="invalido-en" class="en"></p>
+    <p id="invalido"></p>
     <p id="invalido-tecnico" class="tecnico oculto"></p>
   </div>
 
   <!-- Estado: formulario -->
   <form id="vista-form" class="oculto" novalidate autocomplete="off">
     <div class="card">
-      <p>Elige tu contraseña nueva. Tiene que tener al menos 6 caracteres.<span class="en">Choose your new password. It must be at least 6 characters long.</span></p>
+      <p data-t="elige">Choose your new password. It must be at least 6 characters long.</p>
     </div>
-    <label for="pw1">Contraseña nueva<span class="en">New password</span></label>
+    <label for="pw1" data-t="pw1">New password</label>
     <input id="pw1" type="password" autocomplete="new-password" minlength="6" required>
-    <label for="pw2">Repite la contraseña<span class="en">Repeat the password</span></label>
+    <label for="pw2" data-t="pw2">Repeat the password</label>
     <input id="pw2" type="password" autocomplete="new-password" minlength="6" required>
     <div id="form-error" class="error oculto" role="alert"></div>
-    <button id="btn" type="submit" class="principal">Guardar contraseña · Save password</button>
+    <button id="btn" type="submit" class="principal" data-t="boton">Save password</button>
   </form>
 
   <!-- Estado: hecho -->
   <div id="vista-ok" class="card oculto">
-    <p><strong>Listo: tu contraseña ya está cambiada.</strong> Vuelve a la app de BikeFuel y entra con la contraseña nueva.<span class="en"><strong>Done: your password has been changed.</strong> Go back to the BikeFuel app and sign in with the new password.</span></p>
+    <p><strong data-t="listo">Done: your password has been changed.</strong> <span data-t="vuelve">Go back to the BikeFuel app and sign in with the new password.</span></p>
   </div>
 
-  <div class="foot">BikeFuel · <a href="soporte.html">Soporte y privacidad</a> · <a href="support.html">Support and privacy</a><br>Última actualización: 16 de octubre de 2026 · Last updated: 16 October 2026</div>
+  <div class="foot">BikeFuel · <a id="soporte" href="support.html" data-t="soporte">Support and privacy</a><br><span data-t="actualizado">Last updated: 26 December 2026</span></div>
 </div>
+<script>
+// Un solo idioma, el primero del navegador que la app tenga (los mismos nueve); si ninguno, inglés. Va en un script aparte para
+// que la página salga traducida aunque la librería de abajo no cargue.
+const TEXTOS = {
+ "es": {
+  "titulo": "BikeFuel — Contraseña nueva",
+  "sub": "Contraseña nueva",
+  "comprobando": "Comprobando el enlace…",
+  "elige": "Elige tu contraseña nueva. Tiene que tener al menos 6 caracteres.",
+  "pw1": "Contraseña nueva",
+  "pw2": "Repite la contraseña",
+  "boton": "Guardar contraseña",
+  "guardando": "Guardando…",
+  "listo": "Listo: tu contraseña ya está cambiada.",
+  "vuelve": "Vuelve a la app de BikeFuel y entra con la contraseña nueva.",
+  "soporte": "Soporte y privacidad",
+  "actualizado": "Última actualización: 26 de diciembre de 2026",
+  "caducado": "El enlace ha caducado o ya se ha usado. Pide otro desde la app.",
+  "sinToken": "Este enlace se pide desde la app: abre BikeFuel, pulsa «¿Has olvidado la contraseña?» y te llegará un correo con el enlace.",
+  "distinta": "La contraseña nueva tiene que ser distinta de la anterior.",
+  "corta": "La contraseña es demasiado corta: mínimo 6 caracteres.",
+  "debil": "Esa contraseña es demasiado fácil de adivinar. Prueba con otra.",
+  "red": "No hay conexión con el servidor. Comprueba tu internet e inténtalo de nuevo.",
+  "fallo": "No se ha podido guardar la contraseña.",
+  "corta6": "La contraseña tiene que tener al menos 6 caracteres.",
+  "noCoinciden": "Las dos contraseñas no coinciden."
+ },
+ "en": {
+  "titulo": "BikeFuel — New password",
+  "sub": "New password",
+  "comprobando": "Checking the link…",
+  "elige": "Choose your new password. It must be at least 6 characters long.",
+  "pw1": "New password",
+  "pw2": "Repeat the password",
+  "boton": "Save password",
+  "guardando": "Saving…",
+  "listo": "Done: your password has been changed.",
+  "vuelve": "Go back to the BikeFuel app and sign in with the new password.",
+  "soporte": "Support and privacy",
+  "actualizado": "Last updated: 26 December 2026",
+  "caducado": "The link has expired or has already been used. Request a new one from the app.",
+  "sinToken": "This link is requested from the app: open BikeFuel, tap “Forgot your password?” and you will get an email with the link.",
+  "distinta": "The new password must be different from the old one.",
+  "corta": "The password is too short: minimum 6 characters.",
+  "debil": "That password is too easy to guess. Try another one.",
+  "red": "Could not reach the server. Check your connection and try again.",
+  "fallo": "The password could not be saved.",
+  "corta6": "The password must be at least 6 characters long.",
+  "noCoinciden": "The two passwords do not match."
+ },
+ "pt": {
+  "titulo": "BikeFuel — Nova senha",
+  "sub": "Nova senha",
+  "comprobando": "Verificando o link…",
+  "elige": "Escolha a sua nova senha. Ela precisa ter pelo menos 6 caracteres.",
+  "pw1": "Nova senha",
+  "pw2": "Repita a senha",
+  "boton": "Salvar senha",
+  "guardando": "Salvando…",
+  "listo": "Pronto: a sua senha foi alterada.",
+  "vuelve": "Volte ao app BikeFuel e entre com a nova senha.",
+  "soporte": "Suporte e privacidade",
+  "actualizado": "Última atualização: 26 de dezembro de 2026",
+  "caducado": "O link expirou ou já foi usado. Peça outro pelo app.",
+  "sinToken": "Este link é pedido pelo app: abra o BikeFuel, toque em «Esqueceu a senha?» e você receberá um e-mail com o link.",
+  "distinta": "A nova senha precisa ser diferente da anterior.",
+  "corta": "A senha é curta demais: mínimo de 6 caracteres.",
+  "debil": "Essa senha é fácil demais de adivinhar. Tente outra.",
+  "red": "Sem conexão com o servidor. Verifique a internet e tente de novo.",
+  "fallo": "Não foi possível salvar a senha.",
+  "corta6": "A senha precisa ter pelo menos 6 caracteres.",
+  "noCoinciden": "As duas senhas não coincidem."
+ },
+ "de": {
+  "titulo": "BikeFuel — Neues Passwort",
+  "sub": "Neues Passwort",
+  "comprobando": "Link wird geprüft…",
+  "elige": "Wähle dein neues Passwort. Es muss mindestens 6 Zeichen lang sein.",
+  "pw1": "Neues Passwort",
+  "pw2": "Passwort wiederholen",
+  "boton": "Passwort speichern",
+  "guardando": "Wird gespeichert…",
+  "listo": "Fertig: Dein Passwort wurde geändert.",
+  "vuelve": "Geh zurück zur BikeFuel-App und melde dich mit dem neuen Passwort an.",
+  "soporte": "Support und Datenschutz",
+  "actualizado": "Zuletzt aktualisiert: 26. Dezember 2026",
+  "caducado": "Der Link ist abgelaufen oder wurde schon benutzt. Fordere in der App einen neuen an.",
+  "sinToken": "Diesen Link forderst du in der App an: Öffne BikeFuel, tippe auf „Passwort vergessen?“ und du bekommst eine E-Mail mit dem Link.",
+  "distinta": "Das neue Passwort muss sich vom alten unterscheiden.",
+  "corta": "Das Passwort ist zu kurz: mindestens 6 Zeichen.",
+  "debil": "Dieses Passwort ist zu leicht zu erraten. Nimm ein anderes.",
+  "red": "Der Server ist nicht erreichbar. Prüfe deine Verbindung und versuche es noch einmal.",
+  "fallo": "Das Passwort konnte nicht gespeichert werden.",
+  "corta6": "Das Passwort muss mindestens 6 Zeichen lang sein.",
+  "noCoinciden": "Die beiden Passwörter stimmen nicht überein."
+ },
+ "fr": {
+  "titulo": "BikeFuel — Nouveau mot de passe",
+  "sub": "Nouveau mot de passe",
+  "comprobando": "Vérification du lien…",
+  "elige": "Choisissez votre nouveau mot de passe. Il doit comporter au moins 6 caractères.",
+  "pw1": "Nouveau mot de passe",
+  "pw2": "Répétez le mot de passe",
+  "boton": "Enregistrer le mot de passe",
+  "guardando": "Enregistrement…",
+  "listo": "C’est fait : votre mot de passe a été modifié.",
+  "vuelve": "Revenez dans l’app BikeFuel et connectez-vous avec le nouveau mot de passe.",
+  "soporte": "Assistance et confidentialité",
+  "actualizado": "Dernière mise à jour : 26 décembre 2026",
+  "caducado": "Le lien a expiré ou a déjà été utilisé. Demandez-en un autre depuis l’app.",
+  "sinToken": "Ce lien se demande depuis l’app : ouvrez BikeFuel, touchez « Mot de passe oublié ? » et vous recevrez un e-mail avec le lien.",
+  "distinta": "Le nouveau mot de passe doit être différent de l’ancien.",
+  "corta": "Le mot de passe est trop court : 6 caractères minimum.",
+  "debil": "Ce mot de passe est trop facile à deviner. Essayez-en un autre.",
+  "red": "Serveur injoignable. Vérifiez votre connexion et réessayez.",
+  "fallo": "Impossible d’enregistrer le mot de passe.",
+  "corta6": "Le mot de passe doit comporter au moins 6 caractères.",
+  "noCoinciden": "Les deux mots de passe ne correspondent pas."
+ },
+ "it": {
+  "titulo": "BikeFuel — Nuova password",
+  "sub": "Nuova password",
+  "comprobando": "Controllo del link…",
+  "elige": "Scegli la tua nuova password. Deve avere almeno 6 caratteri.",
+  "pw1": "Nuova password",
+  "pw2": "Ripeti la password",
+  "boton": "Salva password",
+  "guardando": "Salvataggio…",
+  "listo": "Fatto: la tua password è stata cambiata.",
+  "vuelve": "Torna nell’app BikeFuel ed entra con la nuova password.",
+  "soporte": "Assistenza e privacy",
+  "actualizado": "Ultimo aggiornamento: 26 dicembre 2026",
+  "caducado": "Il link è scaduto o è già stato usato. Chiedine un altro dall’app.",
+  "sinToken": "Questo link si richiede dall’app: apri BikeFuel, tocca «Hai dimenticato la password?» e riceverai un’e-mail con il link.",
+  "distinta": "La nuova password deve essere diversa dalla precedente.",
+  "corta": "La password è troppo corta: minimo 6 caratteri.",
+  "debil": "Questa password è troppo facile da indovinare. Provane un’altra.",
+  "red": "Server non raggiungibile. Controlla la connessione e riprova.",
+  "fallo": "Non è stato possibile salvare la password.",
+  "corta6": "La password deve avere almeno 6 caratteri.",
+  "noCoinciden": "Le due password non coincidono."
+ },
+ "ja": {
+  "titulo": "BikeFuel — 新しいパスワード",
+  "sub": "新しいパスワード",
+  "comprobando": "リンクを確認しています…",
+  "elige": "新しいパスワードを決めてください。6文字以上が必要です。",
+  "pw1": "新しいパスワード",
+  "pw2": "パスワードをもう一度入力",
+  "boton": "パスワードを保存",
+  "guardando": "保存しています…",
+  "listo": "完了しました。パスワードを変更しました。",
+  "vuelve": "BikeFuelアプリに戻り、新しいパスワードでログインしてください。",
+  "soporte": "サポートとプライバシー",
+  "actualizado": "最終更新日:2026年12月26日",
+  "caducado": "リンクの有効期限が切れているか、すでに使われています。アプリから新しいリンクをリクエストしてください。",
+  "sinToken": "このリンクはアプリからリクエストします。BikeFuelを開いて「パスワードをお忘れですか?」をタップすると、リンクがメールで届きます。",
+  "distinta": "新しいパスワードは以前のものと違うものにしてください。",
+  "corta": "パスワードが短すぎます。6文字以上にしてください。",
+  "debil": "このパスワードは推測されやすいため、別のものにしてください。",
+  "red": "サーバーに接続できません。通信環境を確認して、もう一度お試しください。",
+  "fallo": "パスワードを保存できませんでした。",
+  "corta6": "パスワードは6文字以上にしてください。",
+  "noCoinciden": "2つのパスワードが一致しません。"
+ },
+ "ko": {
+  "titulo": "BikeFuel — 새 비밀번호",
+  "sub": "새 비밀번호",
+  "comprobando": "링크를 확인하는 중…",
+  "elige": "새 비밀번호를 정해 주세요. 6자 이상이어야 합니다.",
+  "pw1": "새 비밀번호",
+  "pw2": "비밀번호 다시 입력",
+  "boton": "비밀번호 저장",
+  "guardando": "저장하는 중…",
+  "listo": "완료: 비밀번호가 변경되었습니다.",
+  "vuelve": "BikeFuel 앱으로 돌아가 새 비밀번호로 로그인하세요.",
+  "soporte": "지원 및 개인정보",
+  "actualizado": "최종 업데이트: 2026년 12월 26일",
+  "caducado": "링크가 만료되었거나 이미 사용되었습니다. 앱에서 새 링크를 요청하세요.",
+  "sinToken": "이 링크는 앱에서 요청합니다. BikeFuel을 열고 “비밀번호를 잊으셨나요?”를 누르면 링크가 담긴 메일이 옵니다.",
+  "distinta": "새 비밀번호는 이전 비밀번호와 달라야 합니다.",
+  "corta": "비밀번호가 너무 짧습니다. 6자 이상이어야 합니다.",
+  "debil": "추측하기 너무 쉬운 비밀번호입니다. 다른 것을 사용하세요.",
+  "red": "서버에 연결할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요.",
+  "fallo": "비밀번호를 저장하지 못했습니다.",
+  "corta6": "비밀번호는 6자 이상이어야 합니다.",
+  "noCoinciden": "두 비밀번호가 일치하지 않습니다."
+ },
+ "es-419": {
+  "titulo": "BikeFuel — Contraseña nueva",
+  "sub": "Contraseña nueva",
+  "comprobando": "Comprobando el enlace…",
+  "elige": "Elige tu contraseña nueva. Tiene que tener al menos 6 caracteres.",
+  "pw1": "Contraseña nueva",
+  "pw2": "Repite la contraseña",
+  "boton": "Guardar contraseña",
+  "guardando": "Guardando…",
+  "listo": "Listo: tu contraseña ya está cambiada.",
+  "vuelve": "Vuelve a la app de BikeFuel y entra con la contraseña nueva.",
+  "soporte": "Soporte y privacidad",
+  "actualizado": "Última actualización: 26 de diciembre de 2026",
+  "caducado": "El enlace ha caducado o ya se ha usado. Pide otro desde la app.",
+  "sinToken": "Este enlace se pide desde la app: abre BikeFuel, toca «¿Has olvidado la contraseña?» y te llegará un correo con el enlace.",
+  "distinta": "La contraseña nueva tiene que ser distinta de la anterior.",
+  "corta": "La contraseña es demasiado corta: mínimo 6 caracteres.",
+  "debil": "Esa contraseña es demasiado fácil de adivinar. Prueba con otra.",
+  "red": "No hay conexión con el servidor. Comprueba tu internet e inténtalo de nuevo.",
+  "fallo": "No se ha podido guardar la contraseña.",
+  "corta6": "La contraseña tiene que tener al menos 6 caracteres.",
+  "noCoinciden": "Las dos contraseñas no coinciden."
+ }
+};
+function idioma() {
+  for (const etiqueta of (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en'])) {
+    const [lengua, ...resto] = etiqueta.toLowerCase().replace(/_/g, '-').split('-');
+    if (lengua === 'es') {
+      const region = resto.find((p) => /^([a-z]{2}|[0-9]{3})$/.test(p));
+      return !region || region === 'es' ? 'es' : 'es-419';
+    }
+    if (Object.hasOwn(TEXTOS, lengua)) return lengua;
+  }
+  return 'en';
+}
+const LENGUA = idioma();
+const T = TEXTOS[LENGUA];
+document.documentElement.lang = LENGUA;
+document.title = T.titulo;
+for (const el of document.querySelectorAll('[data-t]')) el.textContent = T[el.dataset.t];
+if (LENGUA.startsWith('es')) document.getElementById('soporte').href = 'soporte.html';
+</script>
 <script type="module">
 // Esta página solo usa Auth de Supabase: no lee ni escribe ninguna tabla.
 // La clave publishable es pública por diseño (viaja igual dentro de la app).
@@ -127,9 +354,8 @@ function mostrar(vista) {
   }
 }
 
-function enlaceInvalido(es, en, tecnico) {
-  $('invalido-es').textContent = es;
-  $('invalido-en').textContent = en;
+function enlaceInvalido(clave, tecnico) {
+  $('invalido').textContent = T[clave];
   if (tecnico) {
     $('invalido-tecnico').textContent = tecnico;
     $('invalido-tecnico').classList.remove('oculto');
@@ -137,39 +363,16 @@ function enlaceInvalido(es, en, tecnico) {
   mostrar('vista-invalido');
 }
 
-const MSG_CADUCADO = [
-  'El enlace ha caducado o ya se ha usado. Pide otro desde la app.',
-  'The link has expired or has already been used. Request a new one from the app.'
-];
-const MSG_SIN_TOKEN = [
-  'Este enlace se pide desde la app: abre BikeFuel, pulsa «¿Has olvidado la contraseña?» y te llegará un correo con el enlace.',
-  'This link is requested from the app: open BikeFuel, tap “Forgot your password?” and you will get an email with the link.'
-];
-
 // Traduce los errores conocidos de Supabase y siempre deja el texto original debajo,
-// para que el motivo real nunca se pierda.
+// para que el motivo real nunca se pierda. Devuelve la clave del texto.
 function traducirError(mensaje) {
   const m = (mensaje || '').toLowerCase();
-  if (m.includes('different from the old')) {
-    return ['La contraseña nueva tiene que ser distinta de la anterior.',
-            'The new password must be different from the old one.'];
-  }
-  if (m.includes('at least') && m.includes('character')) {
-    return ['La contraseña es demasiado corta: mínimo 6 caracteres.',
-            'The password is too short: minimum 6 characters.'];
-  }
-  if (m.includes('weak') || m.includes('pwned') || m.includes('easy to guess')) {
-    return ['Esa contraseña es demasiado fácil de adivinar. Prueba con otra.',
-            'That password is too easy to guess. Try another one.'];
-  }
-  if (m.includes('session missing') || m.includes('expired') || m.includes('invalid') || m.includes('verifier')) {
-    return MSG_CADUCADO;
-  }
-  if (m.includes('failed to fetch') || m.includes('network')) {
-    return ['No hay conexión con el servidor. Comprueba tu internet e inténtalo de nuevo.',
-            'Could not reach the server. Check your connection and try again.'];
-  }
-  return ['No se ha podido guardar la contraseña.', 'The password could not be saved.'];
+  if (m.includes('different from the old')) return 'distinta';
+  if (m.includes('at least') && m.includes('character')) return 'corta';
+  if (m.includes('weak') || m.includes('pwned') || m.includes('easy to guess')) return 'debil';
+  if (m.includes('session missing') || m.includes('expired') || m.includes('invalid') || m.includes('verifier')) return 'caducado';
+  if (m.includes('failed to fetch') || m.includes('network')) return 'red';
+  return 'fallo';
 }
 
 // Lee el enlace una sola vez y limpia la URL enseguida, para que ni el token
@@ -195,7 +398,7 @@ async function iniciar() {
 
   // 1. El enlace trae un error (caducado, ya usado...).
   if (enlace.error) {
-    enlaceInvalido(MSG_CADUCADO[0], MSG_CADUCADO[1], enlace.error.replace(/\+/g, ' '));
+    enlaceInvalido('caducado', enlace.error.replace(/\+/g, ' '));
     return;
   }
 
@@ -213,12 +416,11 @@ async function iniciar() {
       if (error) throw error;
     } else {
       // 4. Alguien ha entrado sin enlace: no hay formulario que enseñar.
-      enlaceInvalido(MSG_SIN_TOKEN[0], MSG_SIN_TOKEN[1]);
+      enlaceInvalido('sinToken');
       return;
     }
   } catch (e) {
-    const [es, en] = traducirError(e && e.message);
-    enlaceInvalido(es, en, e && e.message);
+    enlaceInvalido(traducirError(e && e.message), e && e.message);
     return;
   }
 
@@ -228,14 +430,10 @@ async function iniciar() {
 
 let guardando = false; // evita enviar dos veces aunque se pulse deprisa
 
-function errorForm(es, en, tecnico) {
+function errorForm(clave, tecnico) {
   const caja = $('form-error');
   caja.replaceChildren();
-  caja.append(es);
-  const ing = document.createElement('span');
-  ing.className = 'en';
-  ing.textContent = en;
-  caja.append(ing);
+  caja.append(T[clave]);
   if (tecnico) {
     const t = document.createElement('div');
     t.className = 'tecnico';
@@ -254,17 +452,17 @@ $('vista-form').addEventListener('submit', async (ev) => {
   $('form-error').classList.add('oculto');
 
   if (pw1.length < MIN_CARACTERES) {
-    errorForm('La contraseña tiene que tener al menos 6 caracteres.', 'The password must be at least 6 characters long.');
+    errorForm('corta6');
     return;
   }
   if (pw1 !== pw2) {
-    errorForm('Las dos contraseñas no coinciden.', 'The two passwords do not match.');
+    errorForm('noCoinciden');
     return;
   }
 
   guardando = true;
   $('btn').disabled = true;
-  $('btn').textContent = 'Guardando… · Saving…';
+  $('btn').textContent = T.guardando;
   try {
     const { error } = await supabase.auth.updateUser({ password: pw1 });
     if (error) throw error;
@@ -272,11 +470,10 @@ $('vista-form').addEventListener('submit', async (ev) => {
     try { await supabase.auth.signOut({ scope: 'local' }); } catch (_) { /* da igual si falla */ }
     mostrar('vista-ok');
   } catch (e) {
-    const [es, en] = traducirError(e && e.message);
-    errorForm(es, en, e && e.message);
+    errorForm(traducirError(e && e.message), e && e.message);
     guardando = false;
     $('btn').disabled = false;
-    $('btn').textContent = 'Guardar contraseña · Save password';
+    $('btn').textContent = T.boton;
   }
 });
 

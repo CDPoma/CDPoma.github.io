@@ -68,12 +68,12 @@
   <nav class="enlaces"><a href="delete-account.html">Delete my account</a></nav>
 
   <div class="card">
-    <p><strong>Quick summary:</strong> BikeFuel records your rides with GPS, shows them to you in 3D and, if you crash on your bike and don't respond, alerts your guardians with your location. <strong>Your routes and photos stay on your iPhone.</strong> Our server holds your account, your bikes, your guardians, your alerts, your Fuel, your nickname, your friends and the rest listed below. No audio is recorded, no data is sold, and you can delete the whole account from the app.</p>
+    <p><strong>Quick summary:</strong> BikeFuel records your rides with GPS, shows them to you in 3D and, if you crash on your bike and don't respond, alerts your guardians with your location. <strong>Your routes and photos stay on your iPhone.</strong> Our server holds your account, your bikes, your guardians, your alerts, your Fuel, your nickname, your friends and the rest listed below. No audio is recorded, no data is sold, and you can delete the whole account from the app. The app is available in 9 languages and follows your iPhone's language.</p>
   </div>
 
   <h2>What the app does</h2>
   <ul>
-    <li><strong>Ride mode</strong>: you are on the bike. The app records the route and watches for a crash. If it detects one, a 25-second countdown starts in which you can cancel the alert by holding «I'm OK» for 1.5 seconds (or by saying «estoy bien» out loud, Spanish only). If you don't respond or you ask for help, it alerts your guardians with your location. Thresholds differ for road and mountain riding, and without a ride in progress it never alerts.</li>
+    <li><strong>Ride mode</strong>: you are on the bike. The app records the route and watches for a crash. If it detects one, a 25-second countdown starts in which you can cancel the alert by holding «I'm OK» for 1.5 seconds (or by saying «I'm OK» out loud, in the app's language). If you don't respond or you ask for help, it alerts your guardians with your location and opens a call to the emergency number of the country you are in (iOS asks you to confirm it). Thresholds differ for road and mountain riding, and without a ride in progress it never alerts.</li>
     <li><strong>Guardian mode</strong>: you get the alert if someone who accepted you as a guardian crashes. You can use the app only as a guardian.</li>
     <li><strong>Ride replay</strong>: your rides on a 3D map with terrain, buildings and aerial imagery, with a rider following your route. With photos at their spot on the route and a vertical video to share.</li>
     <li><strong>Fuel and friends</strong>: every kilometer is 1 Fuel and it adds up forever; there is a world leaderboard. Friends only see whether you are riding today and how many kilometers you have done.</li>
@@ -84,7 +84,7 @@
   <h3>I forgot my password</h3>
   <p>On the sign-in screen tap «Forgot your password?». You will get an email with a link to choose a new one.</p>
   <h3>How do I delete my account?</h3>
-  <p>In the app, under Your account, «Eliminar mi cuenta». The steps, also without the app installed, are in <a href="delete-account.html">how to delete my account</a>.</p>
+  <p>In the app, under Your account, «Delete my account». The steps, also without the app installed, are in <a href="delete-account.html">how to delete my account</a>.</p>
   <h3>How do I cancel the subscription or restore my purchase?</h3>
   <p>Apple manages the subscription: iPhone Settings &gt; your name &gt; Subscriptions, at least 24 hours before the period ends. To restore a purchase on another iPhone, open the BikeFuel Pro screen and tap «Restore».</p>
   <h3>Why doesn't the alert fire if I drop my phone at home?</h3>
@@ -101,7 +101,7 @@
       <tr><td>Location, including with the screen locked</td><td>Following the ride, detecting the crash and knowing where you are if an alert fires. Only with a ride in progress</td><td>The route is processed and saved on your iPhone. While it is running, your last position and speed are sent to your account every few seconds, replacing the previous one (no track is kept), and deleted when the ride ends. If an alert fires, its position, type, speed and the points of the last 5 minutes are saved with it</td></tr>
       <tr><td>Motion (accelerometer and gyroscope)</td><td>Detecting the crash</td><td><strong>Processed on the phone and never sent.</strong></td></tr>
       <tr><td>Microphone</td><td>Measuring the noise level of an impact</td><td><strong>Never leaves the phone.</strong> The level is analysed on the spot and discarded; audio is never recorded, stored or sent</td></tr>
-      <tr><td>Speech recognition</td><td>Only during an alert's countdown, so you can say «estoy bien». Spanish only</td><td>Done by Apple's speech service on your iPhone, which depending on your settings may send the audio to Apple. BikeFuel does not receive or keep the audio</td></tr>
+      <tr><td>Speech recognition</td><td>Only during an alert's countdown, so you can say «I'm OK». It listens in the app's language</td><td>Done by Apple's speech service on your iPhone, which depending on your settings may send the audio to Apple. BikeFuel does not receive or keep the audio</td></tr>
       <tr><td>Camera and photos</td><td>Taking photos during a ride or adding them from your library and placing them on the route (for library photos, the date and place stored inside are read). Saving the ride video to your photos, if you choose to</td><td><strong>Photos stay only on your iPhone</strong>, outside the iCloud backup. They are not uploaded to our server. They appear in the video you share only if you leave that on, and never those from the hidden start or finish</td></tr>
       <tr><td>Bluetooth cycling sensors</td><td>Heart rate, speed, cadence, power and other compatible accessories</td><td>Read on the phone and saved with your routes, on your iPhone. Not sent to our server, and heart rate is never in the routes you send to a friend</td></tr>
       <tr><td>Routes and bikes</td><td>Your history and replaying each ride in 3D</td><td><strong>Routes only on your iPhone.</strong> The app's folder may be part of your iPhone backup. Bikes (name, type and kilometers) are in your account</td></tr>
@@ -166,7 +166,7 @@
     <li><code>Location, always</code>: on a ride your phone is locked or in your jersey pocket, which is exactly when it has to know where you are. Without it, detection cannot work with the screen off.</li>
     <li><code>Motion</code> (accelerometer and gyroscope): to detect the crash.</li>
     <li><code>Microphone</code>: to measure the noise level of an impact. Nothing is recorded.</li>
-    <li><code>Speech recognition</code>: only during the countdown, to cancel by saying «estoy bien».</li>
+    <li><code>Speech recognition</code>: only during the countdown, to cancel by saying «I'm OK» (in the app's language).</li>
     <li><code>Bluetooth</code>: cycling sensors and the fallback alert to nearby phones.</li>
     <li><code>Camera</code> and <code>Photos</code> (save only): ride photos and saving the video you share.</li>
     <li><code>Notifications</code>: the countdown and the alerts about your riders; crash alerts break through Focus modes.</li>
@@ -186,7 +186,7 @@
   <p>BikeFuel is available for iPhone today. Before it is published on another platform, we will update this page with what changes and the date below.</p>
 
   <div class="card calido">
-    <p><strong>Important notice.</strong> BikeFuel is an aid, not a certified emergency system or a medical device. Detection can fail, both by missing a real crash and by firing without reason, and the alert depends on there being coverage or another phone with the app nearby. After a confirmed alert the app offers to call 112, the European emergency number (iOS always asks you to confirm the call); in your country the number may be different. It does not replace calling emergency services: do not rely on it as your only means of help.</p>
+    <p><strong>Important notice.</strong> BikeFuel is an aid, not a certified emergency system or a medical device. Detection can fail, both by missing a real crash and by firing without reason, and the alert depends on there being coverage or another phone with the app nearby. After a confirmed alert (you don't respond or you ask for help) the app opens a call to the emergency number of the country the phone is in (112 in the European Union, 911 in the United States, for example), and 112 by default; iOS always asks you to confirm the call. It does not replace calling emergency services: do not rely on it as your only means of help.</p>
   </div>
 
   <h2>Contact and support</h2>
