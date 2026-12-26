@@ -103,7 +103,7 @@ Privacy contact: <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovicto
 <p><strong>Consent.</strong> In the European Economic Area, the United Kingdom and Switzerland you are asked before any ad is requested. iOS also asks whether you allow tracking: Apple's advertising identifier is only used if you say yes. You can change your choice in Settings &gt; ad privacy options inside the app (where applicable) and in iPhone Settings &gt; Privacy &amp; Security &gt; Tracking. Each ad lets you report it from its own information icon.</p>
 
 <h2>6. Usage analytics</h2>
-<p>The app uses Google's Firebase Analytics, without Apple's advertising identifier and only if consent allows it. It records data such as app opens, sessions, device type and approximate country, linked to an installation identifier. Your name, email, passwords, the companies you write to and the websites found in the password check are not sent to it.</p>
+<p>The app uses Google's Firebase Analytics, without Apple's advertising identifier and only if consent allows it. It records data such as app opens, sessions, device type and approximate country, linked to an installation identifier. Your name, email, passwords, the companies you write to and the websites found in the password check are not sent to it. If usage is measured, RevenueCat also receives the Firebase installation number and links it to your account identifier. You can turn measurement off in Settings with “Don’t measure my app usage”.</p>
 
 <h2>7. International transfers</h2>
 <p>The database is in the European Union. Anthropic, Google (also for email), RevenueCat, Apple and the advertising networks may process data outside the European Economic Area, with the safeguards provided by the GDPR (adequacy decision or standard contractual clauses).</p>
@@ -115,6 +115,7 @@ Privacy contact: <a href="mailto:gabrielmicovictoria@gmail.com">gabrielmicovicto
 <tr><td>Session</td><td>Expires after 90 days without use and, at most, after one year</td></tr>
 <tr><td>Sign-in numbers (hash)</td><td>The number is valid for 10 minutes; its record is deleted after one day</td></tr>
 <tr><td>Hash of the IP address</td><td>Deleted after one day, with the record of the sign-in number (the clean-up runs every hour)</td></tr>
+<tr><td>Analytics data (Firebase)</td><td>At most 14 months for data linked to the installation identifier. Deleting your account removes that identifier from your device, but not what was already sent to Google, which is kept for that period</td></tr>
 <tr><td>Messages in Eraser’s mailbox</td><td>Each reply is removed from the mailbox once processed; one that cannot be processed yet, after about 7 days at most. Copies of what was sent, 7 days</td></tr>
 <tr><td>Identifiers of ads already used, without any person</td><td>3 days</td></tr>
 <tr><td>Hashes of email and name with the companies asked (also after deleting the account)</td><td>90 days. They do not contain your name or email in clear text</td></tr>
