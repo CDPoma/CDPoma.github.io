@@ -56,11 +56,11 @@
 
   <a class="idioma" href="privacidad.html" hreflang="es" lang="es">Español</a>
   <h1>Control Parental Familiar</h1>
-  <p class="sub">Privacy policy. Last updated: December 25, 2026.</p>
+  <p class="sub">Privacy policy. Last updated: December 26, 2026.</p>
   <nav class="enlaces"><a href="./">Control Parental Familiar</a> · <a href="support.html">Help and support</a></nav>
 
   <div class="card">
-    <p><strong>Summary:</strong> Control Parental Familiar <strong>has no accounts and asks for no email</strong>. The server (Supabase) keeps only <strong>each device with its token</strong>, <strong>the last location sent by the child's phone</strong>, the <strong>battery level</strong>, the <strong>time allowance status</strong>, the <strong>settings</strong> and the <strong>alerts</strong>. <strong>We do not read messages, we do not use the microphone or the camera and we cannot see the screen.</strong> Location is used only for alerts and safe zones. Screen time is measured by Apple's Screen Time <strong>inside the child's phone</strong> and does not leave it. <strong>Ads (Google AdMob and its mediation networks) and Firebase Analytics run only on the parent's phone and with your consent</strong>; <strong>the child's phone has no ads and no analytics</strong>. You can <strong>delete your data from the app</strong> with "Delete my data from the server". We do not sell your data.</p>
+    <p><strong>Summary:</strong> Control Parental Familiar <strong>has no accounts and asks for no email</strong>. The server (Supabase) keeps only <strong>each device with its token</strong>, <strong>the last location sent by the child's phone</strong>, the <strong>battery level</strong>, the <strong>time allowance status</strong>, the <strong>settings</strong> and the <strong>alerts</strong>. <strong>We do not read messages, we do not use the microphone or the camera and we cannot see the screen.</strong> Location is used only for alerts and safe zones. Screen time is measured by Apple's Screen Time <strong>inside the child's phone</strong> and does not leave it. <strong>Ads (Google AdMob and its mediation networks) and Firebase Analytics run only on the parent's phone and with your consent</strong>; <strong>the child's phone has no ads and no analytics</strong>. You can <strong>delete your data from the app</strong> with "Delete my data from the server". We do not sell your data. The <strong>Windows</strong> app, for parents only, is explained in <a href="#windows">section 14</a>.</p>
   </div>
 
   <h2>1. Who is responsible</h2>
@@ -91,6 +91,7 @@
   <p>To measure the allowance, block apps and websites and prevent apps from being deleted, the app uses <strong>Apple's Screen Time</strong> on the child's phone. Apple processes those choices <strong>inside the phone itself</strong>: the app does not receive which apps the child uses or their names, and does not send them to any server. The server only receives how much time has been used and whether the allowance is still active.</p>
 
   <h2>7. Ads and analytics (parent's phone only)</h2>
+  <p>This section is about the phone app. The Windows app has no ads and no purchases; for its statistics see <a href="#windows">section 14</a>.</p>
   <p>The <strong>parent's phone</strong>, without Pro, shows an ad banner from <strong><a href="https://policies.google.com/privacy">Google AdMob</a></strong>. Before that, the app shows Google's consent form where it is required and, unless you decline it, Apple's tracking prompt; if you do not accept, ads do not use your data for personalization. We measure app usage with <strong>Firebase Analytics</strong> (Google) <strong>only on the parent's phone, after your consent and without the advertising identifier</strong>, with events such as "ad viewed" or "Pro purchased". <strong>The child's phone has no ads, no analytics, and does not ask for the tracking permission or the ads consent form.</strong></p>
   <p><strong>Third-party ad networks.</strong> AdMob may fill that banner with ads from other networks, whose SDKs are included in the app. There are eleven, each with its own privacy policy: <a href="https://www.facebook.com/privacy/policy/">Meta Audience Network</a>, <a href="https://unity.com/legal/privacy-policy">Unity Ads</a>, <a href="https://www.pangleglobal.com/privacy">Pangle (ByteDance)</a>, <a href="https://advertising.inmobi.com/privacy-policy">InMobi</a>, <a href="https://www.bigossp.com/policy/privacy">BIGO Ads</a>, <a href="https://www.bidmachine.com/privacy-policy">BidMachine</a>, <a href="https://www.chartboost.com/privacy/">Chartboost</a>, <a href="https://www.digitalturbine.com/legal/privacy-policy">DT Exchange (Digital Turbine)</a>, <a href="https://www.moloco.com/terms-and-policies/privacy-portal">Moloco</a>, <a href="https://liftoff.io/privacy-policy/">Liftoff Monetize (Vungle)</a> and <a href="https://pubmatic.com/legal/privacy-policy/">PubMatic OpenWrap</a>. To show and measure ads and prevent fraud they may receive technical data <strong>from the parent's device</strong>: IP address, model and system, interaction with the ad and, only if you allow it in Apple's prompt, the advertising identifier (IDFA). The app does not send them the child's location, alerts or any other data about the child, and no ads from any of them are loaded on the child's phone.</p>
 
@@ -116,7 +117,18 @@
   <h2>13. Children</h2>
   <p>The app is meant for an adult to look after the phone of a child in their family. The child does not create an account or give their name, email or phone number; the data from the child's phone is only that in section 3, and that phone has no ads or analytics. The parent or guardian can delete it at any time.</p>
 
-  <h2>14. Changes</h2>
+  <h2 id="windows">14. The Windows app (the parent's computer)</h2>
+  <p>The Windows app is <strong>for parents only</strong>: it is never a child's device. It is linked with the same 6-digit code shown by the child's phone, with no accounts. It lets you see and change the same things as the parent's phone.</p>
+  <ul>
+  <li><strong>On the server</strong> the computer counts as one more parent device (section 3), with its platform (Windows) and the app version.</li>
+  <li><strong>On the computer</strong> the identifier and token it uses with the server are stored encrypted with the Windows credential protection, along with the window size and your choice about statistics.</li>
+  <li>It does not use the computer's camera, microphone or location. It receives no push notifications: alerts are checked while the app is open.</li>
+  <li><strong>Map:</strong> map images are requested from <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>, which receives the computer's IP address and which part of the map is requested (the area of the child's last location and of the safe zones), with no names or identifiers of the child. If you press "Open in Maps", those coordinates are opened in Google Maps in your browser.</li>
+  <li><strong>Usage statistics, only if you accept:</strong> with Google Analytics we send a random number for this installation, the names of a few actions (opening the app, linking, granting time, cutting off, changing websites or zones), the version, language and system. <strong>Never any data about the child.</strong> If you do not answer or say no, nothing is sent, and you can change it in Settings.</li>
+  <li><strong>Deletion:</strong> "Delete my data from the server", in Settings, removes that computer from the server. Uninstalling the app deletes what is stored on the computer; its server record is deleted after 180 days without activity.</li>
+  </ul>
+
+  <h2>15. Changes</h2>
   <p>If we change this policy in a significant way, we will tell you in the app.</p>
 
   <h2>Summary: what data, why and with whom</h2>
@@ -135,6 +147,8 @@
       <tr><th scope="row">Screen time and chosen apps</th><td>Measure the allowance and block apps</td><td>Only the child's phone (Apple)</td></tr>
       <tr><th scope="row">Ads and app usage (parent's phone only, with consent)</th><td>Show ads and improve the app</td><td>Google AdMob, its mediation networks (section 7) and Firebase Analytics</td></tr>
       <tr><th scope="row">User identifier and purchase status</th><td>Check whether you have Pro</td><td>RevenueCat and Apple</td></tr>
+      <tr><th scope="row">Map area being viewed (Windows app)</th><td>Draw the map</td><td>OpenStreetMap</td></tr>
+      <tr><th scope="row">Windows app usage, only if you accept</th><td>Improve the app</td><td>Google Analytics</td></tr>
     </tbody>
   </table>
   </div>
@@ -142,7 +156,7 @@
   <div class="aviso">
     <p><strong>In one sentence:</strong> we keep the minimum for it to work, with no accounts or emails; we do not read messages or use the microphone or camera; the child's phone has no ads or analytics; and you can delete your data from the app.</p>
   </div>
-  <div class="foot"><a href="./">Control Parental Familiar</a> · Gabriel Mico Victoria · Last updated: December 25, 2026</div>
+  <div class="foot"><a href="./">Control Parental Familiar</a> · Gabriel Mico Victoria · Last updated: December 26, 2026</div>
 </div>
 </body>
 </html>
