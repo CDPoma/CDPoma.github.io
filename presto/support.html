@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Presto: help and support</title>
-<meta name="description" content="Presto: help and support">
+<meta name="description" content="Presto help: VeriFactu and digital certificate, proforma by country, team, subscription and how to delete your account.">
 <link rel="canonical" href="https://cdpoma.github.io/presto/support.html">
 <link rel="alternate" hreflang="es" href="https://cdpoma.github.io/presto/soporte.html">
 <link rel="alternate" hreflang="en" href="https://cdpoma.github.io/presto/support.html">
@@ -45,27 +45,75 @@
   <nav><a href="privacy.html">Privacy policy</a><a href="soporte.html" hreflang="es" lang="es">Español</a></nav>
   <h1>Presto</h1>
   <p class="sub">Help and support</p>
-  <div class="card"><p>Presto creates quotes, invoices, delivery notes and job sheets, and keeps track of customers and stock. Something not working, or have an idea? Write to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>.</p></div>
-  <h2>Are my invoices valid tax invoices?</h2>
-  <p>It depends on the country. Where the law requires a specific electronic invoicing system, as in Spain, Presto currently creates proforma invoices and says so on the document. For the tax invoice, use the system your country requires.</p>
-  <h2>How do I add someone to my team?</h2>
+  <div class="card"><p>Presto works for any business (hairdresser, shop, clinic, law office, academy, bar, repair shop, home renovation…): quotes, invoices, appointments, customers, payments, expenses, stock and team, with an artificial intelligence assistant. Something not working, or have an idea? Write to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>.</p></div>
+  <h2>Getting started</h2>
+  <h3>Does it work for my business?</h3>
+  <p>Yes. When you create your account you set up your business: its name and what it does, out of 43 business types. Presto adapts its wording and examples; if you only sell services, you will not see the stockroom.</p>
+  <h3>How do I bring in a customer from my Contacts?</h3>
+  <p>Tap “Import from Contacts” and choose the person. The iPhone’s picker opens and Presto only receives the card you choose, not your address book.</p>
+  <h3>Can my prices include tax?</h3>
+  <p>Yes. In Settings, turn on the option that says the price already includes the tax.</p>
+  <h3>How does a customer sign a quote?</h3>
+  <p>Open the quote, tap “Sign to accept” and have them sign on the screen with a finger. The signature stays on the document and its PDF.</p>
+  <h3>How do I send an invoice by email?</h3>
+  <p>On the document, tap “Send by email”: Mail’s compose screen opens with the PDF attached and the message written, and you send it. If you have no account set up in Mail, you can share it with another app.</p>
+  <h3>How do I record an expense from a receipt photo?</h3>
+  <p>In expenses, tap “Photo of receipt”. The artificial intelligence reads the photo and suggests the expense: check it before saving. The photo is not stored.</p>
+  <h3>I am not getting notifications</h3>
+  <p>Presto can remind you before an appointment, when an invoice is overdue and before a quote expires. Turn on “Notifications on this device” in Settings and check that notifications are allowed in iPhone Settings. They are scheduled on the phone itself and updated when you open the app.</p>
+  <h2>Invoices in Spain (VeriFactu)</h2>
+  <h3>Do my invoices go to the Spanish Tax Agency?</h3>
+  <p>In Spain, invoices are recorded with VeriFactu and your own iPhone or iPad sends them to the Tax Agency (AEAT) using your business’s digital certificate. The PDF carries the tax QR code. In Settings, VeriFactu, you have the pending submissions and the software producer’s statement of compliance; each invoice shows its status.</p>
+  <h3>Do I need a digital certificate?</h3>
+  <p>Yes, to issue invoices in Spain. Without it you can make quotes, delivery notes and job sheets, but invoices stay as drafts.</p>
+  <h3>How do I get the certificate?</h3>
+  <p>The most common one is issued by FNMT (<a href="https://www.sede.fnmt.gob.es/certificados" target="_blank" rel="noopener">sede.fnmt.gob.es/certificados</a>); other certificates accepted by the Tax Agency also work. It must have the same tax ID (NIF) as the business: your personal one if you are self-employed; the representative certificate or the electronic seal of the company or organisation otherwise.</p>
+  <ol><li>Request it on the provider’s website and verify your identity as instructed.</li><li>Download it on the same computer and browser you requested it with.</li><li>Export it <strong>with its private key</strong> to a .p12 or .pfx file and set a password.</li></ol>
+  <h3>How do I add it to Presto?</h3>
+  <ol><li>Move the .p12 or .pfx file to the Files app on your iPhone or iPad (for example, with iCloud Drive).</li><li>In Presto: Settings, VeriFactu, “Import certificate (.p12 or .pfx)”.</li><li>Choose the file and type its password.</li></ol>
+  <p>Even if the certificate is already installed on your iPhone, Presto needs the file. The certificate is stored encrypted in that device’s keychain, it is never uploaded to any server of ours, and the password is not saved. Afterwards, delete any copies of the file you no longer need.</p>
+  <h3>Who can issue invoices?</h3>
+  <p>Only whoever administers the business, from their own iPhone or iPad, with the certificate of the same tax ID as the business. The rest of the team can leave the draft ready. Do not share your certificate with anyone.</p>
+  <h3>I changed phones, signed out or reinstalled the app</h3>
+  <p>Import the certificate again. It is removed from the device when you sign out, delete your account or tap “Remove certificate”, and it does not travel to another device in backups.</p>
+  <h3>What must I decide before my first invoice?</h3>
+  <p>The numbering (the series and, if you have already invoiced this year elsewhere, the next number) and your VAT scheme. The series cannot be changed afterwards. Also enter your business postcode: the tax depends on it (IVA, IGIC or IPSI). Invoices sent to the Tax Agency are in euros.</p>
+  <h3>When does it not issue a valid invoice?</h3>
+  <ul><li>If your tax address is in the Basque Country or Navarre, or you keep your books through the SII system: Presto creates proforma invoices, with no tax value.</li><li>If your business is under the “recargo de equivalencia” scheme or another special scheme Presto does not report (used goods, travel agencies, farming…): it does not issue the invoice. Use the Tax Agency’s free invoicing application or ask your adviser.</li></ul>
+  <h3>No connection, or the Tax Agency rejects an invoice</h3>
+  <p>Without a connection the record stays pending and is retried while the app is open; you can also tap “Send now”. If the Tax Agency rejects it, open the invoice: if it is wrong, make a corrective invoice; if it is right, fix what failed and send it again.</p>
+  <h3>Can I change or delete an issued invoice?</h3>
+  <p>No. If something is wrong, make a corrective invoice. Cancelling is only for an invoice that should never have existed.</p>
+  <h3>It says the clock is wrong</h3>
+  <p>Set date and time to automatic in iPhone Settings (General, Date &amp; Time) and try again.</p>
+  <h2>Other countries</h2>
+  <h3>Why does it say “proforma”?</h3>
+  <p>In many countries invoices must be electronic or certified by the tax authority, and Presto does not do that there yet: it creates proforma invoices, with no tax value, and says so on the document. This happens, for example, in Mexico, Colombia, Argentina, Chile, Peru, Brazil, Portugal, Italy, Belgium, Poland, Greece, India or South Korea, and in countries that are not on the app’s list. For the tax invoice, use the system your country requires.</p>
+  <p>Where Presto issues a regular invoice, check with your adviser which requirements apply to you.</p>
+  <h2>Team</h2>
+  <h3>How do I add someone to my team?</h3>
   <p>In Settings, create an invitation with their permissions and share the code. They create a Presto account and enter the code.</p>
-  <h2>What can each team member see?</h2>
+  <h3>What can each team member see?</h3>
   <p>Only what you allow when you invite them. You can change their permissions or remove them at any time.</p>
-  <h2>Why is there an ad when I edit something?</h2>
-  <p>In the free version, creating is free. To edit something already saved or ask the assistant for something, you can watch a short ad or get Pro.</p>
-  <h2>What does Presto Pro include?</h2>
-  <p>It removes the ads and the limits of the free version. It is a monthly or yearly subscription: the price and the trial, if available, are shown in the app before you pay. Team member seats are sold separately.</p>
-  <h2>I bought Pro and it does not show</h2>
+  <h2>Subscription and free version</h2>
+  <h3>What does the free version include?</h3>
+  <p>Ads, 10 invoices a month and a limited assistant. To edit something already saved, add a team member or ask the assistant for a task you can watch an ad, only if you want to, or get Pro.</p>
+  <h3>What does Presto Pro include?</h3>
+  <p>It removes the ads and the invoice limit, puts your logo on PDFs without the Presto brand and gives you a more capable assistant with many more tasks (up to a cap). It is a monthly or yearly subscription: the price and the free trial, if available to you, are shown in the app before you pay. Team member seats are sold separately.</p>
+  <h3>I bought Pro and it does not show</h3>
   <p>On the Presto Pro screen, tap “Restore purchases”. If it still does not show, write to us.</p>
-  <h2>How do I cancel the subscription?</h2>
-  <p>In iPhone Settings: your name, Subscriptions, Presto. Do it at least 24 hours before it renews.</p>
-  <h2>Can I get my data out?</h2>
-  <p>Yes. In Settings you can export it and open it in Excel. It is free.</p>
-  <h2>How do I delete my account?</h2>
-  <p>In Settings, “Delete account”. First save any invoices the law requires you to keep.</p>
-  <h2>The assistant made a mistake</h2>
-  <p>It can happen: always check what it prepares before sending it.</p>
+  <h3>How do I cancel the subscription?</h3>
+  <p>In iPhone Settings: your name, Subscriptions, Presto. Do it at least 24 hours before it renews. Deleting the app or your account does not cancel the subscription.</p>
+  <h2>Your data and account</h2>
+  <h3>Can I get my data out?</h3>
+  <p>Yes, for free. In Settings you can export it to spreadsheets and download the PDFs. If your business is in Spain, you can also export the invoicing records as XML there.</p>
+  <h3>How do I delete my account?</h3>
+  <p>In Settings, “Delete account”, then type DELETE to confirm (it may ask for your password). If you are the only person in the business, its data is deleted too; if there are other people, the business data stays. If you administer it and there are other people, you must first make someone else an administrator.</p>
+  <h3>What should I do first if I have invoiced in Spain?</h3>
+  <p>Export your invoices and records, and check that nothing is left to send to the Tax Agency: the duty to keep them remains yours. What has already been sent stays with the Tax Agency.</p>
+  <h2>Assistant</h2>
+  <h3>The assistant made a mistake</h3>
+  <p>It can happen: always check what it prepares. It does not issue, cancel, delete or move stock without your confirmation. It needs a connection.</p>
 </div>
 </body>
 </html>
