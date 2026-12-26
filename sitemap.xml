@@ -1312,4 +1312,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mi-cita/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mi-cita/privacidad.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/presto/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/presto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/presto/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/presto/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/presto/en.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/presto/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/presto/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/presto/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/presto/soporte.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/presto/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/presto/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/presto/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/presto/support.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/presto/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/presto/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/presto/soporte.html"/>
+  </url>
 </urlset>

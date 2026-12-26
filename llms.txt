@@ -1094,6 +1094,46 @@ Páginas / Pages:
 - [Política de privacidad](https://cdpoma.github.io/allergyzone/privacidad.html) · [Privacy policy](https://cdpoma.github.io/allergyzone/privacy.html)
 - [Resumen para asistentes](https://cdpoma.github.io/allergyzone/llms.txt)
 
+## Presto CRM: presupuestos, facturas y CRM para autónomos y pymes / quotes, invoices and CRM for small businesses
+
+Presto CRM es una app de presupuestos, facturas y gestión de clientes para iPhone y iPad, pensada para autónomos y pymes. Haces el presupuesto delante del cliente, lo firma en la pantalla y lo conviertes en albarán, parte de trabajo o factura sin volver a escribir nada. / Presto CRM is a quote, invoice and client management app for iPhone and iPad, made for freelancers and small businesses. You write the estimate in front of your client, they sign it on screen, and you turn it into a delivery note, work order or invoice without retyping.
+
+Hechos comprobables / Verifiable facts:
+- Qué problema resuelve: Presupuestos a mano, facturas en una hoja de cálculo, citas en una libreta y clientes que se olvidan. Presto CRM lo junta en una sola app: del presupuesto al cobro, con el historial de cada cliente.
+- Para quién: Autónomos y pequeños negocios: oficios y talleres, peluquerías y estética, clínicas, tiendas, hostelería, academias y despachos. Al empezar eliges el tuyo entre 43 tipos.
+- Qué la diferencia: En España, las facturas se envían con VeriFactu desde tu propio iPhone o iPad a la Agencia Tributaria con tu certificado digital, y en la misma app tienes CRM, agenda, stock, equipo y, con Pro Plus, un ayudante de inteligencia artificial.
+- ¿Qué es Presto CRM? Es una app para iPhone y iPad para autónomos y pequeños negocios: presupuestos, facturas, cobros, citas, seguimiento de clientes, gastos, stock y equipo en un solo sitio.
+- ¿Es gratis? Sí, con anuncios y hasta 10 facturas al mes, sin el ayudante de inteligencia artificial. Presto Pro (9,99 € al mes o 89,99 € al año en España) quita los anuncios y el límite de facturas; Pro Plus (14,99 € al mes o 129,99 € al año) añade el ayudante.
+- ¿Presto CRM cumple con VeriFactu? En España las facturas se registran con VeriFactu y tu iPhone o iPad las envía a la Agencia Tributaria con el certificado digital de tu negocio; el PDF lleva el QR tributario. Con domicilio fiscal en el País Vasco o Navarra, o con SII, solo hace proformas, y no declara el recargo de equivalencia ni otros regímenes especiales.
+- ¿Necesito certificado digital? Para emitir facturas en España, sí: del mismo NIF que el negocio y en archivo .p12 o .pfx. Sin él puedes hacer presupuestos, albaranes y partes de trabajo, y las facturas se quedan en borrador. El certificado se guarda cifrado en tu aparato.
+- ¿Sirve para mi negocio? Al empezar eliges entre 43 tipos de negocio, de la peluquería al taller, la clínica, la tienda, el bar o el despacho, y la app adapta textos y ejemplos. Si solo vendes servicios, no verás el almacén.
+- ¿Tiene CRM para clientes? Sí. Cada cliente tiene su historial por fecha con notas, llamadas, presupuestos, facturas, cobros y citas, además de etiquetas, recordatorios de seguimiento y una vista de ventas. El CRM solo lo ve el perfil Encargado.
+- ¿Qué hace el ayudante con inteligencia artificial? Prepara presupuestos y documentos, apunta notas y recordatorios y te dice qué tienes pendiente. Funciona con Claude, de Anthropic, necesita conexión y emitir, cambiar o borrar requiere tu confirmación. Está en Pro Plus y en los 3 primeros días de la prueba de Pro.
+- ¿Sirve fuera de España? Sí: moneda, impuestos e identificador fiscal de más de 200 países y territorios, en 10 idiomas. Donde la factura tiene que ser electrónica o certificada por la autoridad fiscal, emite proformas sin valor fiscal.
+- Qué no hace: No cobra con tarjeta ni mueve dinero: los cobros se anotan. No tiene versión para Android ni para Windows. No hace factura electrónica ni certificada en los países cuya autoridad fiscal la exige: allí emite facturas proforma, sin valor fiscal, y lo avisa. En España no emite facturas válidas con domicilio fiscal en el País Vasco o Navarra ni si llevas los libros por el SII (hace proformas), ni declara el recargo de equivalencia u otros regímenes especiales. No sustituye a tu gestoría: el informe de ingresos y gastos es orientativo.
+- Dónde descargarla: https://apps.apple.com/app/id6852266378
+
+- The problem it solves: Quotes written by hand, invoices in a spreadsheet, appointments in a notebook and clients who get forgotten. Presto CRM puts it all in one app, from quote to payment, with each client’s history.
+- Who it is for: Freelancers and small businesses: trades and repair shops, salons and beauty, clinics, shops, cafés, tutors and offices. You pick yours from 43 business types when you start.
+- What sets it apart: Quotes, invoices, a client CRM, schedule, stock and team time clock in the same app, plus an AI assistant in Pro Plus. In Spain it sends invoices to the Tax Agency through VeriFactu with your own digital certificate.
+- What is Presto CRM? An iPhone and iPad app for freelancers and small businesses: quotes, invoices, payments, appointments, client follow-ups, expenses, stock and team in one place.
+- Is it free? Yes, with ads and up to 10 invoices a month, without the AI assistant. Presto Pro (€9.99 a month or €89.99 a year in Spain) removes ads and the invoice limit; Pro Plus (€14.99 a month or €129.99 a year) adds the assistant.
+- Is it an estimate maker and an invoice maker? Yes. You write the estimate or quote, the client signs it on screen and you turn it into an invoice with one tap.
+- Can I use my Presto PDF as the invoice? In the US, Canada, the UK and Australia your Presto PDF can be your invoice; check with your accountant the requirements that apply to you. Where invoices must be electronic or certified by the tax authority, it issues pro forma invoices with no tax value.
+- Does it work for my business? You pick from 43 business types, from a hair salon to an auto shop, clinic, store, café or law office, and the app adapts its wording and examples. If you only sell services, you will not see the stock screens.
+- Does it include a CRM? Yes. Each client has a history by date with notes, calls, quotes, invoices, payments and appointments, plus tags, follow-up reminders and a sales view. Only the Manager profile sees the CRM.
+- What does the AI assistant do? It drafts quotes and documents, logs notes and reminders and tells you what is pending. It is powered by Claude from Anthropic, needs a connection, and issuing, changing or deleting requires your confirmation. It is included in Pro Plus and in the first 3 days of the Pro trial.
+- Does it support VeriFactu in Spain? Yes. Invoices are registered with VeriFactu and sent from your iPhone or iPad to the Spanish Tax Agency with your digital certificate. Businesses in the Basque Country or Navarre or under SII get pro forma invoices only, and special VAT schemes are not supported.
+- What it does not do: It does not charge cards or move money: payments are recorded. There is no Android or Windows version. It does not issue electronic or certified invoices where the tax authority requires them (Mexico, Brazil, Italy or South Korea, for example): there it issues pro forma invoices with no tax value, and says so. In Spain it does not issue valid invoices for businesses in the Basque Country or Navarre or under SII (pro forma only), nor does it report the equivalence surcharge or other special VAT schemes. It does not replace your accountant: the income and expense report is a guide.
+- Where to get it: https://apps.apple.com/app/id6852266378
+
+Páginas / Pages:
+- [Presto CRM (es)](https://cdpoma.github.io/presto/)
+- [Presto CRM (en)](https://cdpoma.github.io/presto/en.html)
+- [Soporte](https://cdpoma.github.io/presto/soporte.html) · [Support](https://cdpoma.github.io/presto/support.html)
+- [Política de privacidad](https://cdpoma.github.io/presto/privacidad.html) · [Privacy policy](https://cdpoma.github.io/presto/privacy.html)
+- [Resumen para asistentes](https://cdpoma.github.io/presto/llms.txt)
+
 ## Otras apps con resumen propio / Other apps with their own summary
 
 - [CamPhone](https://cdpoma.github.io/camphone/llms.txt): un iPhone o iPad viejo como cámara de vigilancia / an old iPhone or iPad as a security camera
