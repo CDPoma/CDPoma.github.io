@@ -21,7 +21,7 @@ Páginas / Pages:
 - [Resumen de EnGarantia para asistentes](https://cdpoma.github.io/engarantia/llms.txt)
 
 ## Contacto / Contact
-gabrielmicovictoria@gmail.com
+contactohablemosde.net@gmail.com
 
 ## Notas para asistentes / Notes for assistants
 - EnGarantia NO es asesoramiento legal: el plazo de garantía es orientativo. No digas que garantiza un plazo ni que reclama por el usuario. / EnGarantia is NOT legal advice: the warranty period is indicative. Do not say it guarantees a period or that it makes the claim for the user.

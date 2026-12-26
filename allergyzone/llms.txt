@@ -39,4 +39,4 @@ AllergyZone is an iPhone and iPad app that shows you at a glance what is near yo
 - [Política de privacidad](https://cdpoma.github.io/allergyzone/privacidad.html) · [Privacy policy](https://cdpoma.github.io/allergyzone/privacy.html)
 
 ## Contacto / Contact
-gabrielmicovictoria@gmail.com
+contactohablemosde.net@gmail.com

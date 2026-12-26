@@ -55,4 +55,4 @@ TacticLiDAR is a LiDAR night vision app for iPhone Pro and iPad Pro: it turns th
 - [Política de privacidad](https://cdpoma.github.io/tacticlidar/privacidad.html) · [Privacy policy](https://cdpoma.github.io/tacticlidar/privacy.html)
 
 ## Contacto / Contact
-gabrielmicovictoria@gmail.com
+contactohablemosde.net@gmail.com

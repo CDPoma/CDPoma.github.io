@@ -65,4 +65,4 @@ PC Monitor is an iPhone and iPad app that shows a Windows PC's CPU and GPU tempe
 - [Política de privacidad](https://cdpoma.github.io/pc-monitor/privacidad.html) · [Privacy policy](https://cdpoma.github.io/pc-monitor/privacidad.html)
 
 ## Contacto / Contact
-gabrielmicovictoria@gmail.com
+contactohablemosde.net@gmail.com

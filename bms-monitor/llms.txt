@@ -59,4 +59,4 @@ BMS Monitor is a battery monitor app for iPhone, iPad and Android that reads the
 - [Política de privacidad](https://cdpoma.github.io/bms-monitor/soporte.html#privacidad) · [Privacy policy](https://cdpoma.github.io/bms-monitor/support.html#privacy)
 
 ## Contacto / Contact
-gabrielmicovictoria@gmail.com
+contactohablemosde.net@gmail.com
