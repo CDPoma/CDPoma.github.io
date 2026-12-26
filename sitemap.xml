@@ -1270,4 +1270,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/allergyzone/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/allergyzone/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/mi-cita/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mi-cita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mi-cita/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mi-cita/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mi-cita/en.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mi-cita/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mi-cita/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mi-cita/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mi-cita/soporte.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mi-cita/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mi-cita/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mi-cita/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mi-cita/support.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mi-cita/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mi-cita/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mi-cita/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mi-cita/privacidad.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mi-cita/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mi-cita/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mi-cita/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mi-cita/privacy.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mi-cita/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mi-cita/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mi-cita/privacidad.html"/>
+  </url>
 </urlset>
