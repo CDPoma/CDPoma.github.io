@@ -1,0 +1,42 @@
+# TrustCar
+
+## TrustCar: revisa un coche de segunda mano antes de comprarlo
+
+TrustCar es una app para iPhone y iPad que te ayuda a revisar un coche de segunda mano antes de comprarlo. Creas una ficha, apuntas precio, kilómetros y dudas y marcas lo que has comprobado.
+
+- Qué problema resuelve: Comprar un coche usado fiándose del anuncio: TrustCar ordena lo que hay que comprobar antes de pagar.
+- Para quién: Para quien va a comprar un coche de segunda mano y quiere comparar candidatos.
+- Qué la diferencia: Junta en una ficha tus comprobaciones, el informe de la DGT que importas, los anuncios comparables y un análisis con IA que no se presenta como revisión mecánica.
+- ¿La IA de TrustCar revisa el coche? No. Opina sobre lo que has anotado y lo que se ve en las fotos; no es una revisión mecánica.
+- ¿TrustCar pide el informe de la DGT? No. Lo pides tú en la DGT y lo importas en la ficha; se lee en tu teléfono.
+- ¿Necesito cuenta? No para crear fichas. Si compras o pides un análisis con IA se crea una cuenta anónima, sin nombre ni correo.
+- ¿Cuánto cuesta un informe completo? En España, 19,99 € uno, 49,99 € tres y 149,99 € diez. Pago único, sin suscripción.
+- ¿Qué pasa con mis fotos en el análisis con IA? Las caras y matrículas detectadas se tapan en el teléfono antes de enviarlas. Nuestro servidor no guarda las fotos; Anthropic puede conservarlas hasta 30 días.
+- ¿Cómo borro mi cuenta? En la pestaña Privacidad, en Tu cuenta, con «Borrar mi cuenta».
+- Qué no hace: No es una revisión mecánica ni certifica el coche. No consulta por ti registros de accidentes, robos, cargas o kilómetros. No pide el informe de la DGT ni envía tu matrícula. No asegura el mejor precio del país: compara solo las webs que consulta.
+- Dónde descargarla: próximamente en la App Store.
+
+## TrustCar: check a used car before you buy it
+
+TrustCar is an iPhone and iPad app that helps you check a used car before buying it. You create a car file, note price, mileage and doubts and tick what you have checked.
+
+- What it solves: Buying a used car on the strength of the ad: TrustCar organises what to check before paying.
+- Who it is for: For anyone buying a used car who wants to compare candidates.
+- What sets it apart: One file holds your checks, the DGT report you import, comparable ads and an AI analysis that does not pose as a mechanical inspection.
+- Does TrustCar’s AI inspect the car? No. It gives an opinion on what you noted and what shows in the photos; it is not a mechanical inspection.
+- Does TrustCar request the DGT report? No. You request it from the DGT and import it into the car file; it is read on your phone.
+- Do I need an account? Not to create car files. If you buy or ask for an AI analysis, an anonymous account with no name or email is created.
+- How much is a full report? In Spain, €19.99 for one, €49.99 for three and €149.99 for ten. One-off payment, no subscription.
+- What happens to my photos in the AI analysis? Detected faces and number plates are covered on the phone before sending. Our server does not store the photos; Anthropic may keep them for up to 30 days.
+- How do I delete my account? In the Privacy tab, under Your account, with “Delete my account”.
+- What it does not do: It is not a mechanical inspection and does not certify the car. It does not check accident, theft, finance or mileage registers for you. It does not request the DGT report or send your number plate. It does not promise the best price in the country: it only compares the websites it queries.
+- Where to get it: coming soon to the App Store.
+
+## Páginas / Pages
+- [TrustCar (es)](https://cdpoma.github.io/trustcar/)
+- [TrustCar (en)](https://cdpoma.github.io/trustcar/en.html)
+- [Soporte](https://cdpoma.github.io/trustcar/soporte.html) · [Support](https://cdpoma.github.io/trustcar/support.html)
+- [Política de privacidad](https://cdpoma.github.io/trustcar/privacidad.html) · [Privacy policy](https://cdpoma.github.io/trustcar/privacy.html)
+
+## Contacto / Contact
+contactohablemosde.net@gmail.com
