@@ -54,23 +54,32 @@
   <nav class="idiomas" aria-label="Language"><a href="privacidad.html" hreflang="es" lang="es">Español</a> <a href="privacidad-mx.html" hreflang="es-MX" lang="es-MX">Español (México)</a> <a href="privacy.html" hreflang="en" lang="en">English</a> <a href="privacidade.html" hreflang="pt-BR" lang="pt-BR">Português</a> <a href="datenschutz.html" hreflang="de" lang="de">Deutsch</a> <a href="confidentialite.html" hreflang="fr" lang="fr">Français</a> <a href="informativa.html" hreflang="it" lang="it">Italiano</a> <a href="privacy-ja.html" hreflang="ja" lang="ja">日本語</a> <a href="privacy-ko.html" hreflang="ko" lang="ko">한국어</a> <span>简体中文</span></nav>
 
   <div class="card">
-    <p><strong>摘要：</strong> NavyMaps 是一款船用绘图仪：罗盘和海图同屏显示。无需账户，也无需注册。您的位置、航点、航线和航迹，以及电池读数都保留在您的设备上。为显示海况，应用会以您的大致位置（精度约一公里）向公共服务请求预报。免费版显示 Google AdMob 广告（横幅、一段可免费解锁一个海图区域的视频，以及使用期间每 20 分钟一段可继续使用的视频）。其他广告网络也可能投放广告，且仅在您同意时才会个性化。NavyMaps Pro（订阅）可去除广告；每个海图区域为一次性购买，由 Apple 和 RevenueCat 处理。</p>
+    <p><strong>摘要：</strong> NavyMaps 是一款船用绘图仪：罗盘和海图同屏显示。无需账户，也无需注册。您的位置、航点、航线和航迹，以及电池读数都保留在您的设备上。为显示海况，应用会以您的大致位置（精度约一公里）向公共服务请求预报。免费版显示 Google AdMob 广告（横幅、一段可免费解锁一个海图区域的视频，以及使用期间每 20 分钟一段可继续使用的视频）。其他广告网络也可能投放广告，且仅在您同意时才会个性化。NavyMaps Pro（订阅）可去除广告；每个海图区域为一次性购买，由 Apple 和 RevenueCat 处理。若您开启“好友”，我们的服务器会保存您填写的名称以及您是否在航行，但绝不保存您的位置。3D 视图会向第三方服务请求航拍图和地形，这些服务能看到您查看的区域和您的 IP 地址。</p>
   </div>
 
   <h2>责任方</h2>
   <p>NavyMaps 的开发者 Gabriel Micó Victoria。如有任何数据相关问题，或要行使您的权利，请写信至 <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>。</p>
   <h2>位置与罗盘</h2>
-  <p>NavyMaps 仅在应用使用期间请求位置权限。它用于在海图上标出您的位置、提供航向和速度、引导您前往航点或返回落水者标记、记录航迹以及运行锚泊报警。所有计算都在您的设备上完成：我们不会接收您的位置，应用也不会在后台跟踪您（锚泊报警仅在应用保持在屏幕上打开时工作）。您的大致位置只有在请求海况预报时才会离开设备（见“海况”）。罗盘使用设备的运动传感器；其读数既不保存也不发送。</p>
+  <p>NavyMaps 仅请求“使用应用期间”的位置权限。它用于在海图上标出您的位置、提供航向和速度、引导您前往航点或返回落水者标记、记录航线以及运行锚泊报警。所有计算都在您的设备上完成：我们不会接收您的位置。<strong>只有在您记录航线时，应用才会在后台使用位置</strong>，以便在锁屏或切换到其他应用时继续记录（iOS 会显示提示）；停止记录后即不再使用。如果未停止记录应用就被关闭，并在数小时内重新打开，记录会继续。锚泊报警需要应用保持在屏幕上打开。请求海况预报时，您的大致位置会离开设备（见“海况”）。罗盘使用设备的运动传感器；其读数既不保存也不发送。</p>
   <h2>蓝牙与船上电池</h2>
   <p>NavyMaps 请求蓝牙权限，以读取带 JBD（Xiaoxiang）BMS 的锂电池。读数（电量、电压、电流、温度、循环次数和电芯）显示在屏幕上，并保留在设备中：不会发送到任何地方。</p>
   <h2>远程电池站</h2>
   <p>如果您在“远程”标签中输入 BMS Monitor 站点的代码，NavyMaps 会连接 BMS Monitor 项目的 Google Firebase Realtime Database（与 BMS Monitor 应用使用的相同），以读取该站点的实时数据，并在该代码旁写入一条小的在线记录：您最后一次查看的时间、应用是否在前台，以及一个随机的会话标识符。不会发送您的姓名、电子邮件、位置或广告标识符。该记录可被站点所有者看到，Google 作为处理方也能看到；Google 还会看到连接的 IP 地址。代码保存在您的设备上，以免您再次输入。如果您从未输入代码，应用就永远不会连接 Firebase。</p>
   <h2>海况</h2>
   <p>为显示浪和流，应用会向欧盟的 Copernicus Marine 公共 WMTS 服务请求您所在位置（若无位置则为地图中心）的数值。请求包含该点的网格单元（精度约一公里）和时间；在您使用应用且有信号时，它可能自动重复。对于西班牙国家气象局（AEMET）的沿岸公报，应用会调用托管在 Supabase 上的我们的一个函数，该函数只接收最近沿岸区域的编号（不接收坐标），并返回公报。与任何服务器一样，这些服务会看到您连接所用的 IP 地址。最近一次预报保存在设备上，以便无信号时也能查看。</p>
+  <h2>航拍图与地形（3D）</h2>
+  <p>仅当您使用 3D 视图（无人机视角和“回放”），或为离线查看而下载卫星图和地形时，应用才会直接向以下服务请求图像：航拍图来自西班牙国家地理研究所（www.ign.es）和 EOX（tiles.maps.eox.at），地形来自 Mapterhorn（tiles.mapterhorn.com）。这些服务器能看到您查看或下载的区域以及您连接所用的 IP 地址，并适用它们各自的政策。这些请求的内容不会传给我们。</p>
+  <p>PNOA · IGN España (CC BY 4.0) · EOxCloudless <a href="https://cloudless.eox.at" target="_blank" rel="noopener">https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · © <a href="https://mapterhorn.com" target="_blank" rel="noopener">Mapterhorn</a> · © OpenStreetMap · EMODnet Bathymetry</p>
+  <h2>好友</h2>
+  <p>此功能可选，无需注册：不需要电子邮件、密码或账户。在您填写名称并点按“开启好友功能”之前，设备不会发送任何内容。经您允许的人可以知道您是否在航行以及从何时开始。<strong>您的位置和航线绝不会被发送。</strong></p>
+  <p>我们的服务器（Supabase）保存：您填写的名称；设备的随机标识符和由设备生成的密钥（密钥仅保存其哈希值）；您的好友码；您的好友关系以及您允许查看的人；好友请求（30 天后失效）；您的拉黑和举报记录；设备最后一次连接服务器的时间；以及仅在您允许某人时，您是否在航行及开始时间。为防止滥用，我们还保存您 IP 地址的不可逆哈希值，超过一天后，在有人再次使用“好友”时删除。两年未出现的设备数据会被删除。</p>
+  <p>收到您请求的人和您的好友会看到您的名称以及用于区分设备的四个字符。只有您逐一勾选“可以查看我是否在航行”的好友才能看到您是否在航行。正在记录航线或正在导航即视为“航行中”；该状态每隔几分钟发送一次，15 分钟没有消息后，您不再显示为航行中。</p>
+  <p>对每位好友和每个请求，您都可以<strong>拉黑</strong>（好友关系消失，对方无法再次请求）或<strong>举报</strong>（除拉黑外，含对方名称的举报最长保存一年）。冒犯性名称会被拒绝。您也可以删除好友或更换您的代码。</p>
   <h2>保存在您设备上的内容</h2>
-  <p>在应用自身的存储空间中，NavyMaps 保存：您的航点（最多 100 个）、已命名的航线、记录的航迹、锚泊报警设置、您的北向偏好（磁北或真北）、站点代码、最近一次海况预报、20 分钟广告周期的使用秒数、您用视频解锁的免费海图区域、您通过 Pro 选择的海图区域，以及商店确认的最近购买状态。这些内容都不会发送给我们；删除应用时即被删除。海图位于应用内：查看海图不消耗流量。</p>
+  <p>在应用自身的存储空间中，NavyMaps 保存：您的航点（最多 100 个）、已命名的航线、记录的航迹、锚泊报警设置、您的北向偏好（磁北或真北）、站点代码、最近一次海况预报、20 分钟广告周期的使用秒数、您用视频解锁的免费海图区域、您通过 Pro 选择的海图区域，以及商店确认的最近购买状态。除“好友”数据（见上文）外，这些内容都不会发送给我们；删除应用时即被删除。海图位于应用内：查看海图不消耗流量。您记录的航线（若已开启 iCloud 备份，则包含在备份中）以及下载的卫星图和地形（“删除已下载内容”可将其清除）也保存在设备上。只有当您以 GPX 文件或视频形式分享时，航线才会离开设备；将视频保存到“照片”时，应用只请求添加权限，不请求查看您的照片。</p>
   <h2>广告</h2>
   <p>免费版显示来自 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a> 的广告：底部一个横幅；一段有奖励的视频，若您观看，即可免费解锁一个海图区域；之后，每使用 20 分钟，再有一段有奖励的视频供您继续（或者您可以升级为 Pro）。当船只航行、锚泊、按航线行驶或处于落水者报警时，视频提示会等待。NavyMaps Pro 不显示广告，应用也不请求广告。</p>
+  <p>免费版需要网络，因为没有网络就没有广告：<strong>无信号时无法使用</strong>，但人员落水、锚泊报警和 GPS 坐标除外。拥有 NavyMaps Pro 或已购买的海图时，无信号也可使用。</p>
   <p><strong>中介。</strong> AdMob 可通过应用所包含适配器的第三方广告网络投放广告：InMobi、Pangle、BIGO Ads、BidMachine、Chartboost、DT Exchange、Moloco、Meta Audience Network、Unity Ads、Liftoff 和 PubMatic。为了投放广告，这些网络可能依其各自的政策接收技术数据，例如 IP 地址、设备型号，以及若您同意则接收的广告标识符（IDFA）。应用不会向它们提供您的位置或电池读数。</p>
   <p><strong>同意。</strong> 在欧洲经济区、英国和瑞士，应用在请求任何广告之前，会显示 Google 的同意表单（UMP）。随后它请求 Apple 的跟踪许可（ATT）：在该区域之外总是会请求；在该区域之内，仅当您在表单中同意个性化广告时才请求。<strong>若您同意</strong>，Google 及这些网络可显示个性化广告，并依据 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google 的政策</a> 及各网络自身的政策，连同 IP 地址和设备型号等技术数据，使用设备的广告标识符（IDFA）。<strong>若您不同意</strong>，广告仍会出现，但不做个性化。您可在“设置”>“隐私与安全性”>“跟踪”中更改选择；在 Google 表单要求的情况下，也可通过“海图和区域”页面中的“广告隐私”按钮更改。</p>
   <h2>使用分析（Firebase Analytics）</h2>
@@ -78,16 +87,17 @@
   <h2>购买</h2>
   <p>购买由 Apple 通过您的 Apple ID 完成：我们从不会看到您的付款信息。NavyMaps Pro 是自动续订的订阅（按月或按年），每个海图区域为一次性购买。为了知道您买了什么，应用使用 <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a>（一项购买管理服务），它会接收购买数据、安装的匿名标识符，以及 IP 地址、设备型号和应用版本等技术数据。不会向其提供您的姓名、电子邮件或位置。“恢复购买”位于“海图和区域”页面中。商店最近一次的真实响应保存在设备上：网络故障绝不会让您失去已购买的内容。</p>
   <h2>我们不做的事</h2>
-  <p>NavyMaps 没有账户，不收集您的姓名、电子邮件、联系人或照片，也不向任何人出售数据。除上述使用分析（仅在您同意时）以及广告网络接收的技术数据（仅限免费版）外，没有任何跟踪工具。</p>
+  <p>NavyMaps 没有账户，不索要电子邮件或密码，不读取您的联系人或照片，也不向任何人出售数据。我们保存的唯一名称是您开启“好友”时填写的名称。除上述使用分析（仅在您同意时）以及广告网络接收的技术数据（仅限免费版）外，没有任何跟踪工具。</p>
   <h2>删除您的数据</h2>
   <p>设备上的所有内容在删除应用时即被删除（或在应用内逐个删除航点、航线和航迹）。购买记录属于您的 Apple ID，可通过“恢复购买”找回。远程站点的在线记录（见上文）由我们负责删除：请用站点代码写信给我们，我们会将其删除。其他服务（Google、RevenueCat、广告网络、Copernicus 和 AEMET）接收的数据，依其各自的政策保存。</p>
+  <p><strong>“好友”数据：</strong>这些数据在服务器上，删除应用并不会删除它们。请在有信号时进入 菜单 &gt; 好友，点按“删除我的好友数据”（点两次）：您的名称、代码、好友关系、请求、拉黑记录、航行状态以及您提交的举报都会被删除。他人针对您的举报最长保存一年。如果您已删除应用，请写信至 <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>，注明您在“好友”中使用的名称，如有代码也请一并提供。</p>
   <h2>未成年人与权利</h2>
   <p>NavyMaps 不面向儿童，我们也不会有意收集儿童的数据。您可以通过写信至 <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a> 行使《通用数据保护条例》（GDPR）规定的权利（访问、更正、删除、反对、限制处理和数据可携带），并可向西班牙数据保护局（<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>）投诉。</p>
-  <p>法律依据：个性化广告，基于您的同意，您可随时撤回；非个性化广告，基于我们为免费版提供资金的合法利益；海况预报和远程站点，为您在使用时请求的服务；购买，为履行与您的合同。</p>
+  <p>法律依据：个性化广告，基于您的同意，您可随时撤回；非个性化广告，基于我们为免费版提供资金的合法利益；海况预报和远程站点，为您在使用时请求的服务；购买，为履行与您的合同。此外：“好友”功能基于您开启时的同意及向您提供所请求的服务；IP 哈希值和举报基于防止滥用的合法利益；航拍图和地形是为提供您使用时请求的服务。</p>
   <h2>变更</h2>
   <p>如果应用改变了其数据处理方式，本页面会先行更新，并更改下方的日期。</p>
 
-  <div class="foot">NavyMaps · 生效日期 2026-12-25 · Gabriel Micó Victoria</div>
+  <div class="foot">NavyMaps · 生效日期 2026-12-27 · Gabriel Micó Victoria</div>
 </div>
 </body>
 </html>
