@@ -68,8 +68,8 @@
   <h2>海況予報</h2>
   <p>波と海流を表示するため、アプリはCopernicus Marine（欧州連合）の公開WMTSサービスに、現在地（現在地がない場合は地図の中心）の値を問い合わせます。リクエストには、その地点のグリッドセル（精度は約1km）と時刻が含まれます。アプリの使用中に電波があれば、自動的に繰り返されることがあります。スペイン気象庁（AEMET）の沿岸予報には、Supabase上の当方の関数を呼び出します。この関数が受け取るのは最寄りの沿岸区域の番号だけで（座標は受け取りません）、予報を返します。これらのサービスは、どのサーバーとも同様に、接続元のIPアドレスを見ます。直近の予報は端末に保存され、電波がなくても見られます。</p>
   <h2>航空写真と地形（3D）</h2>
-  <p>3D表示（ドローン視点と「再生」）を使うとき、または圏外で見るために写真と地形を保存するときに限り、アプリは次のサービスに画像を直接取得しに行きます。航空写真はスペイン国土地理院（www.ign.es）とEOX（tiles.maps.eox.at）、地形はMapterhorn（tiles.mapterhorn.com）です。これらのサーバーには、表示または保存する範囲と接続元のIPアドレスが分かり、各社のポリシーが適用されます。これらの通信の内容は当方には届きません。</p>
-  <p>PNOA · IGN España (CC BY 4.0) · EOxCloudless <a href="https://cloudless.eox.at" target="_blank" rel="noopener">https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · © <a href="https://mapterhorn.com" target="_blank" rel="noopener">Mapterhorn</a> · © OpenStreetMap · EMODnet Bathymetry</p>
+  <p>3D表示（ドローン視点と「再生」）を使うとき、または圏外で見るために写真と地形を保存するときに限り、アプリは次のサービスに画像を直接取得しに行きます。航空写真はスペイン国土地理院（www.ign.es）とEOX（tiles.maps.eox.at）、地形はMapterhorn（tiles.mapterhorn.com）です。これらのサーバーには、表示または保存する範囲と接続元のIPアドレスが分かり、各社のポリシーが適用されます。これらの通信の内容は当方には届きません。3Dの建物・樹木・桟橋も同じようにOpenFreeMap（tiles.openfreemap.org）から取得します。</p>
+  <p>PNOA · IGN España (CC BY 4.0) · EOxCloudless <a href="https://cloudless.eox.at" target="_blank" rel="noopener">https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · © <a href="https://mapterhorn.com" target="_blank" rel="noopener">Mapterhorn</a> · OpenFreeMap © OpenMapTiles · © OpenStreetMap · EMODnet Bathymetry</p>
   <h2>友だち</h2>
   <p>任意の機能で、登録は不要です（メールアドレス、パスワード、アカウントはありません）。名前を入力して「友だち機能を有効にする」を押すまで、端末から何も送信されません。許可した相手は、あなたが航行中かどうかと、いつからかを確認できます。<strong>位置情報とルートが送られることはありません。</strong></p>
   <p>当方のサーバー（Supabase）に保存されるのは、入力した名前、端末のランダムな識別子と端末が生成した秘密の値（秘密の値はハッシュのみ）、友だちコード、友だち関係と許可した相手、申請（30日で失効）、ブロックと通報、端末がサーバーに最後に接続した日時、そして誰かに許可した場合に限り、航行中かどうかと開始時刻です。不正利用を防ぐため、IPアドレスの復元できないハッシュも保存し、1日経過後、次に誰かが「友だち」を使うときに削除します。2年間接続のない端末のデータは削除されます。</p>

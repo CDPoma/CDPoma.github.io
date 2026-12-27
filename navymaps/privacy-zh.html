@@ -68,8 +68,8 @@
   <h2>海况</h2>
   <p>为显示浪和流，应用会向欧盟的 Copernicus Marine 公共 WMTS 服务请求您所在位置（若无位置则为地图中心）的数值。请求包含该点的网格单元（精度约一公里）和时间；在您使用应用且有信号时，它可能自动重复。对于西班牙国家气象局（AEMET）的沿岸公报，应用会调用托管在 Supabase 上的我们的一个函数，该函数只接收最近沿岸区域的编号（不接收坐标），并返回公报。与任何服务器一样，这些服务会看到您连接所用的 IP 地址。最近一次预报保存在设备上，以便无信号时也能查看。</p>
   <h2>航拍图与地形（3D）</h2>
-  <p>仅当您使用 3D 视图（无人机视角和“回放”），或为离线查看而下载卫星图和地形时，应用才会直接向以下服务请求图像：航拍图来自西班牙国家地理研究所（www.ign.es）和 EOX（tiles.maps.eox.at），地形来自 Mapterhorn（tiles.mapterhorn.com）。这些服务器能看到您查看或下载的区域以及您连接所用的 IP 地址，并适用它们各自的政策。这些请求的内容不会传给我们。</p>
-  <p>PNOA · IGN España (CC BY 4.0) · EOxCloudless <a href="https://cloudless.eox.at" target="_blank" rel="noopener">https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · © <a href="https://mapterhorn.com" target="_blank" rel="noopener">Mapterhorn</a> · © OpenStreetMap · EMODnet Bathymetry</p>
+  <p>仅当您使用 3D 视图（无人机视角和“回放”），或为离线查看而下载卫星图和地形时，应用才会直接向以下服务请求图像：航拍图来自西班牙国家地理研究所（www.ign.es）和 EOX（tiles.maps.eox.at），地形来自 Mapterhorn（tiles.mapterhorn.com）。这些服务器能看到您查看或下载的区域以及您连接所用的 IP 地址，并适用它们各自的政策。这些请求的内容不会传给我们。3D 建筑、树木和码头同样向 OpenFreeMap（tiles.openfreemap.org）请求。</p>
+  <p>PNOA · IGN España (CC BY 4.0) · EOxCloudless <a href="https://cloudless.eox.at" target="_blank" rel="noopener">https://cloudless.eox.at</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016), CC BY 4.0 · © <a href="https://mapterhorn.com" target="_blank" rel="noopener">Mapterhorn</a> · OpenFreeMap © OpenMapTiles · © OpenStreetMap · EMODnet Bathymetry</p>
   <h2>好友</h2>
   <p>此功能可选，无需注册：不需要电子邮件、密码或账户。在您填写名称并点按“开启好友功能”之前，设备不会发送任何内容。经您允许的人可以知道您是否在航行以及从何时开始。<strong>您的位置和航线绝不会被发送。</strong></p>
   <p>我们的服务器（Supabase）保存：您填写的名称；设备的随机标识符和由设备生成的密钥（密钥仅保存其哈希值）；您的好友码；您的好友关系以及您允许查看的人；好友请求（30 天后失效）；您的拉黑和举报记录；设备最后一次连接服务器的时间；以及仅在您允许某人时，您是否在航行及开始时间。为防止滥用，我们还保存您 IP 地址的不可逆哈希值，超过一天后，在有人再次使用“好友”时删除。两年未出现的设备数据会被删除。</p>
