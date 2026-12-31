@@ -1180,9 +1180,13 @@ genieesspv.jp, s39, RESELLER
 # Pangle (pangleglobal.com/integration/app-ads-txt; ID de cuenta del panel), 17/12/2026
 pangleglobal.com, 5048209, DIRECT
 
-# InMobi cuenta DIRECT (Google SDK Bidding), 25/12/2026
-inmobi.com, ccdae6b0c2e543fbaa2133a299ca5e10, DIRECT, 83e75a7ae333ca9d
-
-# BIGO Ads, líneas nuevas 25/12/2026
+# BIGO Ads, líneas nuevas 31/12/2026
 genieesspv.jp, s29, RESELLER
 triplelift.com, 14860, RESELLER, 6c33edb13117fd86
+themediagrid.com, 328HRE, RESELLER, 9fac4a4a87c2a44f
+richaudience.com, Qq0yB8YjBj, RESELLER
+vdo.ai, 20154, RESELLER
+e-planning.net, aaa40d23477b9b02, RESELLER, c1ba615865ed87b2
+improvedigital.com, 3101, RESELLER
+krushmedia.com, AJxF6R746a9M6CaTvK, RESELLER
+loopme.com, 22655, RESELLER, 6c8d5f95897a5a3b
