@@ -46,7 +46,7 @@
   <p class="sub">Support and privacy</p>
 
   <div class="card">
-    <p><strong>Quick summary:</strong> the game does not ask for or store any personal data. There is no account, sign-up, email or password. What goes over the internet is: ads (Google AdMob), the check of your purchases (RevenueCat and Apple) and, only when needed, the check of the minimum game version and online games with other people (Supabase). Personalised ads are only enabled with your consent where the law requires it.</p>
+    <p><strong>Quick summary:</strong> the game does not ask for your name or email. There is no account, sign-up or password. What goes over the internet is: ads and the data their providers collect (Google AdMob and its mediation networks, on iPhone and iPad), usage statistics (Google), the check of your purchases (the store and, on iPhone and iPad, RevenueCat) and, when needed, the check of the minimum game version, the QR unlock and online games with other people (Supabase). Personalised ads are only enabled with your consent where the law requires it.</p>
   </div>
 
   <h2>What the game is</h2>
@@ -56,7 +56,7 @@
     <li><strong>Campaign</strong>: the levels of the five worlds, one after another.</li>
     <li><strong>With friends</strong>: two to four pilots, on the same device or online, with a room code or matched with another player. In Race everyone runs the same stretch, with no health: heat rises with lasers and at the limit the ship drops for a moment.</li>
   </ul>
-  <p>There are six ships —Halcón, Aguja, Mamut, Cometa, Bumerán and Escarabajo—, each with its own handling. You play with the touchscreen or a controller. The game is in Spanish and English.</p>
+  <p>There are six ships —Halcón, Aguja, Mamut, Cometa, Bumerán and Escarabajo—, each with its own handling. You play with the touchscreen or a controller. The game is in Spanish (Spain and Latin America), English, Brazilian Portuguese, German, French and Italian.</p>
 
   <h2>What is free and what is paid</h2>
   <p>The download is free and the Halcón ship is free. Without buying anything, the game shows ads, as explained in <em>Ads and consent</em> below.</p>
@@ -73,16 +73,17 @@
     <li><strong>Pack of 3 ships</strong>, €1.09: choose any 3 of the five ships. Single ships are not sold on Windows.</li>
   </ul>
   <p>The game can also be downloaded free from itch.io. It is the same version, but purchases are made only in the Microsoft Store. Nothing is paid on itch.io.</p>
+  <p><strong>On Linux</strong> (itch.io) there are no purchases: the buy buttons are not shown and levels are opened with the video watched on your iPhone through a QR code.</p>
   <p>Purchases can be restored on another device with the same Apple account (the "Restore purchases" button).</p>
 
   <h2>What data is stored and where</h2>
-  <p><strong>No personal data.</strong> No name or email is requested and no account is created. The game does not read your contacts, location, photos, camera or microphone.</p>
-  <p>Your progress —levels completed, worlds and ships unlocked, language, volume and controls— is stored <strong>only on your device</strong>. It is not uploaded to any server or synced, and it is deleted when you uninstall the game.</p>
+  <p>No name or email is requested and no account is created. The game does not read your contacts, photos or microphone, and does not ask for your location. The camera is only used on iPhone and iPad to read the QR code from the computer. What ads and statistics collect is explained below.</p>
+  <p>Your progress —levels completed, worlds and ships unlocked, language, volume and controls— is stored <strong>only on your device</strong>. It is not uploaded to any server or synced.</p>
 
   <h2>Playing online</h2>
   <p>The online "With friends" mode and the leaderboards use <strong>Supabase</strong>, a database and real-time service contracted by the developer. It works like this:</p>
   <ul>
-    <li>Your device opens an <strong>anonymous session</strong>: a random identifier created when you install the game. It carries no email, name, account or the device's advertising identifier.</li>
+    <li>Your device opens an <strong>anonymous session</strong>: a random identifier created the first time it is needed. It carries no email, name, account or the device's advertising identifier.</li>
     <li>You <strong>do not type your pilot name</strong>: the game makes it up from a closed list of words and three digits (for example "Solar Halcón 417"). There is no text field in the game.</li>
     <li>During a game only each player's <strong>controls</strong> and the room data are sent: ship, "ready", made-up name and game version. No video, voice or content written by you is sent.</li>
     <li><strong>There is no chat</strong>, neither text nor voice. There is no way to send a message to another player.</li>
@@ -92,37 +93,82 @@
   <p>If you play alone or with someone on the same device, no connection is needed to play.</p>
 
   <h2>Mandatory update</h2>
-  <p>When the game opens it asks Supabase for the minimum supported version (only the game name and platform are sent; the server receives your IP address as in any connection). If your version is older, the game asks you to update from the App Store before continuing. Without a connection you can play normally.</p>
+  <p>When the game opens it asks Supabase for the minimum supported version (only the game name and platform are sent; the server receives your IP address as in any connection). If your version is older, the game asks you to update before continuing, from the App Store (iPhone, iPad and Mac) or the Microsoft Store (Windows). On Linux the game is never blocked. Without a connection you can play normally.</p>
 
   <h2>Ads and consent</h2>
   <p>The game shows Google AdMob ads:</p>
   <ul>
-    <li>a <strong>rewarded video</strong> before each new level or game, in every mode (Campaign, Survival and With friends), and before each online room. You watch it to open the level or room. Trying the same level again does not ask for another video.</li>
-    <li>an <strong>app-open ad</strong> when you open the game or come back to it after thirty minutes or more away, on one in five launches. It does not appear to people who bought the game.</li>
+    <li>a <strong>rewarded video</strong> to open each level (except the first Campaign level, which is free), each Race series on the same device, Survival and each online room. Retrying does not ask for another video, but if you leave and come back it may be asked again. It does not appear to people who bought the game.</li>
+    <li>an <strong>app-open ad</strong>, at most on one in four openings (both launching the game and each return to it count), never in the middle of a race. It does not appear to people who bought the game.</li>
     <li>an <strong>optional rewarded ad</strong>: only if you choose to watch it, when you are destroyed, to continue where you were with full health. It never appears on its own. It also appears to people who bought the game.</li>
   </ul>
   <p>If no video can be shown (no ad available, no connection, or no permission for ads), the level or room does not open. You can try again, buy the game or go back. In the European Economic Area, the United Kingdom and Switzerland, the "Ad privacy" button is also shown there.</p>
-  <p><strong>On Mac and Windows</strong> there are no Google ads. To open a level without buying, the computer shows a QR code. Scan it with Laser Racer on your iPhone, watch the video on the iPhone, and the level opens on the computer.</p>
+  <p><strong>On Mac, Windows and Linux</strong> there are no ads inside the game. To open a level without buying, the computer shows a QR code. Scan it with Laser Racer on your iPhone, watch the video on the iPhone, and the level opens on the computer.</p>
   <p>When you open the game for the first time, and before any ad is requested, this happens, in this order:</p>
   <ol>
     <li>In the European Economic Area, the United Kingdom and Switzerland, Google's consent form.</li>
-    <li>On iPhone and iPad, a short Google screen explaining tracking and then Apple's prompt asking whether you allow the app to track you.</li>
+    <li>On iPhone and iPad, a short Google screen explaining tracking and then Apple's prompt asking whether you allow the app to track you (if you refused in the previous form, you are not asked).</li>
     <li>Only then does AdMob start, and only if the consent step allows it.</li>
   </ol>
-  <p>If you allow it, AdMob may use the device's advertising identifier to personalise and measure ads; if not, ads still appear but are not personalised or are limited to what your choice allows. In both cases Google receives technical device data, such as the IP address. <strong>Saying no is perfectly valid</strong>: the game works exactly the same.</p>
+  <p>If you allow it, AdMob and its mediation networks may use the device's advertising identifier to personalise and measure ads; if not, ads still appear but are not personalised or are limited to what your choice allows. In both cases Google and the networks may receive technical device data, such as the IP address. <strong>Saying no is perfectly valid</strong>: the game works exactly the same.</p>
   <p><strong>Change your choice:</strong> in the European Economic Area, the United Kingdom and Switzerland, the <strong>"Ad privacy"</strong> button in the game's Settings reopens Google's form. The tracking permission is changed in iPhone or iPad Settings → Privacy &amp; Security → Tracking. The Settings also link to this page.</p>
+
+  <h2>Ad networks on iPhone and iPad</h2>
+  <p>Ads are served with Google AdMob and its mediation: several networks compete for each slot, so an ad may come from any of them. The iPhone and iPad app includes the code (SDK) of these, each with its own privacy policy:</p>
+  <ul>
+    <li><a href="https://policies.google.com/privacy">Google AdMob</a></li>
+    <li><a href="https://www.facebook.com/privacy/policy/">Meta Audience Network</a></li>
+    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity Ads</a></li>
+    <li><a href="https://liftoff.io/privacy-policy/">Liftoff Monetize (Vungle)</a></li>
+    <li><a href="https://www.pangleglobal.com/privacy">Pangle</a></li>
+    <li><a href="https://www.tiktok.com/legal/privacy-policy">TikTok Business SDK</a></li>
+    <li><a href="https://www.inmobi.com/privacy-policy">InMobi</a></li>
+    <li><a href="https://www.bigossp.com/policy/en/privacy.html">BIGO Ads</a></li>
+    <li><a href="https://bidmachine.io/privacy-policy/">BidMachine</a></li>
+    <li><a href="https://www.chartboost.com/company/legal/privacy-policy/">Chartboost</a></li>
+    <li><a href="https://www.digitalturbine.com/privacy-policy/">DT Exchange (Digital Turbine)</a></li>
+    <li><a href="https://www.moloco.com/privacy-policy">Moloco</a></li>
+    <li><a href="https://pubmatic.com/legal/privacy-policy/">PubMatic</a></li>
+    <li><a href="https://www.lycorp.co.jp/en/company/privacypolicy/">LY Ads (LINE / FIVE)</a></li>
+    <li><a href="https://www.i-mobile.co.jp/privacy.html">i-mobile</a></li>
+    <li><a href="https://www.maio.jp/privacy/">maio</a></li>
+    <li><a href="https://www.vpon.com/en/privacy-policy/">Vpon</a></li>
+  </ul>
+  <h3>What data they may collect</h3>
+  <p>Depending on the network, and according to what each SDK declares:</p>
+  <ul>
+    <li><strong>Approximate location</strong>, inferred for example from the IP address. Some SDKs also declare <strong>precise location</strong>; the game does not ask for location permission.</li>
+    <li>Device <strong>identifiers</strong> (the advertising one only if you allow tracking) or user identifiers.</li>
+    <li><strong>Advertising and interaction data</strong>: which ads are shown and what you do with them.</li>
+    <li><strong>Diagnostics and performance</strong>: crashes and operating data.</li>
+    <li><strong>Other data</strong>: technical, usage or customer support data; one SDK also declares photos or videos.</li>
+  </ul>
+  <p>Some of these networks declare that they use data for tracking, that is, to combine it with data from other apps and websites for advertising.</p>
+
+  <h2>Usage statistics</h2>
+  <ul>
+    <li><strong>iPhone and iPad</strong>: Firebase Analytics (Google). It measures automatic events (such as first open, sessions and time of use), when the unlock screen appears and when a rewarded ad is watched. Google receives technical device data and an installation identifier, not the advertising identifier. In the European Economic Area, the United Kingdom and Switzerland it is only enabled if you consent in Google's form; elsewhere, it is enabled when that form is not required or when your answer allows it. The installation identifier is shared with RevenueCat to link it to purchases.</li>
+    <li><strong>Mac, Windows and Linux</strong>: Google Analytics, <strong>only if you tick</strong> the anonymous usage statistics box in Settings (unticked by default). It sends game launches, games started, unlock screens, ads watched through QR and in-game purchases, with a random identifier that is deleted when you untick the box.</li>
+  </ul>
+  <p>More information: <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://policies.google.com/privacy">Google's policy</a>.</p>
 
   <h2>Third-party services</h2>
   <table>
     <tr><th>Service</th><th>What for</th></tr>
-    <tr><td>Google AdMob</td><td>The ads described above, with the relevant consent. It receives technical device data and, if you allow it, the advertising identifier.</td></tr>
-    <tr><td>RevenueCat + Apple (purchases)</td><td>Checks with the store what you have bought. It receives an anonymous app identifier and Apple's purchase receipt; it does not receive your name or email.</td></tr>
-    <tr><td>Supabase</td><td>Online games, leaderboards and the minimum version check, with an anonymous session and a pilot name made up by the game.</td></tr>
+    <tr><td>Google AdMob and its mediation networks</td><td>The ads described above (iPhone and iPad), with the relevant consent.</td></tr>
+    <tr><td>Firebase Analytics / Google Analytics</td><td>The usage statistics described above.</td></tr>
+    <tr><td><a href="https://www.revenuecat.com/privacy">RevenueCat</a> + Apple (purchases on iPhone and iPad)</td><td>Checks with the store what you have bought. It receives an anonymous app identifier, Apple's purchase receipt and, when statistics are enabled, the Firebase installation identifier; it does not receive your name or email. On Mac and Windows purchases are checked directly with Apple and Microsoft.</td></tr>
+    <tr><td><a href="https://supabase.com/privacy">Supabase</a></td><td>Online games, leaderboards, the minimum version check and the QR unlock.</td></tr>
   </table>
-  <p>No other analytics tool, social network or other service is used.</p>
 
   <h2>Permissions</h2>
-  <p>The game asks for no system permission: no camera, microphone, location, contacts, photos or notifications. The only prompt is Apple's tracking prompt described above.</p>
+  <ul>
+    <li><strong>Tracking</strong> (iPhone and iPad): Apple's prompt described above.</li>
+    <li><strong>Camera</strong> (iPhone and iPad): only if you use the option to scan the computer's QR code.</li>
+    <li><strong>Photos and calendar</strong>: the game does not read them. An ad may offer to save an image or an event; if you tap and accept, the system asks for permission.</li>
+    <li><strong>Location</strong>: the game does not ask for it. The app carries the text for that permission because some advertising SDKs contain location functions.</li>
+  </ul>
+  <p>The game does not ask for microphone, contacts or notifications.</p>
 
   <h2>Purchases and refunds</h2>
   <p>Purchases are one-time payments and do not renew. Billing and refunds are handled by the store where you bought the game, not the developer: Apple for iPhone, iPad and Mac, Microsoft for Windows. To request an Apple refund: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. For a Microsoft Store purchase, request the refund through Microsoft.</p>
@@ -134,7 +180,7 @@
   <p>For any problem, question, bug or suggestion, and to exercise your rights of access, rectification, erasure, objection, restriction and portability: <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>. Replies are in Spanish or English.</p>
   <p>Data controller: Gabriel Micó Victoria (Spain). You can also complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es">aepd.es</a>).</p>
 
-  <p class="foot">Last updated: 14 November 2026.</p>
+  <p class="foot">Last updated: 1 January 2027.</p>
 </div>
 </body>
 </html>
