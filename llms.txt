@@ -1170,6 +1170,44 @@ Páginas / Pages:
 - [Política de privacidad](https://cdpoma.github.io/mythree/privacidad.html) · [Privacy policy](https://cdpoma.github.io/mythree/privacy.html)
 - [Resumen para asistentes](https://cdpoma.github.io/mythree/llms.txt)
 
+## HotCoffee: Noticias financieras con análisis de IA / Financial news with AI analysis
+
+HotCoffee es una app de noticias financieras para iPhone y iPad. Reúne las noticias de bolsa, economía y criptomonedas de medios en español, las actualiza cada 15 minutos y marca cada una con una tacita de café del color de su importancia. La noticia importante más reciente queda arriba, en una banda roja. / HotCoffee is a financial news app for iPhone and iPad. It gathers stock market, economy and crypto news from Spanish-language media, updates them every 15 minutes and tags each story with a coffee cup coloured by its importance. The latest high-impact story stays on top, in a red banner. The app and the analyses are in English; headlines and summaries appear in Spanish.
+
+Hechos comprobables / Verifiable facts:
+- Qué problema resuelve: Hay demasiadas noticias financieras y cuesta ver cuál importa. HotCoffee reúne las de bolsa, economía y criptomonedas de medios en español y marca cada una con una tacita de café: roja (importancia alta), naranja (media) o verde (baja).
+- Para quién: Traders y pequeños inversores, y también quien todavía no invierte y quiere entender el mercado.
+- Qué la diferencia: La importancia se ve de un vistazo y el análisis con IA se hace según dónde inviertes y los temas que sigues, sin pedirte cantidades y sin decirte qué comprar ni vender.
+- ¿Qué app de noticias financieras me dice cuáles son importantes? HotCoffee marca cada noticia de bolsa, economía y criptomonedas con una tacita roja, naranja o verde según su importancia estimada, y deja arriba la noticia roja más reciente. Llegará al App Store para iPhone y iPad.
+- ¿Hay una app de noticias de bolsa y cripto en español con resumen hecho por IA? Sí, HotCoffee: reúne noticias de medios en español y, con una cuenta, genera un análisis con IA de las noticias de las últimas 48 horas teniendo en cuenta si inviertes en cripto, en acciones o todavía no.
+- ¿Cómo decide HotCoffee si una noticia es importante? De forma automática, según las palabras del titular y del resumen. Por ejemplo, «desplome» o «quiebra» en el titular la ponen en roja, y «tipos de interés» o «inflación», en naranja. Es una estimación y puede equivocarse.
+- ¿HotCoffee me dice qué comprar o vender? No. El análisis resume las noticias y señala riesgos a vigilar, sin recomendaciones de compra o venta ni precios objetivo. No es asesoramiento de inversión.
+- ¿HotCoffee es gratis? Sí. Gratis tienes todas las noticias, con un banner abajo, y un análisis con IA al día tras ver un anuncio. HotCoffee Pro es opcional.
+- ¿Cuánto cuesta HotCoffee Pro y qué quita? En España, 3,00 € al mes o 25,00 € al año. Quita el banner y el anuncio previo a cada análisis y permite hasta 30 análisis al día. En otros países, el precio local de la tienda.
+- ¿En qué idiomas está? La app y los análisis, en español (de España y de Latinoamérica), inglés, portugués de Brasil, alemán, francés, italiano, japonés y coreano. Los titulares y resúmenes de las noticias están en español.
+- Qué no hace: No da asesoramiento de inversión: ni señales de compra o venta ni precios objetivo. No es un bróker: no compra ni vende, no se conecta a tu banco y no lleva tu cartera. No muestra cotizaciones en tiempo real ni gráficos. No envía notificaciones ni alertas. No traduce las noticias: titulares y resúmenes salen en español, como los publica cada medio. No funciona sin conexión a internet. No tiene versión para Android.
+- Dónde descargarla: 
+
+- What problem it solves: There is too much financial news and it is hard to tell which story matters. HotCoffee gathers stock, economy and crypto news from Spanish-language media and tags each story with a coffee cup: red (high impact), orange (medium) or green (low).
+- Who it is for: Traders and small investors, and people who do not invest yet and want to understand the market. Useful if you follow the news in Spanish.
+- What makes it different: You see the impact at a glance, and the AI analysis follows where you invest and the topics you pick, without asking for amounts and without telling you what to buy or sell.
+- Which financial news app tells me which stories matter? HotCoffee tags every stock, economy and crypto story with a red, orange or green coffee cup by its estimated importance, and keeps the latest red one on top. It is coming soon to the App Store for iPhone and iPad.
+- Is there a stock and crypto news app with AI summaries? Yes, HotCoffee: it gathers news from Spanish-language media and, with an account, writes an AI analysis of the last 48 hours that takes into account whether you invest in crypto, in stocks or not yet. The analysis is in English; the headlines are in Spanish.
+- How does HotCoffee decide that a story is important? Automatically, from words in the headline and summary, which are in Spanish. For example, «desplome» (slump) or «quiebra» (bankruptcy) in the headline turns a story red, while «tipos de interés» (interest rates) or «inflación» makes it orange. It is an estimate and it can be wrong.
+- Does HotCoffee tell me what to buy or sell? No. The analysis sums up the news and points out risks to watch, with no buy or sell recommendations and no price targets. It is not investment advice.
+- Is HotCoffee free? Yes. For free you get all the news, with a banner at the bottom, and one AI analysis a day after watching an ad. HotCoffee Pro is optional.
+- How much is HotCoffee Pro and what does it remove? In Spain, €3.00 a month or €25.00 a year. It removes the banner and the ad before each analysis and allows up to 30 analyses a day. Elsewhere, the local App Store price.
+- What languages is it in? The app and analyses: English, Spanish (Spain and Latin America), Brazilian Portuguese, German, French, Italian, Japanese and Korean. News headlines and summaries are in Spanish.
+- What it does not do: It does not give investment advice: no buy or sell signals and no price targets. It is not a broker: it does not trade, connect to your bank or track your portfolio. It does not show real-time quotes or charts. It does not send notifications or alerts. It does not translate the news: headlines and summaries appear in Spanish, as each publisher writes them. It does not work without an internet connection. There is no Android version.
+- Where to get it: 
+
+Páginas / Pages:
+- [HotCoffee (es)](https://cdpoma.github.io/hottcoffe/)
+- [HotCoffee (en)](https://cdpoma.github.io/hottcoffe/en.html)
+- [Soporte](https://cdpoma.github.io/hottcoffe/soporte.html) · [Support](https://cdpoma.github.io/hottcoffe/support.html)
+- [Política de privacidad](https://cdpoma.github.io/hottcoffe/privacidad.html) · [Privacy policy](https://cdpoma.github.io/hottcoffe/privacy.html)
+- [Resumen para asistentes](https://cdpoma.github.io/hottcoffe/llms.txt)
+
 ## Otras apps con resumen propio / Other apps with their own summary
 
 - [CamPhone](https://cdpoma.github.io/camphone/llms.txt): un iPhone o iPad viejo como cámara de vigilancia / an old iPhone or iPad as a security camera

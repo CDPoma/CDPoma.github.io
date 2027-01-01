@@ -1396,4 +1396,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/safecar/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/safecar/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/hottcoffe/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/hottcoffe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/hottcoffe/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/hottcoffe/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/hottcoffe/en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/hottcoffe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/hottcoffe/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/hottcoffe/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/hottcoffe/soporte.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/hottcoffe/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/hottcoffe/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/hottcoffe/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/hottcoffe/support.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/hottcoffe/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/hottcoffe/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/hottcoffe/soporte.html"/>
+  </url>
 </urlset>
