@@ -2,35 +2,33 @@
 
 ## TrustCar: revisa un coche de segunda mano antes de comprarlo
 
-TrustCar es una app para iPhone y iPad que te ayuda a revisar un coche de segunda mano antes de comprarlo. Creas una ficha, apuntas precio, kilómetros y dudas y marcas lo que has comprobado.
+TrustCar es una app gratuita para iPhone y iPad que te ayuda a revisar un coche de segunda mano antes de comprarlo. Creas una ficha, apuntas precio, kilómetros y dudas y marcas lo que has comprobado. Incluye kilómetros al año, llamadas a revisión del modelo, valor de Hacienda, comparables y precio, argumentos para negociar y PDF de la ficha.
 
 - Qué problema resuelve: Comprar un coche usado fiándose del anuncio: TrustCar ordena lo que hay que comprobar antes de pagar.
 - Para quién: Para quien va a comprar un coche de segunda mano y quiere comparar candidatos.
-- Qué la diferencia: Junta tus comprobaciones, la búsqueda de anuncios, la comparación entre fichas y un análisis con IA que no se presenta como revisión mecánica.
+- Qué la diferencia: Es gratis con anuncios y junta tus comprobaciones, la búsqueda de anuncios, la comparación entre fichas y un análisis con IA que no se presenta como revisión mecánica.
 - ¿La IA de TrustCar revisa el coche? No. Opina sobre lo que has anotado y lo que se ve en las fotos; no es una revisión mecánica.
 - ¿TrustCar consulta registros del coche? No. La ficha reúne lo que anotas y datos públicos del modelo, como las llamadas a revisión o el valor de Hacienda. Nada de eso certifica el estado de ese coche.
-- ¿Necesito cuenta? No para crear fichas. Si compras o pides un análisis con IA se crea una cuenta anónima, sin nombre ni correo.
-- ¿Cuánto cuesta un informe completo? En España, 19,99 € uno, 49,99 € tres y 149,99 € diez. Pago único, sin suscripción.
+- ¿Cuesta algo usar TrustCar? No. Se descarga gratis, no tiene compras dentro de la app y las funciones son gratis con anuncios.
+- ¿Necesito cuenta? No para crear fichas. Si pides un análisis con IA se crea una cuenta anónima, sin nombre ni correo.
 - ¿Qué pasa con mis fotos en el análisis con IA? Las caras y matrículas detectadas se tapan en el teléfono antes de enviarlas. Nuestro servidor no guarda las fotos; Anthropic puede conservarlas hasta 30 días.
-- ¿Cómo borro mi cuenta? En la pestaña Privacidad, en Tu cuenta, con «Borrar mi cuenta».
-- Qué no hace: No es una revisión mecánica ni certifica el coche. No consulta ningún registro del coche. No envía tu matrícula ni tu número de bastidor. No asegura el mejor precio del país: compara solo las webs que consulta.
-- Dónde descargarla: próximamente en la App Store.
+- ¿Cómo borro mis datos? En la pestaña Privacidad, con «Borrar mis datos». Se elimina de nuestro servidor tu cuenta anónima y sus análisis; las fichas del iPhone se quedan.
+- Qué no hace: No es una revisión mecánica ni certifica el coche. No consulta ningún registro del coche. No envía tu matrícula ni tu número de bastidor. No asegura el mejor precio: compara solo las webs que consulta.
 
 ## TrustCar: check a used car before you buy it
 
-TrustCar is an iPhone and iPad app that helps you check a used car before buying it. You create a car file, note price, mileage and doubts and tick what you have checked.
+TrustCar is a free iPhone and iPad app that helps you check a used car before buying it. You create a car file, note price, mileage and doubts and tick what you have checked. It includes mileage per year, model recalls, Spanish tax authority value, comparable ads and price, negotiation arguments and a PDF of the file.
 
 - What it solves: Buying a used car on the strength of the ad: TrustCar organises what to check before paying.
 - Who it is for: For anyone buying a used car who wants to compare candidates.
-- What sets it apart: It brings together your checks, car ad search, comparison between files and an AI analysis that does not pose as a mechanical inspection.
+- What sets it apart: It is free with ads and brings together your checks, car ad search, comparison between files and an AI analysis that does not pose as a mechanical inspection.
 - Does TrustCar’s AI inspect the car? No. It gives an opinion on what you noted and what shows in the photos; it is not a mechanical inspection.
 - Does TrustCar check registers about the car? No. The car file holds what you note and public data about the model, such as recalls or the Spanish tax authority value. None of that certifies the condition of that car.
-- Do I need an account? Not to create car files. If you buy or ask for an AI analysis, an anonymous account with no name or email is created.
-- How much is a full report? In Spain, €19.99 for one, €49.99 for three and €149.99 for ten. One-off payment, no subscription.
+- Does TrustCar cost anything? No. It is a free download, has no in-app purchases and its features are free with ads.
+- Do I need an account? Not to create car files. If you ask for an AI analysis, an anonymous account with no name or email is created.
 - What happens to my photos in the AI analysis? Detected faces and number plates are covered on the phone before sending. Our server does not store the photos; Anthropic may keep them for up to 30 days.
-- How do I delete my account? In the Privacy tab, under Your account, with “Delete my account”.
-- What it does not do: It is not a mechanical inspection and does not certify the car. It does not check any register about the car. It does not send your number plate or VIN. It does not promise the best price in the country: it only compares the websites it queries.
-- Where to get it: coming soon to the App Store.
+- How do I delete my data? In the Privacy tab, with “Delete my data”. It removes your anonymous account and its analyses from our server; the car files on your iPhone stay.
+- What it does not do: It is not a mechanical inspection and does not certify the car. It does not check any register about the car. It does not send your number plate or VIN. It does not promise the best price: it only compares the websites it queries.
 
 ## Páginas / Pages
 - [TrustCar (es)](https://cdpoma.github.io/trustcar/)
