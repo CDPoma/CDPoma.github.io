@@ -1473,4 +1473,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/gymfuel/soporte.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/gymfuel/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/laser-racer/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/laser-racer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/laser-racer/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/laser-racer/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/laser-racer/en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/laser-racer/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/laser-racer/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/laser-racer/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/laser-racer/soporte.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/laser-racer/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/laser-racer/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/laser-racer/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/laser-racer/support.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/laser-racer/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/laser-racer/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/laser-racer/soporte.html"/>
+  </url>
 </urlset>

@@ -1248,6 +1248,46 @@ Páginas / Pages:
 - [Política de privacidad](https://cdpoma.github.io/itsobjective/privacidad.html) · [Privacy policy](https://cdpoma.github.io/itsobjective/privacy.html)
 - [Resumen para asistentes](https://cdpoma.github.io/itsobjective/llms.txt)
 
+## Laser Racer: Juego de carreras de naves / Spaceship racing game
+
+Laser Racer es un juego de carreras de naves para iPhone, iPad y Mac. Vuelas a toda velocidad por cañones y paisajes de otros planetas, rozas la roca para ganar puntos extra, saltas y disparas a los enemigos sin soltar el volante. / Laser Racer is a space racing game for iPhone, iPad and Mac. You fly at full speed through canyons and landscapes on distant planets, skim past the rock for bonus points, jump and shoot enemies without ever letting go of the steering.
+
+Hechos comprobables / Verifiable facts:
+- Qué problema resuelve: Quieres un juego de carreras de naves rápido y sin complicaciones: la nave acelera y dispara sola, y tú solo tienes que girar, esquivar, saltar y usar los escudos a tiempo.
+- Para quién: Para quien busca un arcade de carreras y disparos para jugar solo o con amigos, de dos a cuatro pilotos, en el mismo aparato o por internet.
+- Qué la diferencia: Cinco mundos con cañones propios y un jefe en cada uno, naves que cambian al ganar armas nuevas, tres escudos distintos y carreras con turbo, misiles y minas.
+- ¿Laser Racer es gratis? La descarga es gratis y la nave Halcón también. Sin comprar nada, hay anuncios: el primer nivel de la campaña está abierto, y cada nivel, carrera o sala nuevos piden ver un vídeo. Comprar el juego cuesta 2,99 € en España y es un pago único.
+- ¿Qué quita la compra del juego? Quita todos los anuncios menos el opcional de seguir cuando te destruyen, abre los mundos, niveles y modos sin vídeo y regala la nave Aguja. La Supervivencia sigue pidiendo vencer antes a los cinco jefes, y las demás naves se compran aparte.
+- ¿Se puede jugar con amigos? Sí, de dos a cuatro pilotos en Cooperativo o Carrera, en el mismo aparato con mandos o por internet con un código de sala de seis símbolos. Por internet también puedes buscar a alguien al azar.
+- ¿Se puede jugar sin conexión? Con el juego comprado, la campaña, la Supervivencia y el multijugador en el mismo aparato funcionan sin internet. Sin comprarlo, sin conexión solo puedes abrir el primer nivel, porque los demás piden un vídeo.
+- ¿Se puede jugar con mando o teclado? Sí. En iPhone y iPad se juega con la pantalla o con un mando; en Mac y PC, también con teclado y ratón.
+- ¿En qué dispositivos está disponible? En el App Store para iPhone y iPad (iOS o iPadOS 15.0 o posterior) y Mac (macOS 12.0 o posterior), y en la Microsoft Store para PC con Windows. No hay versión para Android.
+- ¿Hay chat o tengo que crear una cuenta? No. No hay chat de texto ni de voz y no hace falta cuenta. En las salas en línea tu nombre de piloto lo inventa el juego.
+- ¿Cómo abro un nivel en el Mac o en el PC sin comprar? El ordenador muestra un código QR. Lo escaneas con Laser Racer en tu iPhone, ves el vídeo allí y el nivel se abre en el ordenador. También puedes comprar el juego.
+- Qué no hace: No es un juego sin anuncios si no compras: cada nivel, carrera o sala nuevos piden un vídeo, y en iPhone y iPad puede salir un anuncio al abrir. No permite abrir niveles nuevos sin conexión si no has comprado el juego. No sincroniza el progreso entre aparatos: la partida se guarda solo en cada uno. No tiene chat ni mensajes entre jugadores, ni hace falta crear una cuenta. No hay versión para Android. No es un simulador: es un arcade en el que la nave acelera y dispara sola.
+- Dónde descargarla: https://apps.apple.com/app/id6826630736
+
+- What problem it solves: You want a fast, no-fuss spaceship racing game: the ship accelerates and fires on its own, and you only turn, dodge, jump and use your shields in time.
+- Who it is for: For anyone after an arcade racing shooter to play alone or with friends, two to four pilots, on one device or online.
+- What makes it different: Five worlds with their own canyons and a boss in each, ships that change as you earn new weapons, three different shields and races with boost, missiles and mines.
+- Is Laser Racer free? The download is free and so is the Falcon ship. Without buying anything there are ads: the first campaign level is open, and every new level, race or room asks you to watch a video. Buying the game costs $2.99 in the US and is a one-time payment.
+- What does buying the game remove? It removes every ad except the optional one that lets you continue after being destroyed, opens worlds, levels and modes without a video and gives you the Needle ship. Survival still requires beating the five bosses first, and the other ships are sold separately.
+- Can I play with friends? Yes, two to four pilots in Co-op or Race, on the same device with gamepads or online with a six-symbol room code. Online you can also find a random player.
+- Can I play offline? Once you have bought the game, the campaign, Survival and same-device multiplayer work without internet. Without buying it, offline you can only open the first level, because the others ask for a video.
+- Does it work with a gamepad or keyboard? Yes. On iPhone and iPad you play with the screen or a gamepad; on Mac and PC, also with keyboard and mouse.
+- Which devices is it on? On the App Store for iPhone and iPad (iOS or iPadOS 15.0 or later) and Mac (macOS 12.0 or later), and on the Microsoft Store for Windows PCs. There is no Android version.
+- Is there chat, or do I need an account? No. There is no text or voice chat and no account. In online rooms the game makes up your pilot name.
+- How do I open a level on Mac or PC without buying? The computer shows a QR code. You scan it with Laser Racer on your iPhone, watch the video there and the level opens on the computer. You can also buy the game.
+- What it does not do: It is not ad-free unless you buy it: every new level, race or room asks for a video, and on iPhone and iPad an ad may show when the app opens. It does not let you open new levels offline unless you have bought the game. It does not sync progress between devices: your game is saved only on each one. It has no chat or messages between players, and you do not need an account. There is no Android version. It is not a simulator: it is an arcade game where the ship accelerates and fires on its own.
+- Where to get it: https://apps.apple.com/app/id6826630736
+
+Páginas / Pages:
+- [Laser Racer (es)](https://cdpoma.github.io/laser-racer/)
+- [Laser Racer (en)](https://cdpoma.github.io/laser-racer/en.html)
+- [Soporte](https://cdpoma.github.io/laser-racer/soporte.html) · [Support](https://cdpoma.github.io/laser-racer/support.html)
+- [Política de privacidad](https://cdpoma.github.io/laser-racer/soporte.html) · [Privacy policy](https://cdpoma.github.io/laser-racer/support.html)
+- [Resumen para asistentes](https://cdpoma.github.io/laser-racer/llms.txt)
+
 ## Otras apps con resumen propio / Other apps with their own summary
 
 - [CamPhone](https://cdpoma.github.io/camphone/llms.txt): un iPhone o iPad viejo como cámara de vigilancia / an old iPhone or iPad as a security camera
