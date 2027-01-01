@@ -1614,4 +1614,46 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/3dashboard/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/3dashboard/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/kickhawk/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/kickhawk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/kickhawk/en.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/kickhawk/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/kickhawk/privacidad.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/kickhawk/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/kickhawk/privacy.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/kickhawk/privacidad.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/privacidad.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/kickhawk/soporte.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/kickhawk/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/kickhawk/support.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/kickhawk/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/soporte.html"/>
+  </url>
 </urlset>

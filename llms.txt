@@ -109,6 +109,10 @@ Páginas / Pages:
 - [Lavis (en)](https://cdpoma.github.io/lavis/en.html): what it is, free and Pro, FAQ
 - [Soporte](https://cdpoma.github.io/lavis/soporte.html) · [Support](https://cdpoma.github.io/lavis/support.html)
 - [Política de privacidad](https://cdpoma.github.io/lavis/privacidad.html) · [Privacy policy](https://cdpoma.github.io/lavis/privacy.html)
+- [KickHawk (es)](https://cdpoma.github.io/kickhawk/): comparador y avisos de zapatillas / sneaker comparison and alerts
+- [KickHawk (en)](https://cdpoma.github.io/kickhawk/en.html): what it is
+- [Soporte](https://cdpoma.github.io/kickhawk/soporte.html) · [Support](https://cdpoma.github.io/kickhawk/support.html)
+- [Política de privacidad](https://cdpoma.github.io/kickhawk/privacidad.html) · [Privacy policy](https://cdpoma.github.io/kickhawk/privacy.html)
 
 ## PureVibeCode: opera tu ordenador desde el móvil / PureVibeCode: run your computer from your phone
 

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KickHawk: política de privacidad</title>
+<meta name="description" content="Qué datos usa KickHawk, dónde se guardan y cómo borrarlos.">
+<link rel="canonical" href="https://cdpoma.github.io/kickhawk/privacidad.html">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/kickhawk/privacidad.html">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/privacidad.html">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="author" content="Gabriel Micó Victoria">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KickHawk: política de privacidad">
+<meta property="og:description" content="Qué datos usa KickHawk, dónde se guardan y cómo borrarlos.">
+<meta property="og:url" content="https://cdpoma.github.io/kickhawk/privacidad.html">
+<meta property="og:image" content="https://cdpoma.github.io/kickhawk/icon.png">
+<style>
+  :root{
+    --bg:#f6f8fc; --surface:#ffffff; --ink:#12182b; --ink-light:#5b6580;
+    --accent:#b4441c; --line:#e4e9f4; --card:#eef3fb;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#0a0f1c; --surface:#111827; --ink:#e7ecf7; --ink-light:#8b96b5;
+      --accent:#ff8a5c; --line:#1d2842; --card:#16213a;
+    }
+  }
+  *{box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:17px;line-height:1.65}
+  .wrap{max-width:760px;margin:0 auto;padding:3rem 1.5rem 5rem}
+  .marca{display:flex;align-items:center;gap:.8rem;margin:0 0 1rem}
+  .marca img{border-radius:22%}
+  h1{font-size:2.3rem;font-weight:800;margin:0 0 .4rem;text-wrap:balance;letter-spacing:-0.01em;line-height:1.15}
+  .sub{color:var(--ink-light);margin:0 0 1.6rem;font-size:1.1rem}
+  h2{font-size:1.35rem;font-weight:700;margin:2.4rem 0 .7rem}
+  h3{font-size:1.05rem;font-weight:700;margin:1.4rem 0 .3rem}
+  p{margin:0 0 1rem}
+  ul{margin:0 0 1rem;padding-left:1.3rem}
+  li{margin-bottom:.45rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.6rem;margin:0 0 1.4rem}
+  a{color:var(--accent)}
+  .proximamente{display:inline-block;font-weight:700;border:1px solid var(--line);border-radius:12px;padding:.6rem 1rem;margin:0 0 .6rem;background:var(--surface)}
+  .nota{color:var(--ink-light);font-size:.9rem;margin:0 0 2rem}
+  .tabla{overflow-x:auto;margin:0 0 1rem}
+  table{width:100%;border-collapse:collapse;font-size:.92rem}
+  th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-light)}
+  tbody th{font-weight:700;width:34%}
+  .foot{margin-top:3rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--ink-light);font-size:.9rem}
+  .idioma{float:right;font-size:.9rem;margin-top:.4rem}
+  nav.enlaces{margin:0 0 1rem;font-size:.95rem}
+  nav.toc{margin:0 0 2rem;font-size:.9rem;color:var(--ink-light)}
+  details{border-bottom:1px solid var(--line);padding:.7rem 0}
+  summary{cursor:pointer;font-weight:700}
+  details p{margin:.6rem 0 0}
+  code{font-size:.92em}
+</style>
+</head>
+<body><main class="wrap">
+  <a class="idioma" href="privacy.html" hreflang="en">English</a>
+  <div class="marca"><img src="icon.png" alt="KickHawk" width="64" height="64"></div>
+  <h1>Política de privacidad de KickHawk</h1>
+  <p class="sub">Última actualización: 2 de enero de 2027</p>
+  <p>Responsable: Gabriel Micó Victoria. Contacto: <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>. KickHawk no pide cuenta, nombre ni teléfono para funcionar, no tiene anuncios ni compras.</p>
+  <h2>Qué se guarda en nuestro servidor</h2>
+  <ul>
+    <li>Un identificador aleatorio de la instalación y la huella (hash) de un secreto que la app genera, para que solo tu aparato pueda cambiar o borrar sus datos.</li>
+    <li>El identificador de notificaciones de Apple (token push), si activas los avisos.</li>
+    <li>Idioma, tallas, marcas, modelos, tipos de aviso, precio máximo, modelos vigilados y reglas de caza (incluidas las palabras que escribas: no pongas datos personales en ellas).</li>
+    <li>La fecha de alta, la del último guardado y qué avisos se te han enviado.</li>
+  </ul>
+  <p>Sirven solo para darte el servicio: saber a quién avisar y de qué (la base legal es la prestación del servicio que pides). Se guardan en Supabase, en servidores de la Unión Europea (Fráncfort, Alemania). Los avisos se envían a través del servicio de notificaciones de Apple.</p>
+  <h2>Datos de envío: solo en tu móvil</h2>
+  <p>El correo, el nombre y la dirección que rellenes para la compra a un toque se guardan solo en tu aparato; no se envían a nuestro servidor. Cuando pulsas para pagar, la app abre la caja de la tienda con esos datos dentro del enlace: los recibe esa tienda, que los trata según su propia política.</p>
+  <h2>Estadísticas, solo si dices que sí</h2>
+  <p>Con tu consentimiento usamos Firebase Analytics (Google), sin identificador publicitario (IDFA) ni publicidad, para saber cómo se usa la app (por ejemplo, que se activan avisos, se elige una talla o se abre una tienda). Google puede tratar esos datos fuera de la Unión Europea con sus garantías legales. Si no aceptas, no se envía ninguna estadística. Puedes cambiarlo en Ajustes.</p>
+  <h2>Datos técnicos</h2>
+  <p>Como en cualquier conexión por internet, nuestro proveedor ve la dirección IP al recibir las peticiones; puede usarse de forma temporal, ella o su huella, para evitar abusos. Las fotos de las zapatillas se cargan desde los servidores de las tiendas, que por tanto también ven tu IP. Las compras se hacen en la web de cada tienda, con sus condiciones.</p>
+  <h2>Cuánto tiempo y cómo borrarlo</h2>
+  <ul>
+    <li>En Ajustes, «Borrar mis datos» elimina tus datos del servidor y del móvil.</li>
+    <li>El registro de avisos enviados se borra a los 30 días.</li>
+    <li>Una instalación sin notificaciones que lleve un año sin actividad se borra sola. Con notificaciones activas, los datos se conservan hasta que los borres o Apple indique que el identificador ya no vale (y entonces se aplica el plazo anterior).</li>
+  </ul>
+  <p>Borra tus datos desde la app antes de desinstalarla. Puedes pedir acceso, corrección, borrado, oposición o portabilidad escribiendo a <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>, y reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
+  <p class="foot">KickHawk no está afiliada a Nike, Jordan Brand ni a las tiendas. Las marcas son de sus dueños.<br>© 2027 Gabriel Micó Victoria · <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a></p>
+</main></body>
+</html>
