@@ -1452,4 +1452,25 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/itsobjective/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/itsobjective/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/gymfuel/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/gymfuel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/gymfuel/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/gymfuel/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/gymfuel/en.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/gymfuel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/gymfuel/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/gymfuel/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/gymfuel/soporte.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/gymfuel/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/gymfuel/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/gymfuel/soporte.html"/>
+  </url>
 </urlset>
