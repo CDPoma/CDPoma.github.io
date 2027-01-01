@@ -14,7 +14,6 @@ MyThree es una app para iPhone y iPad con la que creas tu árbol genealógico, g
 - ¿Hace falta crear una cuenta? No.
 - ¿Dónde busca antepasados? En archivos y registros públicos de varios países, como WikiTree, Wikidata y Europeana. De España consulta los registros de Cataluña y Euskadi sobre la Guerra Civil y la represión. También registros de víctimas del terrorismo de Estado en Argentina, fallecidos en Francia desde 1970, actas de nacimiento de Suecia, caídos finlandeses de 1939 a 1945 y registros de Canadá y Australia. Ofrece además accesos directos a FamilySearch, Find a Grave, PARES y otros archivos, que se abren en el navegador. Los registros de Euskadi y Argentina van dentro de la app.
 - Qué no hace: No hace pruebas de ADN. No garantiza encontrar a una persona: depende de lo que tengan publicado los archivos. No sube tus fotos a un servidor.
-- Dónde descargarla: 
 
 ## MyThree: family tree and old photos on iPhone and iPad
 
@@ -30,7 +29,6 @@ MyThree is an iPhone and iPad app to build your family tree, keep each person’
 - Do I need an account? No.
 - Where does it search for ancestors? In public archives and records from several countries, such as WikiTree, Wikidata and Europeana. For Spain it queries records from Catalonia and the Basque Country on the Civil War and repression. It also covers victims of state terrorism in Argentina, deaths in France since 1970, Swedish birth records, Finnish war dead of 1939–1945 and records from Canada and Australia. It offers shortcuts to FamilySearch, Find a Grave, PARES and other archives, which open in your browser. The Basque Country and Argentina records are inside the app.
 - What it does not do: It does not do DNA tests. It cannot guarantee finding a person: that depends on what archives have published. It does not upload your photos to a server.
-- Where to get it: 
 
 ## Páginas / Pages
 - [MyThree (es)](https://cdpoma.github.io/mythree/)

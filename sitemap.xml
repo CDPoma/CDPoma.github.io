@@ -1537,4 +1537,81 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/bikefuel/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/bikefuel/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/datascanner-obd/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/datascanner-obd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/datascanner-obd/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/datascanner-obd/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/datascanner-obd/en.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/datascanner-obd/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/datascanner-obd/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/datascanner-obd/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/datascanner-obd/soporte.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/datascanner-obd/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/datascanner-obd/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/datascanner-obd/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/paper-spurs/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/paper-spurs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/paper-spurs/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/paper-spurs/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/paper-spurs/en.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/paper-spurs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/paper-spurs/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/paper-spurs/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/paper-spurs/soporte.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/paper-spurs/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/paper-spurs/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/paper-spurs/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/paper-spurs/support.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/paper-spurs/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/paper-spurs/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/paper-spurs/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/3dashboard/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/3dashboard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/3dashboard/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/3dashboard/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/3dashboard/en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/3dashboard/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/3dashboard/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/3dashboard/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/3dashboard/soporte.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/3dashboard/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/3dashboard/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/3dashboard/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/3dashboard/support.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/3dashboard/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/3dashboard/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/3dashboard/soporte.html"/>
+  </url>
 </urlset>

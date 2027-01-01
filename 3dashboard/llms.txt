@@ -1,0 +1,44 @@
+# 3Dashboard
+
+## 3Dashboard: velocímetro GPS y navegador 3D para coche y moto
+
+3Dashboard es un velocímetro GPS y navegador para coche y moto que pone tu vehículo sobre un mapa 3D a pantalla completa, con la velocidad bien grande. Escribes una dirección o un sitio, miras la ruta antes, pulsas Ir y te guía con flechas e indicaciones por voz.
+
+- Qué problema resuelve: Junta en una sola pantalla el velocímetro GPS, el navegador y el registro de tus rutas: ves a qué velocidad vas, hacia dónde girar y, al acabar, revives el recorrido en 3D.
+- Para quién: Para quien conduce un coche o una moto y lleva el iPhone o el iPad en un soporte: trayectos diarios, escapadas y rutas en grupo.
+- Qué la diferencia: Ves tu propio coche o moto sobre un mapa 3D con relieve, puedes hacer las rutas que publica otra gente sin competir por tiempo y avisar a tus guardianes con tu posición.
+- ¿Qué app sirve como velocímetro GPS y navegador para la moto? 3Dashboard muestra tu moto sobre un mapa 3D con la velocidad grande y guía con voz hasta una dirección. También graba la ruta y la revives en 3D. Estará en iPhone y iPad; llévalo en un soporte y prepara el destino antes de arrancar.
+- ¿3Dashboard es gratis? Sí, con anuncios. Pro cuesta 2,99 € al mes o 24,99 € al año en España, con 7 días de prueba para nuevos suscriptores, y quita todos los anuncios. Crear mi coche o moto también se compra aparte, una sola vez, por 2,99 €.
+- ¿Puedo avisar a alguien si tengo un problema en ruta? Sí. Con una cuenta eliges hasta 5 guardianes entre tus amigos. Al pulsar Avisar tienes 5 segundos para cancelar y después reciben un aviso con tu posición, que se actualiza mientras tengas la app abierta. Necesita cobertura y que ellos tengan las notificaciones activadas.
+- ¿Detecta caídas o accidentes automáticamente? No. El aviso lo lanzas tú con el botón. No es un servicio de emergencia: ante una emergencia llama al 112 o a tu número local.
+- ¿Puedo seguir una ruta GPX? Sí. Cargas el archivo GPX, lo miras antes y lo sigues en el mapa, con el recorrido dibujado y la distancia que queda. No da indicaciones giro a giro para los GPX.
+- ¿Funciona sin internet? El mapa, la búsqueda de direcciones y la guía necesitan conexión. Si te quedas sin cobertura con un aviso pendiente, deja la app abierta: sale al volver la señal.
+- ¿Necesito una cuenta? No para conducir, navegar ni grabar. Sí para amigos, rutas de la gente y Avisar: se crea con correo y contraseña y puedes borrarla desde la app.
+- ¿Es una carrera contra otros conductores? No. Las rutas de la gente se clasifican por constancia: cuentan los días que haces cada ruta, no el tiempo. Los primeros y los últimos 200 m de las rutas publicadas quedan ocultos.
+- Qué no hace: No detecta accidentes ni caídas: el aviso lo lanzas tú, y no sustituye a los servicios de emergencia. No graba ni actualiza tu posición con la app cerrada o en segundo plano. No descarga mapas para usarlos sin conexión. No da indicaciones giro a giro al seguir un GPX: dibuja el recorrido y muestra la distancia que queda. No exporta tus rutas a GPX. No muestra a tus amigos dónde estás en directo; solo si estás conduciendo. No es un velocímetro homologado: la velocidad del GPS es orientativa. No es una app de CarPlay ni tiene versión para Android.
+
+## 3Dashboard: GPS speedometer & 3D map for car and motorcycle
+
+3Dashboard is a GPS speedometer and navigation app for cars and motorcycles that puts your vehicle on a full-screen 3D map, with your speed in big digits. Type an address or a place, preview the route, tap Go and it guides you with arrows and voice directions.
+
+- The problem it solves: It puts the GPS speedometer, navigation and trip recording on one screen: you see how fast you are going and where to turn, and afterwards you replay the trip in 3D.
+- Who it is for: For people who drive a car or ride a motorcycle with an iPhone or iPad on a mount: daily trips, getaways and group rides.
+- What makes it different: You see your own car or motorcycle on a 3D map with terrain, you can ride routes other people publish without racing the clock, and you can alert your guardians with your location.
+- Which app works as a GPS speedometer and navigation for a motorcycle? 3Dashboard shows your motorcycle on a 3D map with your speed in big digits and guides you by voice to an address. It also records the ride so you can replay it in 3D. It is coming to iPhone and iPad; use a mount and set your destination before you set off.
+- Is 3Dashboard free? Yes, with ads. Pro is EUR 2.99 a month or EUR 24.99 a year in Spain, with a 7-day trial for new subscribers, and removes all ads. Create my car or bike can also be bought on its own, once, for EUR 2.99.
+- Can I alert someone if something goes wrong on a ride? Yes. With an account you choose up to 5 guardians among your friends. After you tap Alert you have 5 seconds to cancel, then they get an alert with your location, which keeps updating while the app is open. It needs coverage and their notifications turned on.
+- Does it detect crashes automatically? No. You trigger the alert with the button. It is not an emergency service: in an emergency call 112 or your local number.
+- Can I follow a GPX route? Yes. Load the GPX file, preview it and follow it on the map, with the route line and the distance to go. There are no turn-by-turn directions for GPX files.
+- Does it work without internet? The map, address search and directions need a connection. If you lose coverage with an alert pending, keep the app open: it goes out when you are back online.
+- Do I need an account? Not to drive, navigate or record. You need one for friends, people's routes and Alert: create it with your email and a password, and delete it in the app whenever you like.
+- Is it a race against other drivers? No. People's routes are ranked by consistency: the days you ride each route count, not the time. The first and last 200 m of published routes are hidden.
+- What it does not do: It does not detect crashes or falls: you trigger the alert, and it does not replace emergency services. It does not record or update your position when the app is closed or in the background. It does not download maps for offline use. It does not give turn-by-turn directions for a GPX file: it draws the route and shows the distance to go. It does not export your trips as GPX. It does not show your friends where you are live, only whether you are driving. It is not a certified speedometer: GPS speed is approximate. It is not a CarPlay app and there is no Android version.
+
+## Páginas / Pages
+- [3Dashboard (es)](https://cdpoma.github.io/3dashboard/)
+- [3Dashboard (en)](https://cdpoma.github.io/3dashboard/en.html)
+- [Soporte](https://cdpoma.github.io/3dashboard/soporte.html) · [Support](https://cdpoma.github.io/3dashboard/support.html)
+- [Política de privacidad](https://cdpoma.github.io/3dashboard/soporte.html#privacidad) · [Privacy policy](https://cdpoma.github.io/3dashboard/support.html#privacy)
+
+## Contacto / Contact
+contactohablemosde.net@gmail.com

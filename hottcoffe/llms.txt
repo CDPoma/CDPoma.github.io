@@ -15,7 +15,6 @@ HotCoffee es una app de noticias financieras para iPhone y iPad. Reúne las noti
 - ¿Cuánto cuesta HotCoffee Pro y qué quita? En España, 3,00 € al mes o 25,00 € al año. Quita el banner y el anuncio previo a cada análisis y permite hasta 30 análisis al día. En otros países, el precio local de la tienda.
 - ¿En qué idiomas está? La app y los análisis, en español (de España y de Latinoamérica), inglés, portugués de Brasil, alemán, francés, italiano, japonés y coreano. Los titulares y resúmenes de las noticias están en español.
 - Qué no hace: No da asesoramiento de inversión: ni señales de compra o venta ni precios objetivo. No es un bróker: no compra ni vende, no se conecta a tu banco y no lleva tu cartera. No muestra cotizaciones en tiempo real ni gráficos. No envía notificaciones ni alertas. No traduce las noticias: titulares y resúmenes salen en español, como los publica cada medio. No funciona sin conexión a internet. No tiene versión para Android.
-- Dónde descargarla: 
 
 ## HotCoffee: stock market & crypto news with AI analysis
 
@@ -32,7 +31,6 @@ HotCoffee is a financial news app for iPhone and iPad. It gathers stock market, 
 - How much is HotCoffee Pro and what does it remove? In Spain, €3.00 a month or €25.00 a year. It removes the banner and the ad before each analysis and allows up to 30 analyses a day. Elsewhere, the local App Store price.
 - What languages is it in? The app and analyses: English, Spanish (Spain and Latin America), Brazilian Portuguese, German, French, Italian, Japanese and Korean. News headlines and summaries are in Spanish.
 - What it does not do: It does not give investment advice: no buy or sell signals and no price targets. It is not a broker: it does not trade, connect to your bank or track your portfolio. It does not show real-time quotes or charts. It does not send notifications or alerts. It does not translate the news: headlines and summaries appear in Spanish, as each publisher writes them. It does not work without an internet connection. There is no Android version.
-- Where to get it: 
 
 ## Páginas / Pages
 - [HotCoffee (es)](https://cdpoma.github.io/hottcoffe/)

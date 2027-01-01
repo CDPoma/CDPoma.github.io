@@ -21,7 +21,6 @@ PowerFuel es una app de ciclismo y running para iPhone. Graba tu recorrido con G
 - ¿Salta la alerta si se me cae el móvil en casa? Hace falta una ruta en marcha; sin ruta no avisa. Y si tras un golpe sigues rodando o corriendo, tampoco. Aun así, como toda detección automática, puede dar falsas alarmas, y para eso está la cuenta atrás.
 - ¿Mis guardianes necesitan la app? Sí. Reciben el aviso como notificación en PowerFuel: crean su cuenta, introducen tu código y tú los aceptas. Pueden usarla solo como guardianes.
 - Qué no hace: No es un producto sanitario ni un sistema de emergencia homologado: la detección puede no ver una caída real o saltar sin motivo. En iPhone no envía SMS ni llama sola a emergencias: abre la llamada y iOS te pide confirmarla. Sin una ruta en marcha no avisa de ninguna caída. No lee sensores ANT+, motores Bosch, sistemas Specialized TCX2 o posteriores, presión de las ruedas ni cintas de correr. No tiene app para Apple Watch ni se sincroniza con Strava o Apple Salud. Por ahora es una app para iPhone: no hay versión para Android ni diseño propio para iPad.
-- Dónde descargarla: 
 
 ## PowerFuel: cycling & running app with 3D routes and crash alerts
 
@@ -44,7 +43,6 @@ PowerFuel is a cycling and running app for iPhone. It records your route with GP
 - Will the alert go off if I drop my phone at home? A route must be running; without one it does not alert. Nor does it if you keep riding or running after a bump. Like any automatic detection it can still raise false alarms, which is what the countdown is for.
 - Do my guardians need the app? Yes. They get the alert as a PowerFuel notification: they create an account, enter your code and you accept them. They can use it only as guardians.
 - What it does not do: It is not a medical device or a certified emergency system: detection can miss a real crash or raise a false alarm. On iPhone it does not send text messages or call emergency services by itself: it opens the call and iOS asks you to confirm. Without a route running it never raises a crash alert. It does not read ANT+ sensors, Bosch motors, Specialized TCX2 or later systems, tyre pressure or treadmills. It has no Apple Watch app and does not sync with Strava or Apple Health. For now it is an iPhone app: there is no Android version and no iPad-specific design.
-- Where to get it: 
 
 ## Páginas / Pages
 - [PowerFuel (es)](https://cdpoma.github.io/bikefuel/)
