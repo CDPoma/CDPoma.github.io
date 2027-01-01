@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BikeFuel — Support and privacy</title>
-<meta name="description" content="BikeFuel: cycling GPS, 3D ride replays and crash alerts. Support, frequently asked questions and privacy policy.">
+<title>PowerFuel — Support and privacy</title>
+<meta name="description" content="PowerFuel: GPS for cycling and running, 3D replays, challenges and crash alerts. Support, frequently asked questions and privacy policy.">
 <link rel="canonical" href="https://cdpoma.github.io/bikefuel/support.html">
 <link rel="alternate" hreflang="es" href="https://cdpoma.github.io/bikefuel/soporte.html">
 <link rel="alternate" hreflang="en" href="https://cdpoma.github.io/bikefuel/support.html">
@@ -63,20 +63,21 @@
 <body>
 <div class="wrap">
   <a class="idioma" href="soporte.html" hreflang="es" lang="es">Español</a>
-  <h1>BikeFuel</h1>
+  <h1>PowerFuel</h1>
   <p class="sub">Support and privacy</p>
   <nav class="enlaces"><a href="delete-account.html">Delete my account</a></nav>
 
   <div class="card">
-    <p><strong>Quick summary:</strong> BikeFuel records your rides with GPS, shows them to you in 3D and, if you crash on your bike and don't respond, alerts your guardians with your location. <strong>Your routes and photos stay on your iPhone.</strong> Our server holds your account, your bikes, your guardians, your alerts, your Fuel, your nickname, your friends and the rest listed below. No audio is recorded, no data is sold, and you can delete the whole account from the app. The app is available in 9 languages and follows your iPhone's language.</p>
+    <p><strong>Quick summary:</strong> PowerFuel records your bike rides and runs with GPS, shows them to you in 3D and, if you fall and don't respond, alerts your guardians with your location. <strong>Your photos stay on your iPhone, and so do your routes, except those you send to a friend or use in a <a href="#retos">challenge</a></strong> (and the last few minutes attached to an alert). Our server holds your account, your bikes, your guardians, your alerts, your Fuel, your nickname, your friends and the rest listed below. No audio is recorded, no data is sold, and you can delete the whole account from the app. The app is available in 9 languages and follows your iPhone's language.</p>
   </div>
 
   <h2>What the app does</h2>
   <ul>
-    <li><strong>Ride mode</strong>: you are on the bike. The app records the route and watches for a crash. If it detects one, a 25-second countdown starts in which you can cancel the alert by holding «I'm OK» for 1.5 seconds (or by saying «I'm OK» out loud, in the app's language). If you don't respond or you ask for help, it alerts your guardians with your location and opens a call to the emergency number of the country you are in (iOS asks you to confirm it). Thresholds differ for road and mountain riding, and without a ride in progress it never alerts.</li>
+    <li><strong>Ride mode</strong>: you are cycling or running. The app records the route and watches for a crash. If it detects one, a 25-second countdown starts in which you can cancel the alert by holding «I'm OK» for 1.5 seconds (or by saying «I'm OK» out loud, in the app's language). If you don't respond or you ask for help, it alerts your guardians with your location and opens a call to the emergency number of the country you are in (iOS asks you to confirm it). Thresholds differ for road and mountain riding, and without a ride in progress it never alerts.</li>
     <li><strong>Guardian mode</strong>: you get the alert if someone who accepted you as a guardian crashes. You can use the app only as a guardian.</li>
-    <li><strong>Ride replay</strong>: your rides on a 3D map with terrain, buildings and aerial imagery, with a rider following your route. With photos at their spot on the route and a vertical video to share.</li>
-    <li><strong>Fuel and friends</strong>: every kilometer is 1 Fuel and it adds up forever; there is a world leaderboard. Friends only see whether you are riding today and how many kilometers you have done.</li>
+    <li><strong>Ride replay</strong>: your rides on a 3D map with terrain, buildings and aerial imagery, with a figure (cyclist or runner) following your route, which you can design. With photos at their spot on the route and a vertical video to share.</li>
+    <li><strong>Fuel and friends</strong>: every kilometer is 1 Fuel and it adds up forever; there is a world leaderboard. About today, friends only see whether you have been out and how many kilometers you have done.</li>
+    <li><strong>Challenges</strong>: routes raced against the clock, with a leaderboard among friends or public.</li>
   </ul>
   <p>Detection relies on the accelerometer, the gyroscope, GPS, the microphone's sound level and, if you have them, the Bluetooth sensors on your bike.</p>
 
@@ -86,11 +87,11 @@
   <h3>How do I delete my account?</h3>
   <p>In the app, under Your account, «Delete my account». The steps, also without the app installed, are in <a href="delete-account.html">how to delete my account</a>.</p>
   <h3>How do I cancel the subscription or restore my purchase?</h3>
-  <p>Apple manages the subscription: iPhone Settings &gt; your name &gt; Subscriptions, at least 24 hours before the period ends. To restore a purchase on another iPhone, open the BikeFuel Pro screen and tap «Restore».</p>
+  <p>Apple manages the subscription: iPhone Settings &gt; your name &gt; Subscriptions, at least 24 hours before the period ends. To restore a purchase on another iPhone, open the PowerFuel Pro screen and tap «Restore».</p>
   <h3>Why doesn't the alert fire if I drop my phone at home?</h3>
   <p>That is on purpose: it takes a ride in progress, actually riding and a real impact. That way a phone that falls off a table alerts nobody.</p>
   <h3>What happens to my routes if I change phones?</h3>
-  <p>They live on your iPhone, not on our server. The app's private folder may be part of your iPhone backup; ride photos are not. Deleting a bike does not delete its routes.</p>
+  <p>They live on your iPhone; our server only holds what you send to a friend or upload to a challenge. The app's private folder may be part of your iPhone backup; ride photos are not. Deleting a bike does not delete its routes.</p>
 
   <h2>What data is collected</h2>
   <div class="tabla"><table>
@@ -98,19 +99,20 @@
     <tbody>
       <tr><td>Email and password</td><td>Creating your account (required) and signing in</td><td>Supabase (the app's server). The password is stored hashed; nobody can read it. The sign-in system is shared by several apps from the same developer; each app keeps its own data separately</td></tr>
       <tr><td>Name and phone number</td><td>So your guardians know who you are and can call you after an alert</td><td>Your account, on Supabase. People in the same circle (the rider and the accepted guardians) see your name and phone number, also outside an alert. Your name is also seen by someone you ask to guard and by your friends</td></tr>
-      <tr><td>Location, including with the screen locked</td><td>Following the ride, detecting the crash and knowing where you are if an alert fires. Only with a ride in progress</td><td>The route is processed and saved on your iPhone. While it is running, your last position and speed are sent to your account every few seconds, replacing the previous one (no track is kept), and deleted when the ride ends. If an alert fires, its position, type, speed and the points of the last 5 minutes are saved with it</td></tr>
+      <tr><td>Location, including with the screen locked</td><td>Following the ride, detecting the crash and knowing where you are if an alert fires, with a ride in progress. Also, when you open Challenges, sorting the nearby ones</td><td>The route is processed and saved on your iPhone. When you open Challenges your approximate position is sent to sort the list by distance, and it is not stored. While it is running, your last position and speed are sent to your account every few seconds, replacing the previous one (no track is kept), and deleted when the ride ends. If an alert fires, its position, type, speed and the points of the last 5 minutes are saved with it</td></tr>
       <tr><td>Motion (accelerometer and gyroscope)</td><td>Detecting the crash</td><td><strong>Processed on the phone and never sent.</strong></td></tr>
       <tr><td>Microphone</td><td>Measuring the noise level of an impact</td><td><strong>Never leaves the phone.</strong> The level is analysed on the spot and discarded; audio is never recorded, stored or sent</td></tr>
-      <tr><td>Speech recognition</td><td>Only during an alert's countdown, so you can say «I'm OK». It listens in the app's language</td><td>Done by Apple's speech service on your iPhone, which depending on your settings may send the audio to Apple. BikeFuel does not receive or keep the audio</td></tr>
+      <tr><td>Speech recognition</td><td>Only during an alert's countdown, so you can say «I'm OK». It listens in the app's language</td><td>Done by Apple's speech service on your iPhone, which depending on your settings may send the audio to Apple. PowerFuel does not receive or keep the audio</td></tr>
       <tr><td>Camera and photos</td><td>Taking photos during a ride or adding them from your library and placing them on the route (for library photos, the date and place stored inside are read). Saving the ride video to your photos, if you choose to</td><td><strong>Photos stay only on your iPhone</strong>, outside the iCloud backup. They are not uploaded to our server. They appear in the video you share only if you leave that on, and never those from the hidden start or finish</td></tr>
-      <tr><td>Bluetooth cycling sensors</td><td>Heart rate, speed, cadence, power and other compatible accessories</td><td>Read on the phone and saved with your routes, on your iPhone. Not sent to our server, and heart rate is never in the routes you send to a friend</td></tr>
-      <tr><td>Routes and bikes</td><td>Your history and replaying each ride in 3D</td><td><strong>Routes only on your iPhone.</strong> The app's folder may be part of your iPhone backup. Bikes (name, type and kilometers) are in your account</td></tr>
+      <tr><td>Bluetooth cycling sensors</td><td>Heart rate, speed, cadence, power and other compatible accessories</td><td>Read on the phone and saved with your routes, on your iPhone. Heart rate, cadence and power are not in the routes you send to a friend or in challenges</td></tr>
+      <tr><td>Routes and bikes</td><td>Your history and replaying each ride in 3D</td><td><strong>Routes on your iPhone</strong>, except those you send to a friend or use in a challenge. The app's folder may be part of your iPhone backup. Bikes and the runner profile (name, type and kilometers) are in your account</td></tr>
       <tr><td>Alerts and guardians</td><td>Alerting your circle and knowing who watches whom</td><td>Your account, on Supabase</td></tr>
       <tr><td>Fuel, nickname and country</td><td>The world leaderboard by Fuel (1 km = 1 Fuel, accumulated)</td><td>Supabase: your accumulated meters, an identifier for each installation (so nothing is counted twice) and your nickname. Country only if you turn it on. Everyone sees your Fuel, nickname and country on the leaderboard; without a nickname you appear unnamed</td></tr>
       <tr><td>Friends</td><td>So a friend can see whether you are riding today and how far you have gone</td><td>Supabase: your friend code, your friends, requests and today's kilometers. Only the people you accept see it, and you can turn it off in Friends («Show today to my friends»). They never see your position</td></tr>
-      <tr><td>Reports and blocks</td><td>Removing offensive nicknames or names and hiding whoever you block</td><td>Supabase: who blocked or reported whom, the reason and the reported nickname or name. The reported person is not notified</td></tr>
-      <tr><td>Route sent to a friend</td><td>So a friend who asks for it can watch it in 3D</td><td>It passes through the server: position, altitude, speed and pace, without heart rate or photos and with the start and finish trimmed. Deleted when picked up or after 7 days</td></tr>
-      <tr><td>Notification token</td><td>So you receive the notification when someone in your circle crashes</td><td>Supabase and Apple (APNs) to deliver it</td></tr>
+      <tr><td>Challenges</td><td>Racing a route against the clock and comparing yourself on a leaderboard</td><td>Supabase: the course, the start point, the challenge name, your profile name, and for each time the date, the time and the recorded route. See <a href="#retos">Challenges</a></td></tr>
+      <tr><td>Reports and blocks</td><td>Removing offensive content and hiding whoever you block</td><td>Supabase: who blocked or reported whom (or which challenge), the reason, the date and, where relevant, the reported nickname or name. The reported person is not notified</td></tr>
+      <tr><td>Route sent to a friend</td><td>So a friend who asks for it can watch it in 3D</td><td>It passes through the server: position, altitude, speed and pace, the type (bike or run) and the design of your figure, without heart rate or photos and with the start and finish trimmed. Deleted when picked up or after 7 days</td></tr>
+      <tr><td>Notification token</td><td>So you receive the notification when someone in your circle crashes</td><td>Supabase, together with the app's language so the alert reaches you in yours, and Apple (APNs) to deliver it</td></tr>
       <tr><td>Pro purchase</td><td>Knowing whether you have Pro</td><td>RevenueCat and Apple. RevenueCat uses its own anonymous identifier, not your account or email</td></tr>
       <tr><td>Advertising identifier</td><td>Personalised ads in the free version, only if you allow it</td><td>Google AdMob and the ad networks. If you don't allow it, ads are still shown, without that identifier</td></tr>
       <tr><td>Ad data</td><td>Showing ads in the free version, measuring them and preventing fraud</td><td>Google AdMob and the ad networks: IP address (which gives an approximate location), device data, which ads you see or tap, and diagnostics.</td></tr>
@@ -121,30 +123,57 @@
 
   <h2>Who can see your location</h2>
   <ul>
-    <li><strong>Your routes are yours.</strong> They live on your iPhone and only those you share or send leave it.</li>
+    <li><strong>Your routes are yours.</strong> They live on your iPhone and only those you share, send or use in a challenge leave it.</li>
     <li>A guardian receives your location <strong>inside an alert</strong>: the crash position or, if there is none, your last position from the previous 30 minutes. And live only if you turn on live mode and authorise that particular guardian.</li>
-    <li><strong>Nobody joins your circle without your permission.</strong> Whoever enters your 8-character code creates a request that you accept or reject; until then they see nothing of yours. A friend is not a guardian: they see today's activity, not your position.</li>
+    <li><strong>Nobody joins your circle without your permission.</strong> Whoever enters your 8-character code creates a request that you accept or reject; until then they see nothing of yours. A friend is not a guardian: they do not see where you are.</li>
     <li>For the Bluetooth fallback alert, see «When there is no data connection».</li>
   </ul>
 
+  <h2 id="retos">Challenges</h2>
+  <p>A challenge is a route raced against the clock, with a leaderboard of the 20 best times. Taking part is optional: nothing is uploaded to Challenges unless you create a challenge, upload a time or start one with «Go and do it» (in that case the time is uploaded when you finish; without coverage, once it returns).</p>
+  <h3>What is stored</h3>
+  <ul>
+    <li><strong>For the challenge</strong>: its name, whether it is cycling or running, the distance, the course (positions, altitude, speed and time between points, without date or heart rate) and the start point, rounded to about 100 m. Before it is sent, the start and finish areas are trimmed, plus the first and last 200 m.</li>
+    <li><strong>For each time</strong> (only each person's best on each challenge): the time, the date, the distance and the recorded route, with the start and finish areas trimmed.</li>
+    <li><strong>Your profile name</strong>: it can be made up. If you don't set one, you appear as “Cyclist” in public challenges and under your account name in friends' challenges.</li>
+  </ul>
+  <h3>Who can see it</h3>
+  <ul>
+    <li><strong>Public challenge</strong>: any PowerFuel user sees the challenge name, the course, the creator's profile name and, on the leaderboard, profile names and times. The date and recorded route of each time are not shown.</li>
+    <li><strong>Friends challenge</strong>: visible to its creator and their friends, with profile names and times. You only see the date and recorded route of a time if it is yours or a friend's.</li>
+    <li>The stored start point is only used to sort by distance; it is not displayed.</li>
+  </ul>
+  <h3>Reports and blocks</h3>
+  <p>You can report and block a challenge or a participant. You stop seeing what you reported and the person you blocked. With 3 reports from different people, a challenge is hidden from everyone and a participant's name is hidden.</p>
+  <h3>How long it is kept and how to remove a time</h3>
+  <p>Challenges and times are kept until the creator deletes the challenge (all its times go with it) or until you delete your account. The creator can also withdraw it from public. To have one of your times removed without deleting your account, write to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a> from your account email, with the challenge name.</p>
+
+  <h2 id="condiciones">Terms and rules of use</h2>
+  <p>By using challenges, the leaderboard and the friends features you accept these rules. <strong>There is zero tolerance for objectionable content and abusive users.</strong></p>
+  <ul>
+    <li>Challenge names, profile names and nicknames that are offensive, hateful, sexual, violent or impersonate someone else are not allowed, nor is harassing anyone.</li>
+    <li>You can report and block from the app. <strong>Reports are reviewed within 24 hours</strong>: content that breaks the rules is removed and whoever posted it is ejected.</li>
+    <li>Obey traffic laws: no challenge justifies putting anyone at risk.</li>
+  </ul>
+
   <h2>When there is no data connection</h2>
-  <p>Losing coverage is common on a bike. Apple does not let an app send an SMS without the user tapping it, so on iPhone the fallback is a Bluetooth alert to nearby phones that run BikeFuel and are on a ride, and they send it for you once they have data. It is signed and carries which bike it is (an internal identifier), the alert type, the position and the time; <strong>it carries no names or phone numbers</strong>. Any phone with BikeFuel nearby can receive it.</p>
+  <p>Losing coverage is common on a bike. Apple does not let an app send an SMS without the user tapping it, so on iPhone the fallback is a Bluetooth alert to nearby phones that run PowerFuel and are on a ride, and they send it for you once they have data. It is signed and carries which bike it is (an internal identifier), the alert type, the position and the time; <strong>it carries no names or phone numbers</strong>. Any phone with PowerFuel nearby can receive it.</p>
 
   <h2>What we do NOT do</h2>
   <ul>
     <li>Your information is not sold. Your account, routes, photos and sensors are not given to advertisers or insurers; what the free version's ad networks receive is listed on this page.</li>
     <li><strong>No audio is recorded.</strong> Neither the noise level nor your voice during the countdown is kept.</li>
-    <li>BikeFuel does not track your position outside a ride: tracking starts with Ride mode and stops when it ends.</li>
-    <li>Your saved routes and photos are not uploaded to our server. Only the route you send to a friend and the points of the last 5 minutes attached to an alert go through it.</li>
+    <li>PowerFuel does not track your position outside a ride: tracking starts with Ride mode and stops when it ends.</li>
+    <li>Your photos are not uploaded to our server. Of your routes, it only receives those you send to a friend, those you use in a challenge and the points of the last 5 minutes attached to an alert.</li>
   </ul>
 
   <h2>Third-party services</h2>
   <div class="tabla"><table>
     <thead><tr><th>Service</th><th>What for and what it receives</th></tr></thead>
     <tbody>
-      <tr><td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a></td><td>The app's database and sign-in: your account, bikes, guardians, alerts, Fuel, nickname, friends and routes sent to a friend until picked up.</td></tr>
+      <tr><td><a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase</a></td><td>The app's database and sign-in: your account, bikes, guardians, alerts, Fuel, nickname, friends, challenges and times, reports and blocks, and routes sent to a friend until picked up.</td></tr>
       <tr><td><a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener">Apple</a></td><td>Delivering notifications (APNs), the purchase and subscription, and checking whether a newer version of the app is on the App Store (Apple sees the app identifier and the IP address).</td></tr>
-      <tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a> and its mediation</td><td>The banner and the rewarded ads watched when saving a ride and to open it in 3D, free version only, never during a ride or an alert. AdMob may serve the ad from these networks, whose code is inside the app: <a href="https://www.inmobi.com/privacy-policy/" target="_blank" rel="noopener">InMobi</a>, <a href="https://www.pangleglobal.com/privacy/partner-policy" target="_blank" rel="noopener">Pangle (ByteDance)</a>, <a href="https://www.bigossp.com/policy/privacy.html" target="_blank" rel="noopener">BIGO Ads</a>, <a href="https://bidmachine.io/privacy-policy/" target="_blank" rel="noopener">BidMachine</a>, <a href="https://answers.chartboost.com/en-us/articles/200780269" target="_blank" rel="noopener">Chartboost</a>, <a href="https://www.digitalturbine.com/privacy-policy/" target="_blank" rel="noopener">DT Exchange (Digital Turbine)</a>, <a href="https://www.moloco.com/privacy-policy" target="_blank" rel="noopener">Moloco</a>, <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Audience Network</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Ads</a>, <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">Liftoff (Vungle)</a>, <a href="https://pubmatic.com/legal/privacy-policy/" target="_blank" rel="noopener">PubMatic</a>; other Google partners may also bid for the space. They receive the advertising identifier if you allow it, the IP address, device data, ad interactions and diagnostics. They do not receive your routes, photos, sensors or account data. In the European Economic Area, the UK and Switzerland your consent is requested with Google's form (UMP), and on iPhone with Apple's tracking prompt (ATT). You can change your consent under Your account, «Privacidad de los anuncios».</td></tr>
+      <tr><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google AdMob</a> and its mediation</td><td>Free version only: the banner, also during a ride; a full-screen ad when you start and finish a ride, and rewarded ads to relive or view a route in 3D, add a friend or accept a request. Nothing full-screen mid-ride or during an alert. AdMob may serve the ad from these networks, whose code is inside the app: <a href="https://www.inmobi.com/privacy-policy/" target="_blank" rel="noopener">InMobi</a>, <a href="https://www.pangleglobal.com/privacy/partner-policy" target="_blank" rel="noopener">Pangle (ByteDance)</a>, <a href="https://www.bigossp.com/policy/privacy.html" target="_blank" rel="noopener">BIGO Ads</a>, <a href="https://bidmachine.io/privacy-policy/" target="_blank" rel="noopener">BidMachine</a>, <a href="https://answers.chartboost.com/en-us/articles/200780269" target="_blank" rel="noopener">Chartboost</a>, <a href="https://www.digitalturbine.com/privacy-policy/" target="_blank" rel="noopener">DT Exchange (Digital Turbine)</a>, <a href="https://www.moloco.com/privacy-policy" target="_blank" rel="noopener">Moloco</a>, <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta Audience Network</a>, <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Ads</a>, <a href="https://liftoff.io/privacy-policy/" target="_blank" rel="noopener">Liftoff (Vungle)</a>, <a href="https://pubmatic.com/legal/privacy-policy/" target="_blank" rel="noopener">PubMatic</a>; other Google partners may also bid for the space. They receive the advertising identifier if you allow it, the IP address, device data, ad interactions and diagnostics. They do not receive your routes, photos, sensors or account data. In the European Economic Area, the UK and Switzerland your consent is requested with Google's form (UMP), and on iPhone with Apple's tracking prompt (ATT). You can change your consent under Your account, «Privacidad de los anuncios».</td></tr>
       <tr><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Analytics (Google)</a></td><td>Usage analytics: see the next section.</td></tr>
       <tr><td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a></td><td>Handles the Pro subscription and checks with Apple that it is active. It uses its own anonymous identifier.</td></tr>
       <tr><td><a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">OpenStreetMap (Nominatim)</a></td><td>Turns the coordinates of an alert into a street name. Only those coordinates are sent, once per alert viewed, with no name or anything that identifies you. If it fails, the coordinates are shown.</td></tr>
@@ -159,7 +188,7 @@
   <p>Analytics storage starts denied and is decided after Google's consent form: in the European Economic Area, the UK and Switzerland it is only granted if you consent. Without consent, Google may receive usage signals with no identifier.</p>
 
   <h2>Free and Pro</h2>
-  <p><strong>Crash detection and alerting your guardians are free, always.</strong> BikeFuel Pro is a subscription at €2.99 a month or €24.99 a year (in Spain; in other countries, the price in your App Store), with a 7-day free trial for new subscribers. It removes ads and adds live 3D scenery. In the free version you see everything during the ride (speed, distance, time and, if you have sensors, heart rate, cadence and power); it has a banner, a rewarded ad when you save a ride and another to open it in 3D, and inside the viewer you can send it without another ad. Your ride is not lost because of the ad: it stays pending on your iPhone until you save it. Whether you are Pro is checked by RevenueCat against the store.</p>
+  <p><strong>Crash detection and alerting your guardians are free, always.</strong> PowerFuel Pro is a subscription at €2.99 a month or €24.99 a year (in Spain; in other countries, the price in your App Store), with a 7-day free trial for new subscribers. It removes ads, adds live 3D scenery and includes the figure design creator. The creator can also be bought on its own, as a one-time purchase, without a subscription. The design is saved on your iPhone. In the free version you see everything during the ride (speed, distance, time and, if you have sensors, heart rate, cadence and power); there is a banner, also during a ride; a full-screen ad when you start and finish a ride, and a rewarded ad to relive or view a route in 3D, add a friend or accept a request. Nothing full-screen mid-ride or during an alert. Inside the viewer you can send the route without another ad. Whether you are Pro is checked by RevenueCat against the store.</p>
 
   <h2>Permissions</h2>
   <ul>
@@ -174,25 +203,25 @@
   </ul>
 
   <h2>How long data is kept and how to delete it</h2>
-  <p>Your server data is kept while your account is open; routes and photos stay on your iPhone until you delete them or uninstall the app. A route sent to a friend is deleted when picked up or after 7 days; friend requests, after 30. <a href="delete-account.html">How to delete my account</a> (also without the app installed).</p>
+  <p>Your server data is kept while your account is open; routes and photos stay on your iPhone until you delete them or uninstall the app. A route sent to a friend is deleted when picked up or after 7 days; friend requests, after 30. Challenges and times, as explained under <a href="#retos">Challenges</a>. <a href="delete-account.html">How to delete my account</a> (also without the app installed).</p>
 
   <h2>Your rights</h2>
   <p>You can ask for access, correction or deletion of your data by writing to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>; deletion is also inside the app. Controller: Gabriel Micó Victoria.</p>
 
   <h2>Children's privacy</h2>
-  <p>BikeFuel is not aimed at children and we do not knowingly collect data from children. If you think a child has signed up, write to us and we will delete the account.</p>
+  <p>PowerFuel is not aimed at children and we do not knowingly collect data from children. If you think a child has signed up, write to us and we will delete the account.</p>
 
   <h2>Changes</h2>
-  <p>BikeFuel is available for iPhone today. Before it is published on another platform, we will update this page with what changes and the date below.</p>
+  <p>PowerFuel is available for iPhone today. Before it is published on another platform, we will update this page with what changes and the date below.</p>
 
   <div class="card calido">
-    <p><strong>Important notice.</strong> BikeFuel is an aid, not a certified emergency system or a medical device. Detection can fail, both by missing a real crash and by firing without reason, and the alert depends on there being coverage or another phone with the app nearby. After a confirmed alert (you don't respond or you ask for help) the app opens a call to the emergency number of the country the phone is in (112 in the European Union, 911 in the United States, for example), and 112 by default; iOS always asks you to confirm the call. It does not replace calling emergency services: do not rely on it as your only means of help.</p>
+    <p><strong>Important notice.</strong> PowerFuel is an aid, not a certified emergency system or a medical device. Detection can fail, both by missing a real crash and by firing without reason, and the alert depends on there being coverage or another phone with the app nearby. After a confirmed alert (you don't respond or you ask for help) the app opens a call to the emergency number of the country the phone is in (112 in the European Union, 911 in the United States, for example), and 112 by default; iOS always asks you to confirm the call. It does not replace calling emergency services: do not rely on it as your only means of help.</p>
   </div>
 
-  <h2>Contact and support</h2>
+  <h2 id="contacto">Contact and support</h2>
   <p>Questions, bugs or suggestions? Write to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>.</p>
 
-  <div class="foot">BikeFuel · Last updated: 26 December 2026 · Gabriel Micó Victoria</div>
+  <div class="foot">PowerFuel · Last updated: 1 January 2027 · Gabriel Micó Victoria</div>
 </div>
 </body>
 </html>
