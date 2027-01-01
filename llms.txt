@@ -1208,6 +1208,46 @@ Páginas / Pages:
 - [Política de privacidad](https://cdpoma.github.io/hottcoffe/privacidad.html) · [Privacy policy](https://cdpoma.github.io/hottcoffe/privacy.html)
 - [Resumen para asistentes](https://cdpoma.github.io/hottcoffe/llms.txt)
 
+## ItsObjective: Comparador de noticias / News comparison app
+
+ItsObjective es una app para iPhone y iPad que sirve para comparar noticias entre medios. Lee los canales RSS públicos de más de 150 medios, agrupa los titulares que hablan del mismo hecho y muestra qué parte de los medios progresistas, de centro y conservadores lo ha publicado. Desde cada historia abres la noticia original en la web del medio. / ItsObjective is an iPhone and iPad app to compare news coverage. It reads the public RSS feeds of more than 150 outlets, groups the headlines about the same event and shows what share of progressive, center and conservative outlets ran it. From each story you can open the original article on the outlet's website.
+
+Hechos comprobables / Verifiable facts:
+- Qué problema resuelve: La misma noticia cambia según quién la cuente, y leer un solo medio deja fuera otros titulares y enfoques. ItsObjective reúne lo que distintos medios publican sobre un mismo hecho y muestra el reparto entre progresistas, de centro y conservadores.
+- Para quién: Para quien quiere comparar la prensa antes de formarse una opinión, seguir la actualidad de otro país o ver cómo se está contando un tema.
+- Qué la diferencia: Compara la cobertura noticia a noticia, señala lo que un lado no está publicando y, si lo pides, una inteligencia artificial explica quién publica cada medio y cómo lo cuenta. No pide cuenta.
+- ¿Cómo puedo comparar cómo cuentan distintos medios la misma noticia? Con ItsObjective abres una historia y ves juntos los titulares de los medios que la han publicado, con la orientación y el país de cada uno y la barra de reparto entre progresistas, de centro y conservadores. Al tocar un titular se abre la noticia en la web del medio.
+- ¿Cómo sabe la app si un medio es progresista o conservador? La orientación la asigna una inteligencia artificial según quién publica cada medio y su línea editorial. Es orientativa y no procede de un evaluador independiente. Si crees que un medio está mal clasificado, escríbenos.
+- ¿ItsObjective dice si una noticia es falsa? No. Muestra cómo la cuenta cada medio y quién la publica. La orientación describe a un medio, no dice si una noticia es verdadera o falsa.
+- ¿ItsObjective es gratis? Sí, la descarga es gratis y leer y comparar noticias no cuesta nada; la versión gratuita de iPhone y iPad lleva anuncios. Pro cuesta 2,99 € al mes o 24,99 € al año en España, quita todos los anuncios y sube los análisis con IA a un máximo de 30 al día. Tiene 7 días gratis si nunca has tenido Pro.
+- ¿Qué hace el análisis con IA? Para una historia concreta explica quién publica cada medio, su línea, cómo lo cuenta, en qué se diferencian y qué conviene tener en cuenta. Lo escribe una inteligencia artificial a partir de titulares y extractos, así que puede equivocarse. En la versión gratuita hay 1 cada 24 horas.
+- ¿Puedo leer noticias en otros idiomas? Sí. Cada noticia aparece en el idioma del medio y el botón «Traducir» traduce titulares y extractos en el propio iPhone o iPad, con iOS 18 o posterior. En la versión gratuita se abre tras un anuncio.
+- ¿Qué son los Puntos ciegos? Son historias que publican al menos tres medios, dos o más de ellos progresistas y ninguno conservador, o al revés. Sirven para ver qué te puedes estar perdiendo si solo lees medios de un lado.
+- ¿Está disponible para Android o Windows? Para Android no. Para Windows hay una versión gratuita en Microsoft Store, sin publicidad ni compras y sin traductor.
+- Qué no hace: No comprueba si una noticia es verdadera o falsa ni puntúa la fiabilidad de los medios. No escribe noticias: muestra el titular y un extracto breve del canal RSS de cada medio y te lleva a su web. No desbloquea muros de pago. No recoge todo lo que se publica: solo lo reciente que sus medios ofrecen por RSS, y la agrupación es automática y puede fallar. No usa la clasificación de un evaluador independiente: la orientación de cada medio la asigna una inteligencia artificial y es orientativa. No traduce la noticia completa en la web del medio, solo titulares y extractos. No envía notificaciones ni sincroniza entre dispositivos. No hay versión para Android.
+- Dónde descargarla: https://apps.apple.com/app/id6852149214
+
+- What problem it solves: The same story changes depending on who tells it, and reading a single outlet leaves out other headlines and angles. ItsObjective brings together what different outlets publish about the same event and shows the split between progressive, center and conservative.
+- Who it is for: For anyone who wants to compare the press before making up their mind, follow the news in another country or see how a topic is being told.
+- What makes it different: It compares coverage story by story, flags what one side is not publishing and, when you ask, AI explains who publishes each outlet and how it tells the story. No account needed.
+- How can I compare how different outlets report the same story? In ItsObjective you open a story and see together the headlines of the outlets that ran it, with each one's leaning and country and a bar splitting coverage between progressive, center and conservative. Tap a headline to read it on the outlet's website.
+- How does the app know whether an outlet is progressive or conservative? AI assigns the leaning based on who publishes each outlet and its editorial line. It is indicative only and does not come from an independent rater. If you think an outlet is wrongly classified, write to us.
+- Does ItsObjective tell me whether a story is fake? No. It shows how each outlet tells it and who publishes it. A leaning describes an outlet; it does not say whether a story is true or false.
+- Is ItsObjective free? Yes, the download is free and reading and comparing news costs nothing; the free version on iPhone and iPad has ads. Pro is $2.99 a month or $22.99 a year in the United States, removes every ad and raises AI analyses to a maximum of 30 a day. It includes 7 free days if you have never had Pro.
+- What does the AI analysis do? For a given story it explains who publishes each outlet, its stance, how it tells it, how they differ and what to keep in mind. AI writes it from headlines and excerpts, so it can be wrong. The free version gets 1 every 24 hours.
+- Can I read news in other languages? Yes. Each story appears in the outlet's language and the "Translate" button translates headlines and excerpts on your iPhone or iPad, with iOS 18 or later. In the free version it opens after an ad.
+- What are Blind spots? Stories run by at least three outlets, two or more of them progressive and none conservative, or the other way round. They show what you might be missing if you only read one side.
+- Is it available for Android or Windows? Not for Android. There is a free Windows version on Microsoft Store, with no advertising or purchases and no translator.
+- What it does not do: It does not check whether a story is true or false, and it does not score the reliability of outlets. It does not write news: it shows the headline and a short excerpt from each outlet's RSS feed and takes you to its website. It does not unlock paywalls. It does not collect everything that is published: only the recent items its outlets offer through RSS, and grouping is automatic and can make mistakes. It does not use an independent rater: each outlet's leaning is assigned by AI and is indicative only. It does not translate the full article on the outlet's website, only headlines and excerpts. It does not send notifications or sync between devices. There is no Android version.
+- Where to get it: https://apps.apple.com/app/id6852149214
+
+Páginas / Pages:
+- [ItsObjective (es)](https://cdpoma.github.io/itsobjective/)
+- [ItsObjective (en)](https://cdpoma.github.io/itsobjective/en.html)
+- [Soporte](https://cdpoma.github.io/itsobjective/soporte.html) · [Support](https://cdpoma.github.io/itsobjective/support.html)
+- [Política de privacidad](https://cdpoma.github.io/itsobjective/privacidad.html) · [Privacy policy](https://cdpoma.github.io/itsobjective/privacy.html)
+- [Resumen para asistentes](https://cdpoma.github.io/itsobjective/llms.txt)
+
 ## Otras apps con resumen propio / Other apps with their own summary
 
 - [CamPhone](https://cdpoma.github.io/camphone/llms.txt): un iPhone o iPad viejo como cámara de vigilancia / an old iPhone or iPad as a security camera
