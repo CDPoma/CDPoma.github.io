@@ -1,0 +1,42 @@
+# MyThree
+
+## MyThree: árbol genealógico y fotos antiguas en iPhone y iPad
+
+MyThree es una app para iPhone y iPad con la que creas tu árbol genealógico, guardas las fotos y las historias de cada persona y buscas antepasados en archivos y registros públicos.
+
+- Qué problema resuelve: Reúne en un sitio tu árbol familiar, las fotos antiguas y la búsqueda de antepasados.
+- Para quién: Para quien quiere conocer y conservar la historia de su familia, sin pruebas de ADN.
+- Qué la diferencia: Las fotos se procesan en el propio aparato y no hace falta crear una cuenta.
+- ¿Necesito una prueba de ADN? No. MyThree trabaja con lo que sabes de tu familia, tus fotos y archivos públicos.
+- ¿Se suben mis fotos a internet? No. Se procesan en tu iPhone o iPad.
+- ¿Puedo traer un árbol que ya tengo? Sí, con un archivo GEDCOM, y también puedes exportar el tuyo.
+- ¿Es gratis? El árbol, la búsqueda, restaurar y colorear son gratis con anuncios. Animar retratos y quitar anuncios es MyThree Pro.
+- ¿Hace falta crear una cuenta? No.
+- ¿Dónde busca antepasados? En archivos y registros públicos de varios países, como WikiTree, Wikidata y Europeana.
+- Qué no hace: No hace pruebas de ADN. No garantiza encontrar a una persona: depende de lo que tengan publicado los archivos. No sube tus fotos a un servidor.
+- Dónde descargarla: 
+
+## MyThree: family tree and old photos on iPhone and iPad
+
+MyThree is an iPhone and iPad app to build your family tree, keep each person’s photos and stories and search public archives and records for ancestors.
+
+- What problem it solves: Keeps your family tree, old photos and ancestor search in one place.
+- Who it is for: Anyone who wants to learn and keep their family’s story, with no DNA test.
+- What makes it different: Photos are processed on the device and no account is needed.
+- Do I need a DNA test? No. MyThree works with what you know about your family, your photos and public archives.
+- Are my photos uploaded? No. They are processed on your iPhone or iPad.
+- Can I bring a tree I already have? Yes, with a GEDCOM file, and you can export yours too.
+- Is it free? Tree, search, restore and colorize are free with ads. Animating portraits and removing ads is MyThree Pro.
+- Do I need an account? No.
+- Where does it search for ancestors? In public archives and records from several countries, such as WikiTree, Wikidata and Europeana.
+- What it does not do: It does not do DNA tests. It cannot guarantee finding a person: that depends on what archives have published. It does not upload your photos to a server.
+- Where to get it: 
+
+## Páginas / Pages
+- [MyThree (es)](https://cdpoma.github.io/mythree/)
+- [MyThree (en)](https://cdpoma.github.io/mythree/en.html)
+- [Soporte](https://cdpoma.github.io/mythree/soporte.html) · [Support](https://cdpoma.github.io/mythree/support.html)
+- [Política de privacidad](https://cdpoma.github.io/mythree/privacidad.html) · [Privacy policy](https://cdpoma.github.io/mythree/privacy.html)
+
+## Contacto / Contact
+contactohablemosde.net@gmail.com

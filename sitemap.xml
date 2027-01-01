@@ -1340,4 +1340,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/presto/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/presto/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/mythree/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mythree/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mythree/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mythree/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mythree/en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mythree/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mythree/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mythree/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mythree/soporte.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mythree/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mythree/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mythree/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/mythree/support.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/mythree/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mythree/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mythree/soporte.html"/>
+  </url>
 </urlset>
