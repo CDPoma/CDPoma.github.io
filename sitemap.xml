@@ -1368,4 +1368,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/mythree/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/mythree/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/safecar/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/safecar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/safecar/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/safecar/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/safecar/en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/safecar/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/safecar/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/safecar/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/safecar/soporte.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/safecar/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/safecar/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/safecar/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/safecar/support.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/safecar/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/safecar/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/safecar/soporte.html"/>
+  </url>
 </urlset>
