@@ -9,7 +9,7 @@ MyThree es una app para iPhone y iPad con la que creas tu árbol genealógico, g
 - Qué la diferencia: Las fotos se procesan en el propio aparato y no hace falta crear una cuenta.
 - ¿Necesito una prueba de ADN? No. MyThree trabaja con lo que sabes de tu familia, tus fotos y archivos públicos.
 - ¿Se suben mis fotos a internet? No. Se procesan en tu iPhone o iPad.
-- ¿Puedo traer un árbol que ya tengo? Sí, con un archivo GEDCOM, y también puedes exportar el tuyo.
+- ¿Puedo traer un árbol que ya tengo? Sí, con un archivo GEDCOM o GEDZIP, y también puedes exportar el tuyo.
 - ¿Es gratis? El árbol, la búsqueda, restaurar y colorear son gratis con anuncios. Animar retratos y quitar anuncios es MyThree Pro.
 - ¿Hace falta crear una cuenta? No.
 - ¿Dónde busca antepasados? En archivos y registros públicos de varios países, como WikiTree, Wikidata y Europeana. De España consulta los registros de Cataluña y Euskadi sobre la Guerra Civil y la represión. También registros de víctimas del terrorismo de Estado en Argentina, fallecidos en Francia desde 1970, actas de nacimiento de Suecia, caídos finlandeses de 1939 a 1945 y registros de Canadá y Australia. Ofrece además accesos directos a FamilySearch, Find a Grave, PARES y otros archivos, que se abren en el navegador. Los registros de Euskadi y Argentina van dentro de la app.
@@ -24,7 +24,7 @@ MyThree is an iPhone and iPad app to build your family tree, keep each person’
 - What makes it different: Photos are processed on the device and no account is needed.
 - Do I need a DNA test? No. MyThree works with what you know about your family, your photos and public archives.
 - Are my photos uploaded? No. They are processed on your iPhone or iPad.
-- Can I bring a tree I already have? Yes, with a GEDCOM file, and you can export yours too.
+- Can I bring a tree I already have? Yes, with a GEDCOM or GEDZIP file, and you can export yours too.
 - Is it free? Tree, search, restore and colorize are free with ads. Animating portraits and removing ads is MyThree Pro.
 - Do I need an account? No.
 - Where does it search for ancestors? In public archives and records from several countries, such as WikiTree, Wikidata and Europeana. For Spain it queries records from Catalonia and the Basque Country on the Civil War and repression. It also covers victims of state terrorism in Argentina, deaths in France since 1970, Swedish birth records, Finnish war dead of 1939–1945 and records from Canada and Australia. It offers shortcuts to FamilySearch, Find a Grave, PARES and other archives, which open in your browser. The Basque Country and Argentina records are inside the app.
