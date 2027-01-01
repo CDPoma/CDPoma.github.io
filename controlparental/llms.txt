@@ -13,9 +13,10 @@ Hechos comprobables / Verifiable facts:
 
 Páginas / Pages:
 - [Control Parental Familiar (es)](https://cdpoma.github.io/controlparental/): qué es, qué hace y qué no, precio, plataformas y preguntas frecuentes
+- [Control Parental Familiar (en)](https://cdpoma.github.io/controlparental/en.html): what it does and does not do, price, platforms and FAQ
 - [Soporte](https://cdpoma.github.io/controlparental/soporte.html) · [Support](https://cdpoma.github.io/controlparental/support.html)
 - [Política de privacidad](https://cdpoma.github.io/controlparental/privacidad.html) · [Privacy policy](https://cdpoma.github.io/controlparental/privacy.html)
-- [App Store](https://apps.apple.com/app/id6838440558)
+- Aún no está a la venta: en revisión por Apple. / Not yet available: in Apple review.
 - [Resumen para asistentes](https://cdpoma.github.io/controlparental/llms.txt)
 
 ## Contacto / Contact

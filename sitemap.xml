@@ -645,8 +645,16 @@
   </url>
   <url>
     <loc>https://cdpoma.github.io/controlparental/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/controlparental/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/controlparental/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/controlparental/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/controlparental/en.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/controlparental/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/controlparental/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/controlparental/"/>
   </url>
   <url>
