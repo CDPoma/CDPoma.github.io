@@ -59,7 +59,7 @@ section.lengua+section.lengua{border-top:2px solid var(--line);margin-top:3rem;p
 <ul>
 <li><b>Map:</b> tiles are downloaded from OpenFreeMap and EOX (satellite imagery). The map, search and layer services receive your IP address and the data of each request.</li>
 <li><b>Search:</b> done inside the app. Only if you ask to search worldwide, the text you typed and the language are sent to Photon (photon.komoot.io).</li>
-<li><b>Layers:</b> when you turn them on, data is requested from adsb.lol (flights; it receives the coordinates of the <b>map center</b>, not your location), Fintraffic Digitraffic (ships), USGS (earthquakes), NASA EONET (fires) and CelesTrak (satellites).</li>
+<li><b>Layers:</b> when you turn them on, data is requested from adsb.lol (flights; it receives the coordinates of the <b>map center</b>, not your location), Fintraffic Digitraffic (ships), USGS (earthquakes), NASA EONET and GDACS, run by the United Nations and the European Commission (fires) and CelesTrak (satellites).</li>
 <li><b>Windy cameras:</b> when you zoom in on the map, the app sends the coordinates of the visible area (or the identifiers of your Windy favorites) to our server, hosted on Supabase, which forwards the query to Windy. Our function does not record who asked or which area, although the logs of the hosting infrastructure may include your IP address and the request, coordinates included. Images are then loaded directly from Windy, which receives your IP address.</li>
 <li><b>YouTube and external links</b> open outside the app and follow the policy of that service.</li>
 </ul>
@@ -122,7 +122,7 @@ section.lengua+section.lengua{border-top:2px solid var(--line);margin-top:3rem;p
 <ul>
 <li><b>Mapa:</b> las teselas se descargan de OpenFreeMap y EOX (imagen de satélite). Los servicios de mapa, buscador y capas reciben tu dirección IP y los datos de cada petición.</li>
 <li><b>Buscador:</b> funciona dentro de la app. Solo si pides buscar en todo el mundo se envían el texto escrito y el idioma a Photon (photon.komoot.io).</li>
-<li><b>Capas:</b> al activarlas se piden datos a adsb.lol (vuelos; recibe las coordenadas del <b>centro del mapa</b>, no tu ubicación), Fintraffic Digitraffic (barcos), USGS (terremotos), NASA EONET (incendios) y CelesTrak (satélites).</li>
+<li><b>Capas:</b> al activarlas se piden datos a adsb.lol (vuelos; recibe las coordenadas del <b>centro del mapa</b>, no tu ubicación), Fintraffic Digitraffic (barcos), USGS (terremotos), NASA EONET y GDACS, de Naciones Unidas y la Comisión Europea (incendios) y CelesTrak (satélites).</li>
 <li><b>Cámaras de Windy:</b> al acercar el mapa, la app envía las coordenadas de la zona visible (o los identificadores de tus favoritas de Windy) a nuestro servidor, alojado en Supabase, que traslada la consulta a Windy. Nuestra función no registra quién pregunta ni por qué zona, aunque los registros de la infraestructura de alojamiento pueden incluir tu IP y la petición, coordenadas incluidas. Las imágenes se cargan después directamente de Windy, que recibe tu IP.</li>
 <li><b>YouTube y los enlaces externos</b> se abren fuera de la app y se rigen por la política de ese servicio.</li>
 </ul>
