@@ -1,0 +1,64 @@
+# WorldCams
+
+## WorldCams: webcams y cámaras en directo en un globo 3D
+
+WorldCams es una app de cámaras en directo y webcams para iPhone, iPad y Mac con chip de Apple. Giras un globo 3D (o un mapa plano), tocas un punto y ves esa cámara: carreteras, ríos, ciudades y naturaleza.
+
+- Qué problema resuelve: Ver cómo está un sitio ahora mismo sin ir saltando de una web de tráfico o de webcams a otra: las cámaras públicas oficiales están juntas en un solo mapa.
+- Para quién: Para quien quiere mirar una carretera antes de salir, viajar con la vista, seguir un río o ver en el iPhone las cámaras de su casa.
+- Qué la diferencia: Reúne en un globo 3D casi 40.000 cámaras oficiales de 15 países, capas de vuelos, terremotos e incendios, y un visor para tus cámaras ONVIF o RTSP.
+- Cámaras y fuentes compatibles / Tus cámaras por ONVIF (cualquier marca que lo tenga activado): Búsqueda en tu red local por los puertos 80, 8000, 8080 y 2020; Alta a mano con IP, puerto, usuario y contraseña; Vídeo ligero en la cuadrícula y el de más calidad a pantalla completa
+- Cámaras y fuentes compatibles / Rutas RTSP que la app prueba, por marca o familia: Hikvision (también Annke, Ezviz, Safire y Hiwatch); Dahua (también Amcrest, Imou, Lorex y Empire); Reolink; TP-Link Tapo y TP-Link VIGI; XMEye / iCSee (Sricam, Jortan, Besder y Anran); Yoosee / CloudEdge (también Vstarcam y Veskys); V380; Wansview y Ctronics; Foscam; Uniview; Axis; Vivotek; Hanwha / Samsung Wisenet; D-Link; TRENDnet; Panasonic; Bosch; Ubiquiti UniFi; Rutas genéricas: /onvif1, /live, /h264 y /
+- Cámaras y fuentes compatibles / Por dirección: Cualquier dirección rtsp:// o rtsps:// que te dé tu cámara o grabador
+- Cámaras y fuentes compatibles / No compatibles o solo en algunos modelos (cámaras de nube): Ring, Google Nest, Arlo y Blink; Xiaomi / Mi Home; Vodafone V-Home / V-Camera; SmartThings / Samsung SmartCam; Wyze: solo los modelos que admiten su firmware RTSP; Eufy: solo los modelos que permiten activar RTSP en su app
+- Cámaras y fuentes compatibles / Mapa: Europa: España: Dirección General de Tráfico, Gobierno Vasco y Servei Català de Trànsit; Reino Unido: Transport for London; Francia: Métropole de Lyon; Italia: Autostrada del Brennero (A22); Luxemburgo: CITA; Noruega: Statens vegvesen; Finlandia: Fintraffic; Islandia: Vegagerðin
+- Cámaras y fuentes compatibles / Mapa: Estados Unidos: Departamentos de transporte de Alaska, Arizona, California (Caltrans), Delaware, Florida, Georgia, Idaho, Illinois, Iowa, Luisiana, Nevada, Ohio, Oregón, Pensilvania y Washington; Austin, Arlington (Texas) y Houston TranStar; Ríos: U.S. Geological Survey (HIVIS); Naturaleza: PhenoCam Network
+- Cámaras y fuentes compatibles / Mapa: Canadá: DriveBC, 511 Alberta y Ontario 511; Toronto, Calgary y Surrey
+- Cámaras y fuentes compatibles / Mapa: Asia y Oceanía: Japón: cámaras de ríos del Ministerio de Territorio (MLIT); Hong Kong: Transport Department; Singapur: Land Transport Authority; Australia: Transport for NSW; Nueva Zelanda: NZ Transport Agency
+- Cámaras y fuentes compatibles / Espacio y webcams: Imágenes de la Tierra de los satélites GOES (NOAA); Emisiones de la estación espacial y de rampas de lanzamiento (NASA, NASASpaceflight y LabPadre; se abren en YouTube); Webcams de Windy al acercar el mapa
+- Cámaras y fuentes compatibles / Capas en directo: Aviones: adsb.lol; Barcos del Báltico: Fintraffic; Terremotos: USGS; Incendios: GDACS y NASA EONET; Satélites: CelesTrak
+- El soporte ONVIF y las rutas RTSP están hechos a partir del protocolo y de las rutas habituales de cada marca: todavía no los hemos comprobado con cámaras reales de estas marcas, así que tu modelo puede no responder. Prueba con las dos cámaras gratuitas antes de pagar. WorldCams no es una app oficial de ninguna marca ni organismo.
+- ¿Con qué app puedo ver cámaras en directo de todo el mundo en el iPhone? Con WorldCams puedes recorrer un globo 3D y abrir cámaras públicas de carreteras, ríos y ciudades de 15 países, además de miles de webcams de Windy. Llegará próximamente a la App Store.
+- ¿Las cámaras son en vídeo en directo? Unas 4.600 tienen vídeo. El resto muestra una foto reciente que se renueva cada cierto tiempo, según cada fuente.
+- ¿WorldCams es gratis? Sí, con anuncios y un límite diario de cámaras del mapa. WorldCams Pro cuesta 2,99 € al mes o 24,99 € al año en España: quita los anuncios, abre todas las cámaras sin límite, deja ver varias a la vez y usar todas tus cámaras.
+- ¿Puedo ver el estado de una carretera antes de salir? Sí, donde haya cámara: busca la ciudad o el puerto y ábrela. Es una imagen para orientarte, no un parte oficial de tráfico.
+- ¿Puedo ver mi cámara IP en WorldCams? Si admite ONVIF o RTSP, sí: búscala en tu red o escribe su dirección. Gratis hasta 2 cámaras. Las que solo funcionan en la nube de su fabricante, como Ring, Nest, Arlo o Blink, no.
+- ¿Muestra vuelos, terremotos e incendios? Sí, como capas del mapa: aviones alrededor de la zona que miras, terremotos del último día e incendios activos, además de barcos en el Báltico y satélites. Son datos públicos, con retraso y cobertura limitada.
+- ¿Hay versión para Android o Windows? No. WorldCams es para iPhone, iPad y Mac con chip de Apple.
+- Qué no hace: No es una app oficial de ningún organismo ni fabricante de cámaras. No convierte fotos en vídeo: la mayoría de las cámaras del mapa muestran una foto que se renueva, y alguna puede estar apagada. No cubre todos los países con cámaras oficiales: son 15, más las webcams de Windy al acercarte. No graba vídeo, no mueve la cámara (PTZ), no tiene audio de ida y vuelta ni avisos de movimiento. No ve las cámaras que solo funcionan a través de la nube de su fabricante. No monta el acceso remoto a tus cámaras: se conecta a la dirección que tú le des. No sirve como servicio de emergencias, navegación ni información oficial de tráfico; no la uses mientras conduces.
+
+## WorldCams: live cams and traffic webcams on a 3D globe
+
+WorldCams is a live cam and webcam app for iPhone, iPad and Macs with Apple silicon. Spin a 3D globe (or use a flat map), tap a dot and look through that camera: roads, rivers, cities and nature.
+
+- What problem it solves: Seeing what a place looks like right now without hopping between traffic and webcam sites: official public cameras sit together on one map.
+- Who it is for: Anyone who wants to check a road before leaving, travel by looking, watch a river or see their home cameras on an iPhone.
+- What makes it different: Almost 40,000 official cameras from 15 countries on a 3D globe, layers for flights, earthquakes and wildfires, and a viewer for your own ONVIF or RTSP cameras.
+- Compatible cameras and sources / Your cameras over ONVIF (any brand with it enabled): Search of your local network on ports 80, 8000, 8080 and 2020; Manual setup with IP, port, user name and password; Light stream in the grid, best quality full screen
+- Compatible cameras and sources / RTSP paths the app tries, by brand or family: Hikvision (also Annke, Ezviz, Safire and Hiwatch); Dahua (also Amcrest, Imou, Lorex and Empire); Reolink; TP-Link Tapo and TP-Link VIGI; XMEye / iCSee (Sricam, Jortan, Besder and Anran); Yoosee / CloudEdge (also Vstarcam and Veskys); V380; Wansview and Ctronics; Foscam; Uniview; Axis; Vivotek; Hanwha / Samsung Wisenet; D-Link; TRENDnet; Panasonic; Bosch; Ubiquiti UniFi; Generic paths: /onvif1, /live, /h264 and /
+- Compatible cameras and sources / By address: Any rtsp:// or rtsps:// address your camera or recorder gives you
+- Compatible cameras and sources / Not compatible, or only some models (cloud cameras): Ring, Google Nest, Arlo and Blink; Xiaomi / Mi Home; Vodafone V-Home / V-Camera; SmartThings / Samsung SmartCam; Wyze: only models that take its RTSP firmware; Eufy: only models that let you enable RTSP in its app
+- Compatible cameras and sources / Map: Europe: Spain: Dirección General de Tráfico, Basque Government and Servei Català de Trànsit; United Kingdom: Transport for London; France: Métropole de Lyon; Italy: Autostrada del Brennero (A22); Luxembourg: CITA; Norway: Statens vegvesen; Finland: Fintraffic; Iceland: Vegagerðin
+- Compatible cameras and sources / Map: United States: Transportation departments of Alaska, Arizona, California (Caltrans), Delaware, Florida, Georgia, Idaho, Illinois, Iowa, Louisiana, Nevada, Ohio, Oregon, Pennsylvania and Washington; Austin, Arlington (Texas) and Houston TranStar; Rivers: U.S. Geological Survey (HIVIS); Nature: PhenoCam Network
+- Compatible cameras and sources / Map: Canada: DriveBC, 511 Alberta and Ontario 511; Toronto, Calgary and Surrey
+- Compatible cameras and sources / Map: Asia and Oceania: Japan: river cameras from the Ministry of Land (MLIT); Hong Kong: Transport Department; Singapore: Land Transport Authority; Australia: Transport for NSW; New Zealand: NZ Transport Agency
+- Compatible cameras and sources / Space and webcams: Images of Earth from the GOES satellites (NOAA); Space station and launch pad streams (NASA, NASASpaceflight and LabPadre; they open on YouTube); Windy webcams when you zoom in
+- Compatible cameras and sources / Live layers: Aircraft: adsb.lol; Baltic ships: Fintraffic; Earthquakes: USGS; Wildfires: GDACS and NASA EONET; Satellites: CelesTrak
+- ONVIF support and the RTSP paths are built from the protocol and each brand's usual paths: we have not yet checked them against real cameras of these brands, so your model may not respond. Try it with the two free cameras before paying. WorldCams is not an official app of any brand or agency.
+- What app can I use to watch live cams around the world on iPhone? With WorldCams you spin a 3D globe and open public cameras on roads, rivers and cities in 15 countries, plus thousands of Windy webcams. It is coming soon to the App Store.
+- Are the cameras live video? About 4,600 have video. The rest show a recent photo that refreshes every so often, depending on the source.
+- Is WorldCams free? Yes, with ads and a daily limit on map cameras. WorldCams Pro costs $2.99 a month or $22.99 a year in the US: it removes the ads, opens every camera with no limit, shows several at once and lets you use all your cameras.
+- Can I check road conditions before leaving? Yes, where there is a camera: search the city or mountain pass and open it. It is a picture to help you judge, not an official traffic report.
+- Can I view my IP camera in WorldCams? If it supports ONVIF or RTSP, yes: find it on your network or type its address. Up to 2 cameras are free. Cameras that only work through their maker's cloud, such as Ring, Nest, Arlo or Blink, are not supported.
+- Does it show flights, earthquakes and wildfires? Yes, as map layers: aircraft around the area you are viewing, earthquakes from the last day and active wildfires, plus Baltic ships and satellites. It is public data, with delays and limited coverage.
+- Is there an Android or Windows version? No. WorldCams is for iPhone, iPad and Macs with Apple silicon.
+- What it does not do: It is not an official app of any agency or camera maker. It does not turn photos into video: most map cameras show a photo that refreshes, and some may be offline. It does not have official cameras in every country: there are 15, plus Windy webcams when you zoom in. It does not record video, move the camera (PTZ), offer two-way audio or send motion alerts. It cannot see cameras that only work through their maker's cloud. It does not set up remote access to your cameras: it connects to the address you give it. It is not an emergency, navigation or official traffic information service; do not use it while driving.
+
+## Páginas / Pages
+- [WorldCams (es)](https://cdpoma.github.io/worldcams/)
+- [WorldCams (en)](https://cdpoma.github.io/worldcams/en.html)
+- [Soporte](https://cdpoma.github.io/worldcams/soporte.html) · [Support](https://cdpoma.github.io/worldcams/support.html)
+- [Política de privacidad](https://cdpoma.github.io/worldcams/soporte.html) · [Privacy policy](https://cdpoma.github.io/worldcams/support.html)
+
+## Contacto / Contact
+contactohablemosde.net@gmail.com

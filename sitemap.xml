@@ -1656,4 +1656,32 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/kickhawk/support.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/kickhawk/soporte.html"/>
   </url>
+  <url>
+    <loc>https://cdpoma.github.io/worldcams/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/worldcams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/worldcams/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/worldcams/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/worldcams/en.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/worldcams/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/worldcams/en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/worldcams/"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/worldcams/soporte.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/worldcams/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/worldcams/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/worldcams/soporte.html"/>
+  </url>
+  <url>
+    <loc>https://cdpoma.github.io/worldcams/support.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://cdpoma.github.io/worldcams/soporte.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cdpoma.github.io/worldcams/support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/worldcams/soporte.html"/>
+  </url>
 </urlset>
