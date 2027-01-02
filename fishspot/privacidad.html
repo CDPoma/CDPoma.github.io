@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacidad de FishSpot: mareas, mapa de pesca e identificar peces</title>
-<meta name="description" content="Qué datos usa FishSpot: cuenta con solo un nombre, fotos que no se guardan si no publicas, spots privados, ubicación, mapa de Apple, IA, anuncios y estadísticas.">
+<meta name="description" content="Qué datos usa FishSpot: cuenta con solo un nombre, fotos que no se guardan si no publicas, spots privados, ubicación, mapas de terceros, IA, anuncios y estadísticas.">
 <link rel="canonical" href="https://cdpoma.github.io/fishspot/privacidad.html">
 <link rel="alternate" hreflang="es" href="https://cdpoma.github.io/fishspot/privacidad.html">
 <link rel="alternate" hreflang="en" href="https://cdpoma.github.io/fishspot/privacy.html">
@@ -65,10 +65,10 @@
   <a class="idioma" href="privacy.html" hreflang="en" lang="en">English</a>
   <h1>FishSpot</h1>
   <p class="sub">Política de privacidad</p>
-  <nav class="enlaces"><a href="./">FishSpot</a> · <a href="soporte.html">Ayuda y soporte</a></nav>
+  <nav class="enlaces"><a href="./">FishSpot</a> · <a href="soporte.html">Ayuda y soporte</a> · <a href="terminos.html">Términos de uso</a></nav>
 
   <div class="card">
-    <p><strong>Resumen:</strong> FishSpot te enseña mareas, mar y lugares de pesca en un mapa de satélite, te deja guardar tus sitios (spots) e identifica con IA el pez que has sacado a partir de una foto. Para identificar, guardar spots o publicar necesitas una cuenta, que no lleva correo ni contraseña: es solo un nombre visible que eliges. El mapa y las capturas públicas se pueden ver sin cuenta. <strong>Tus spots son privados</strong> hasta que decidas compartirlos con tus amigos o en tu muro. En cada captura eliges quién ve dónde la pescaste (solo tú, tus amigos o todos), pero <strong>la foto, la descripción y la especie probable de una captura publicada son públicas</strong> para cualquier persona, también sin cuenta. Para identificar, la foto se envía a nuestro servidor y de ahí a Claude, de Anthropic; no la guardamos si no publicas la captura. La app muestra anuncios de Google AdMob y la suscripción Pro los quita. Las estadísticas de uso son anónimas.</p>
+    <p><strong>Resumen:</strong> FishSpot te enseña mareas, mar y lugares de pesca en un mapa de satélite, te deja guardar tus sitios (spots) e identifica con IA el pez que has sacado a partir de una foto. Para identificar, guardar spots o publicar necesitas una cuenta, que no lleva correo ni contraseña: es solo un nombre visible que eliges. El mapa y las capturas públicas se pueden ver sin cuenta. <strong>Tus spots son privados</strong> hasta que decidas compartirlos con tus amigos o en tu muro. En cada captura eliges quién ve dónde la pescaste (solo tú, tus amigos o todos), pero <strong>la foto, la descripción y la especie probable de una captura publicada son públicas</strong> para cualquier persona, también sin cuenta. Para identificar, la foto se envía a nuestro servidor y de ahí a Claude, de Anthropic; no la guardamos si no publicas la captura. La app muestra anuncios de Google AdMob y de sus redes de mediación; la suscripción Pro quita el banner y el anuncio al abrir la app, pero no el anuncio con recompensa previo a identificar un pez. Las estadísticas de uso son anónimas.</p>
   </div>
 
   <h2>Quién es el responsable</h2>
@@ -109,9 +109,13 @@
   </ul>
 
   <h2>El mapa, las mareas y el mar</h2>
-  <p>En iPhone, iPad y Mac, los mapas usan el mapa de Apple (MapKit), con su foto de satélite en 3D. Apple recibe las peticiones del mapa, la zona que estás mirando y tu dirección IP. No le damos ninguna cuenta ni identificador nuestro, y FishSpot no le envía tus spots ni tus capturas: las chinchetas las coloca la app sobre el mapa en tu dispositivo.</p>
-  <p>La búsqueda de lugares del buscador del mapa («Buscar») también usa Apple MapKit: Apple recibe el texto que escribes (no se envía si son coordenadas), la zona del mapa que estás viendo y tu dirección IP, sin ninguna cuenta ni identificador nuestro. Los spots que buscas por su nombre se filtran en tu dispositivo y no salen de él.</p>
-  <p>Encima del mapa hay capas que enciendes o apagas. «Pueblos y carreteras» son los nombres del propio mapa de Apple. «Ríos y lagos» y «Sendas y pistas» usan datos de OpenStreetMap servidos por OpenFreeMap (tiles.openfreemap.org). Las «Curvas de nivel» se calculan en tu dispositivo a partir del relieve de AWS Terrain Tiles (Amazon S3, con datos de relieve abiertos). Cada uno de estos servidores recibe tu dirección IP y la zona del mapa que miras (las teselas que se piden), como cualquier servidor web; nunca tu cuenta ni tu nombre.</p>
+  <p>Desde la versión 1.0.6, el mapa de iPhone, iPad y Mac es un mapa en 3D que dibuja la propia app (MapLibre) sobre fotos aéreas y de satélite de terceros; en la versión 1.0.5 y anteriores era el de Apple (MapKit). Cada servidor de mapas recibe tu dirección IP y las teselas que se piden (la zona y el zoom que miras), como cualquier servidor web; no les damos tu cuenta, tu nombre, tus spots ni tus capturas.</p>
+  <ul>
+    <li><strong>Foto aérea y de satélite:</strong> la ortofoto oficial donde la hay (IGN España (PNOA), DGT (Portugal), IGN (France), Beeldmateriaal (Nederland), Vlaanderen, Wallonie, swisstopo, Südtirol/Bolzano, basemap.at, ČÚZK, GUGiK, Maa-amet (Eesti), German Länder, USGS, GSI (Japan), IDE (Uruguay)); en el resto, Esri World Imagery (<em>Powered by Esri</em>; <a href="https://www.esri.com/en-us/privacy/overview" target="_blank" rel="noopener">privacidad de Esri</a>) y, si no está disponible, EOxCloudless 2016 de EOX (contiene datos Copernicus Sentinel modificados, CC BY 4.0). La clave de acceso a Esri la entrega nuestro servidor, que cuenta las peticiones por dirección IP durante un minuto.</li>
+    <li><strong>Nombres, ríos, sendas y edificios:</strong> OpenFreeMap (tiles.openfreemap.org), con datos de © OpenStreetMap y el esquema © OpenMapTiles.</li>
+    <li><strong>Relieve y curvas de nivel:</strong> Mapterhorn (tiles.mapterhorn.com) y AWS Terrain Tiles (Amazon S3).</li>
+  </ul>
+  <p>La búsqueda de lugares del buscador del mapa («Buscar») sigue usando Apple MapKit: Apple recibe el texto que escribes (no se envía si son coordenadas), la zona del mapa que estás viendo y tu dirección IP, sin ninguna cuenta ni identificador nuestro. Los spots que buscas por su nombre se filtran en tu dispositivo y no salen de él.</p>
   <p>Las mareas se calculan en tu dispositivo con las constantes de unas 3.600 estaciones que van dentro de la app: no se pide nada a internet para calcularlas. Los lugares de pesca (de OpenStreetMap, licencia ODbL) también van dentro de la app.</p>
   <p>Los datos del mar (corriente, oleaje y viento) los baja varias veces al día una función de nuestro servidor (Supabase) desde HYCOM y NOAA (con PacIOOS) y los deja como imágenes en un almacenamiento público; la app descarga esas imágenes de nuestro servidor y calcula en tu dispositivo lo que pasa en cada punto. Tu posición no se envía para eso.</p>
   <p>Para «Peces de la zona», la app pide a nuestro servidor (Supabase) las especies registradas cerca de la zona que miras, enviando las coordenadas de ese punto. Nuestro servidor las consulta en GBIF y Wikidata y guarda el resultado para no repetirlo. Esa petición no lleva tu nombre, tus spots ni tus capturas.</p>
@@ -120,12 +124,18 @@
   <table>
     <thead><tr><th scope="col">Servicio</th><th scope="col">Para qué</th><th scope="col">Qué recibe</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Apple MapKit</th><td>Mapa y foto de satélite de Apple en iPhone, iPad y Mac; nombres de pueblos y carreteras; búsqueda de lugares</td><td>Peticiones del mapa, zona que se mira, texto buscado y dirección IP; sin cuenta ni identificador nuestro</td></tr>
-      <tr><th scope="row">OpenFreeMap (datos de OpenStreetMap)</th><td>Capas Ríos y lagos y Sendas y pistas</td><td>Teselas que se piden (zona y zoom) y dirección IP; nunca cuenta ni nombre</td></tr>
-      <tr><th scope="row">AWS Terrain Tiles (Amazon S3)</th><td>Relieve para las curvas de nivel</td><td>Teselas que se piden (zona y zoom) y dirección IP; nunca cuenta ni nombre</td></tr>
+      <tr><th scope="row">Esri (ArcGIS, World Imagery)</th><td>Foto aérea donde no hay una oficial</td><td>Teselas pedidas (zona y zoom) y dirección IP; nunca cuenta ni nombre</td></tr>
+      <tr><th scope="row">Institutos cartográficos y EOX</th><td>Ortofotos oficiales y foto de satélite de respaldo</td><td>Teselas pedidas y dirección IP</td></tr>
+      <tr><th scope="row">OpenFreeMap (datos de OpenStreetMap)</th><td>Nombres, ríos y lagos, sendas y edificios</td><td>Teselas pedidas y dirección IP</td></tr>
+      <tr><th scope="row">Mapterhorn y AWS Terrain Tiles (Amazon S3)</th><td>Relieve en 3D y curvas de nivel</td><td>Teselas pedidas y dirección IP</td></tr>
+      <tr><th scope="row">Apple MapKit</th><td>Búsqueda de lugares</td><td>Texto buscado, zona que se mira y dirección IP; sin cuenta ni identificador nuestro</td></tr>
       <tr><th scope="row">Supabase (nuestro servidor)</th><td>Datos del mar ya procesados y especies registradas cerca de un punto</td><td>La petición; para las especies, las coordenadas del punto; sin tu nombre</td></tr>
       <tr><th scope="row">HYCOM, NOAA y PacIOOS (vía nuestro servidor)</th><td>Corrientes, oleaje y viento de la capa Dirección del mar</td><td>Solo las peticiones de nuestro servidor; la app no los contacta</td></tr>
       <tr><th scope="row">GBIF y Wikidata (vía nuestro servidor)</th><td>Especies registradas cerca y sus nombres comunes</td><td>Solo las peticiones de nuestro servidor; la app no los contacta</td></tr>
+      <tr><th scope="row">Anthropic (Claude), vía nuestro servidor</th><td>Identificar el pez de una foto</td><td>La foto reducida; ni tu cuenta, ni tu posición, ni tu nombre</td></tr>
+      <tr><th scope="row">Google AdMob, consentimiento (UMP) y redes de mediación</th><td>Anuncios (ver <a href="#anuncios">Anuncios y compras</a>)</td><td>Datos del aparato, de uso de los anuncios y diagnóstico, dirección IP, identificador de publicidad si lo permites y, según la red y tus permisos, ubicación</td></tr>
+      <tr><th scope="row">Firebase Analytics (Google)</th><td>Estadísticas de uso</td><td>Eventos de uso sin nombre, ubicación ni fotos</td></tr>
+      <tr><th scope="row">RevenueCat y Apple StoreKit</th><td>Suscripción Pro</td><td>El identificador anónimo de tu cuenta y tus compras</td></tr>
     </tbody>
   </table>
   </div>
@@ -143,9 +153,9 @@
     <li><strong>Tu cuenta entera:</strong> Ajustes → Borrar mi cuenta. Se borran tu perfil, tus capturas con sus ubicaciones, tus spots y lo que compartiste de ellos, tus amistades y solicitudes, tus denuncias y bloqueos, el contador de uso y todas las fotos de tu carpeta de nuestro servidor. La cuenta de acceso también se borra, salvo que la uses en otra de nuestras apps. Es irreversible. El registro de compra de Apple y de RevenueCat no se borra desde la app.</li>
   </ul>
 
-  <h2>Anuncios y compras</h2>
-  <p>La app muestra anuncios de <strong>Google AdMob</strong>: un banner abajo y un vídeo que ves antes de analizar cada foto. En el Espacio Económico Europeo, Reino Unido y Suiza, Google te pide tu consentimiento antes de mostrar anuncios; puedes cambiarlo en el mismo formulario. En iPhone y iPad, Apple te pregunta si permites el seguimiento (ATT): el identificador de publicidad solo se usa si lo permites y, si no, los anuncios siguen apareciendo pero no se personalizan con ese seguimiento. Con Pro no hay anuncios y no se pide ni el formulario ni el permiso de seguimiento.</p>
-  <p><strong>Pro</strong> es una suscripción gestionada por la App Store de Apple, con <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> para comprobar tu compra: RevenueCat recibe el identificador anónimo de tu cuenta, no tu nombre. Pro quita el banner y los vídeos. Apple gestiona el cobro; nosotros solo recibimos si la suscripción está activa.</p>
+  <h2 id="anuncios">Anuncios y compras</h2>
+  <p>La app muestra anuncios de <strong>Google AdMob</strong> y de las redes que se conectan por su mediación: InMobi, Pangle (ByteDance), BIGO Ads, BidMachine, Chartboost, DT Exchange (Digital Turbine), Moloco, Meta Audience Network, Unity Ads, Liftoff Monetize (Vungle), PubMatic y, desde la versión 1.0.6, LY Ads (LINE Yahoo), i-mobile y maio. Son un banner, un anuncio a pantalla completa al abrir la app y un anuncio con recompensa antes de analizar una foto. Estas redes pueden recibir la dirección IP, datos del aparato, el identificador de publicidad si lo permites, cómo interactúas con el anuncio, datos de diagnóstico y, según la red y los permisos que hayas dado, la ubicación aproximada o precisa, y pueden usarlos para publicidad personalizada o medición según tu consentimiento. En el Espacio Económico Europeo, Reino Unido y Suiza, Google te pide tu consentimiento antes de mostrar anuncios; puedes cambiarlo en el mismo formulario. En iPhone y iPad, Apple te pregunta si permites el seguimiento (ATT): si no lo permites, los anuncios siguen apareciendo sin ese seguimiento.</p>
+  <p><strong>Pro</strong> es una suscripción gestionada por la App Store de Apple, con <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> para comprobar tu compra: RevenueCat recibe el identificador anónimo de tu cuenta, no tu nombre. Pro quita el banner y el anuncio al abrir la app; el anuncio con recompensa antes de identificar sigue saliendo también con Pro. Apple gestiona el cobro; nosotros solo recibimos si la suscripción está activa.</p>
 
   <h2>Estadísticas de uso</h2>
   <p>Usamos <strong>Firebase Analytics</strong> de forma anónima para saber qué funciones se usan y mejorar la app: por ejemplo, que se ha hecho una identificación (con el tipo de consumo que dijo y la confianza), que se ha publicado o borrado una captura, que se ha visto un anuncio o que se ha comprado Pro (con el importe). En el Espacio Económico Europeo, Reino Unido y Suiza solo se activa si lo aceptas en el formulario de Google; en el resto de países se activa por defecto y, si el formulario aparece, respeta tu respuesta. No enviamos tu nombre, tu ubicación, tus fotos ni el texto de tus capturas, y la app no usa el identificador de publicidad del iPhone para esto.</p>
