@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacidad de WildSpot: identificar plantas y bichos, solo con tus amigos</title>
-<meta name="description" content="Qué datos usa WildSpot: una cuenta solo con nombre, fotos privadas solo para tus amigos, dónde está cada hallazgo solo si tú quieres, IA, mapa de Apple, anuncios y estadísticas.">
+<meta name="description" content="Qué datos usa WildSpot: una cuenta solo con nombre, fotos privadas solo para tus amigos, dónde está cada hallazgo solo si tú quieres, IA, mapa con datos de terceros, anuncios y estadísticas.">
 <link rel="canonical" href="https://cdpoma.github.io/wildspot/privacidad.html">
 <link rel="alternate" hreflang="es" href="https://cdpoma.github.io/wildspot/privacidad.html">
 <link rel="alternate" hreflang="en" href="https://cdpoma.github.io/wildspot/privacy.html">
@@ -65,7 +65,7 @@
   <a class="idioma" href="privacy.html" hreflang="en" lang="en">English</a>
   <h1>WildSpot</h1>
   <p class="sub">Política de privacidad</p>
-  <nav class="enlaces"><a href="./">WildSpot</a> · <a href="soporte.html">Ayuda y soporte</a></nav>
+  <nav class="enlaces"><a href="./">WildSpot</a> · <a href="soporte.html">Ayuda y soporte</a> · <a href="terminos.html">Términos de uso</a></nav>
 
   <div class="card">
     <p><strong>Resumen:</strong> WildSpot identifica con IA, a partir de una foto, árboles frutales, árboles, arbustos, plantas, flores, cactus, lagartos, bichos y abejas, y los guarda como hallazgos con su sitio en un mapa. Es una <strong>red social privada</strong>: solo tus amigos, que añades con un código, ven lo que guardas; no hay muro público ni nada anónimo. En cada hallazgo decides quién lo ve (solo tú o tus amigos) y, aparte, <strong>si tus amigos ven dónde está</strong>; lo puedes cerrar después. La cuenta es solo un nombre visible: sin correo ni contraseña. Para identificar, la foto se envía a nuestro servidor y de ahí a Claude, de Anthropic; no se guarda si no guardas el hallazgo. La app muestra anuncios de Google AdMob y la suscripción Pro quita el banner y el anuncio de apertura. Las estadísticas de uso son anónimas. Borrar tu cuenta lo borra todo.</p>
@@ -100,7 +100,13 @@
   </ul>
 
   <h2>Ubicación y mapa</h2>
-  <p>WildSpot te pide permiso de ubicación mientras usas la app, no en segundo plano: para ponerte en el mapa, guiarte hasta un hallazgo con «Ir» y, si tú quieres, guardar dónde lo encontraste. <strong>Tu posición exacta solo llega a nuestro servidor como el sitio de un hallazgo que guardas con ubicación</strong> (o el punto que elijas a mano en el mapa). La brújula, el rumbo y la distancia se calculan en tu dispositivo. Para dibujar los hallazgos de tus amigos y los tuyos, la app envía a nuestro servidor el rectángulo del mapa que estás viendo y las categorías encendidas; el servidor devuelve solo lo que puedes ver, y no guardamos ese rectángulo. Si no das el permiso, puedes marcar el sitio a mano; también puedes guardar un hallazgo sin sitio, si lo confirmas. «Cómo llegar en coche» abre Apple Maps con el destino. El mapa y la foto de satélite son de Apple (MapKit).</p>
+  <p>WildSpot te pide permiso de ubicación mientras usas la app, no en segundo plano: para ponerte en el mapa, guiarte hasta un hallazgo con «Ir» y, si tú quieres, guardar dónde lo encontraste. <strong>Tu posición exacta solo llega a nuestro servidor como el sitio de un hallazgo que guardas con ubicación</strong> (o el punto que elijas a mano en el mapa). La brújula, el rumbo y la distancia se calculan en tu dispositivo. Para dibujar los hallazgos de tus amigos y los tuyos, la app envía a nuestro servidor el rectángulo del mapa que estás viendo y las categorías encendidas; el servidor devuelve solo lo que puedes ver, y no guardamos ese rectángulo. Si no das el permiso, puedes marcar el sitio a mano; también puedes guardar un hallazgo sin sitio, si lo confirmas. «Cómo llegar en coche» abre Apple Maps con el destino.</p>
+  <p>Desde la versión 1.0.3, el mapa es un mapa en 3D que dibuja la propia app (MapLibre) sobre fotos aéreas y de satélite de terceros; en las versiones anteriores era el de Apple (MapKit). Cada servidor de mapas recibe tu dirección IP y las teselas que se piden (la zona y el zoom que miras), como cualquier servidor web; no les damos tu cuenta, tu nombre ni tus hallazgos.</p>
+  <ul>
+    <li><strong>Foto aérea y de satélite:</strong> la ortofoto oficial donde la hay (IGN España (PNOA), DGT (Portugal), IGN (France), Beeldmateriaal (Nederland), Vlaanderen, Wallonie, swisstopo, Südtirol/Bolzano, basemap.at, ČÚZK, GUGiK, Maa-amet (Eesti), German Länder, USGS, GSI (Japan), IDE (Uruguay)); en el resto, Esri World Imagery (<em>Powered by Esri</em>; <a href="https://www.esri.com/en-us/privacy/overview" target="_blank" rel="noopener">privacidad de Esri</a>) y, si no está disponible, EOxCloudless 2016 de EOX (contiene datos Copernicus Sentinel modificados, CC BY 4.0). La clave de acceso a Esri la entrega nuestro servidor, que cuenta las peticiones por dirección IP durante un minuto.</li>
+    <li><strong>Nombres, carreteras, ríos y edificios:</strong> OpenFreeMap (tiles.openfreemap.org), con datos de © OpenStreetMap y el esquema © OpenMapTiles.</li>
+    <li><strong>Relieve:</strong> Mapterhorn (tiles.mapterhorn.com).</li>
+  </ul>
 
   <h2>Con quién se comparten los datos</h2>
   <p>Solo con los servicios que hacen funcionar la app; no vendemos tus datos ni los usamos para otra cosa:</p>
@@ -110,10 +116,14 @@
     <tbody>
       <tr><th scope="row">Supabase (UE, Fráncfort)</th><td>Tu cuenta, tus hallazgos, sus fotos y sitios, los amigos, los me gusta y los comentarios</td><td>Todo lo que guardas en la app, con las reglas de acceso de la base de datos (solo tú y tus amigos). Las fotos van a un almacenamiento privado</td></tr>
       <tr><th scope="row">Anthropic (Claude)</th><td>Decir qué es lo que sale en la foto</td><td>La foto reducida (sin metadatos) y el idioma de la app, enviadas por nuestro servidor. Nunca tu cuenta, tu nombre ni tu posición</td></tr>
-      <tr><th scope="row">Apple</th><td>Mapa y satélite (MapKit), compras (App Store) y comprobar si hay una versión nueva</td><td>Lo que Apple recibe de cualquier app que usa esos servicios; al comprobar la versión, el identificador de la app y tu dirección IP</td></tr>
+      <tr><th scope="row">Apple</th><td>Compras (App Store), «Cómo llegar en coche» (Apple Maps) y comprobar si hay una versión nueva</td><td>Lo que Apple recibe de cualquier app que usa esos servicios; al comprobar la versión, el identificador de la app y tu dirección IP</td></tr>
       <tr><th scope="row">Google AdMob (y el formulario de consentimiento UMP)</th><td>Anuncios en la versión gratis</td><td>Datos de tu aparato y de los anuncios según su política; si permites el seguimiento, también el identificador de publicidad</td></tr>
       <tr><th scope="row">Google Firebase Analytics</th><td>Estadísticas de uso anónimas</td><td>Eventos sin datos personales (sin identificador de publicidad, sin nombre, sin coordenadas, sin texto de tus notas ni el nombre de lo que encuentras)</td></tr>
       <tr><th scope="row">RevenueCat</th><td>Comprobar tu compra de Pro</td><td>El identificador anónimo de tu cuenta y tus compras; no tu nombre ni tu ubicación</td></tr>
+      <tr><th scope="row">Esri (ArcGIS, World Imagery)</th><td>Foto aérea donde no hay una oficial</td><td>Teselas pedidas (zona y zoom) y dirección IP; nunca cuenta ni nombre</td></tr>
+      <tr><th scope="row">IGN España, otros institutos cartográficos y EOX</th><td>Ortofotos oficiales y foto de satélite de respaldo</td><td>Teselas pedidas y dirección IP</td></tr>
+      <tr><th scope="row">OpenFreeMap (datos de OpenStreetMap) y Mapterhorn</th><td>Nombres, carreteras, edificios y relieve</td><td>Teselas pedidas y dirección IP</td></tr>
+      <tr><th scope="row">Redes de mediación de AdMob</th><td>InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange, Moloco, Meta Audience Network, Unity Ads, Liftoff, PubMatic, LY Ads (LINE), i-mobile, maio</td><td>Datos de tu aparato y de los anuncios según la política de cada una; si permites el seguimiento, también el identificador de publicidad</td></tr>
     </tbody>
   </table>
   </div>
@@ -132,7 +142,7 @@
   </ul>
 
   <h2>Anuncios y compras</h2>
-  <p>La versión gratis muestra anuncios de <strong>Google AdMob</strong>: un banner, un anuncio breve en vídeo con recompensa mientras se analiza la foto (bajo el botón de hacer foto pone «Incluye un anuncio breve»; nunca hay anuncios antes de hacerla; lo ve todo el mundo, también con Pro) y un anuncio al abrir la app una de cada cuatro veces (la primera nunca). En el Espacio Económico Europeo, el Reino Unido y Suiza, Google te pide tu consentimiento antes de mostrar anuncios; después, iOS te pregunta si permites el seguimiento (App Tracking Transparency). Puedes cambiar tu respuesta cuando quieras, y la opción «Privacidad de los anuncios» de Ajustes te deja volver a abrir el formulario donde Google lo exige. Si no permites el seguimiento, sigues viendo anuncios, pero no personalizados. Google puede recibir datos de tu aparato y de los anuncios según su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad</a>.</p>
+  <p>La versión gratis muestra anuncios de <strong>Google AdMob</strong> y de sus redes de mediación (InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange, Moloco, Meta Audience Network, Unity Ads, Liftoff, PubMatic, LY Ads (LINE), i-mobile, maio): un banner, un anuncio breve en vídeo con recompensa mientras se analiza la foto (bajo el botón de hacer foto pone «Incluye un anuncio breve»; nunca hay anuncios antes de hacerla; lo ve todo el mundo, también con Pro) y un anuncio al abrir la app una de cada cuatro veces (la primera nunca). En el Espacio Económico Europeo, el Reino Unido y Suiza, Google te pide tu consentimiento antes de mostrar anuncios; después, iOS te pregunta si permites el seguimiento (App Tracking Transparency). Puedes cambiar tu respuesta cuando quieras, y la opción «Privacidad de los anuncios» de Ajustes te deja volver a abrir el formulario donde Google lo exige. Si no permites el seguimiento, sigues viendo anuncios, pero no personalizados. Google puede recibir datos de tu aparato y de los anuncios según su <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">política de privacidad</a>.</p>
   <p><strong>Pro</strong> es una suscripción mensual o anual gestionada por la App Store de Apple, con <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> para comprobar tu compra: RevenueCat recibe el identificador anónimo de tu cuenta y tus compras, no tu nombre ni tu ubicación. Con Pro no se muestran el banner ni el anuncio de apertura; el anuncio breve de mientras se analiza la foto sigue saliendo.</p>
 
   <h2>Estadísticas de uso</h2>

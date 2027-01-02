@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>WildSpot privacy: plant and bug identifier, only with your friends</title>
-<meta name="description" content="What data WildSpot uses: an account with just a name, private photos only for your friends, where each find is only if you want, AI, Apple maps, ads and statistics.">
+<meta name="description" content="What data WildSpot uses: an account with just a name, private photos only for your friends, where each find is only if you want, AI, third-party map data, ads and statistics.">
 <link rel="canonical" href="https://cdpoma.github.io/wildspot/privacy.html">
 <link rel="alternate" hreflang="es" href="https://cdpoma.github.io/wildspot/privacidad.html">
 <link rel="alternate" hreflang="en" href="https://cdpoma.github.io/wildspot/privacy.html">
@@ -65,7 +65,7 @@
   <a class="idioma" href="privacidad.html" hreflang="es" lang="es">Español</a>
   <h1>WildSpot</h1>
   <p class="sub">Privacy policy</p>
-  <nav class="enlaces"><a href="en.html">WildSpot</a> · <a href="support.html">Help &amp; support</a></nav>
+  <nav class="enlaces"><a href="en.html">WildSpot</a> · <a href="support.html">Help &amp; support</a> · <a href="terms.html">Terms of use</a></nav>
 
   <div class="card">
     <p><strong>Summary:</strong> WildSpot identifies fruit trees, trees, shrubs, plants, flowers, cacti, lizards, bugs and bees from a photo with AI, and saves them as finds with their place on a map. It is a <strong>private social network</strong>: only your friends, whom you add with a code, see what you save; there is no public feed and nothing is anonymous. For each find you decide who sees it (only you or your friends) and, separately, <strong>whether your friends see where it is</strong>; you can close it later. The account is just a display name: no email or password. To identify, the photo is sent to our server and from there to Claude, by Anthropic; it is not kept unless you save the find. The app shows Google AdMob ads and the Pro subscription removes the banner and the app-open ad. Usage statistics are anonymous. Deleting your account deletes everything.</p>
@@ -100,7 +100,13 @@
   </ul>
 
   <h2>Location and map</h2>
-  <p>WildSpot asks for location permission while you use the app, not in the background: to put you on the map, guide you to a find with "Go" and, if you want, save where you found it. <strong>Your exact position reaches our server only as the place of a find you save with a location</strong> (or the point you choose by hand on the map). The compass, bearing and distance are calculated on your device. To draw your finds and your friends', the app sends our server the rectangle of the map you are looking at and the categories switched on; the server returns only what you are allowed to see, and we do not store that rectangle. If you do not give permission, you can mark the place by hand; you can also save a find without a place, if you confirm it. "Directions by car" opens Apple Maps with the destination. The map and satellite imagery are Apple's (MapKit).</p>
+  <p>WildSpot asks for location permission while you use the app, not in the background: to put you on the map, guide you to a find with "Go" and, if you want, save where you found it. <strong>Your exact position reaches our server only as the place of a find you save with a location</strong> (or the point you choose by hand on the map). The compass, bearing and distance are calculated on your device. To draw your finds and your friends', the app sends our server the rectangle of the map you are looking at and the categories switched on; the server returns only what you are allowed to see, and we do not store that rectangle. If you do not give permission, you can mark the place by hand; you can also save a find without a place, if you confirm it. "Directions by car" opens Apple Maps with the destination.</p>
+  <p>From version 1.0.3, the map is a 3D map drawn by the app itself (MapLibre) on third-party aerial and satellite imagery; earlier versions used Apple's map (MapKit). Each map server receives your IP address and the tiles requested (the area and zoom you are looking at), like any web server; we do not give them your account, your name or your finds.</p>
+  <ul>
+    <li><strong>Aerial and satellite imagery:</strong> the official orthophoto where there is one (IGN España (PNOA), DGT (Portugal), IGN (France), Beeldmateriaal (Nederland), Vlaanderen, Wallonie, swisstopo, Südtirol/Bolzano, basemap.at, ČÚZK, GUGiK, Maa-amet (Eesti), German Länder, USGS, GSI (Japan), IDE (Uruguay)); elsewhere, Esri World Imagery (<em>Powered by Esri</em>; <a href="https://www.esri.com/en-us/privacy/overview" target="_blank" rel="noopener">Esri privacy</a>) and, if it is not available, EOxCloudless 2016 by EOX (contains modified Copernicus Sentinel data, CC BY 4.0). The Esri access key is handed out by our server, which counts requests per IP address for one minute.</li>
+    <li><strong>Names, roads, rivers and buildings:</strong> OpenFreeMap (tiles.openfreemap.org), with data © OpenStreetMap and the © OpenMapTiles schema.</li>
+    <li><strong>Relief:</strong> Mapterhorn (tiles.mapterhorn.com).</li>
+  </ul>
 
   <h2>Who the data is shared with</h2>
   <p>Only with the services that make the app work; we do not sell your data or use it for anything else:</p>
@@ -110,10 +116,14 @@
     <tbody>
       <tr><th scope="row">Supabase (EU, Frankfurt)</th><td>Your account, your finds, their photos and places, friends, likes and comments</td><td>Everything you save in the app, protected by the database access rules (only you and your friends). Photos go to private storage</td></tr>
       <tr><th scope="row">Anthropic (Claude)</th><td>Telling what is in the photo</td><td>The reduced photo (without metadata) and the app language, sent by our server. Never your account, your name or your position</td></tr>
-      <tr><th scope="row">Apple</th><td>Maps and satellite imagery (MapKit), purchases (App Store) and checking for a new version</td><td>What Apple receives from any app using those services; when checking the version, the app identifier and your IP address</td></tr>
+      <tr><th scope="row">Apple</th><td>Purchases (App Store), driving directions (Apple Maps) and checking for a new version</td><td>What Apple receives from any app using those services; when checking the version, the app identifier and your IP address</td></tr>
       <tr><th scope="row">Google AdMob (and the UMP consent form)</th><td>Ads in the free version</td><td>Data from your device and the ads according to its policy; if you allow tracking, the advertising identifier too</td></tr>
       <tr><th scope="row">Google Firebase Analytics</th><td>Anonymous usage statistics</td><td>Events with no personal data (no advertising identifier, no name, no coordinates, no text of your notes and not the name of what you find)</td></tr>
       <tr><th scope="row">RevenueCat</th><td>Verifying your Pro purchase</td><td>The anonymous identifier of your account and your purchases; not your name or your location</td></tr>
+      <tr><th scope="row">Esri (ArcGIS, World Imagery)</th><td>Aerial imagery where there is no official one</td><td>Tiles requested (area and zoom) and IP address; never account or name</td></tr>
+      <tr><th scope="row">IGN España, other mapping agencies and EOX</th><td>Official orthophotos and fallback satellite imagery</td><td>Tiles requested and IP address</td></tr>
+      <tr><th scope="row">OpenFreeMap (OpenStreetMap data) and Mapterhorn</th><td>Names, roads, buildings and relief</td><td>Tiles requested and IP address</td></tr>
+      <tr><th scope="row">AdMob mediation networks</th><td>InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange, Moloco, Meta Audience Network, Unity Ads, Liftoff, PubMatic, LY Ads (LINE), i-mobile, maio</td><td>Data from your device and the ads under each network's policy; if you allow tracking, the advertising identifier too</td></tr>
     </tbody>
   </table>
   </div>
@@ -132,7 +142,7 @@
   </ul>
 
   <h2>Ads and purchases</h2>
-  <p>The free version shows <strong>Google AdMob</strong> ads: a banner, a short rewarded video ad while your photo is analysed (under the take-photo button it says "Includes a short ad"; there are never ads before the photo is taken; everyone sees it, Pro included) and an app-open ad on one of every four opens (never the first). In the European Economic Area, the United Kingdom and Switzerland, Google asks for your consent before showing ads; then iOS asks whether you allow tracking (App Tracking Transparency). You can change your answer whenever you like, and the "Ad privacy options" item in Settings lets you reopen the form where Google requires it. If you do not allow tracking, you still see ads, but not personalised ones. Google may receive data from your device and the ads according to its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
+  <p>The free version shows <strong>Google AdMob</strong> ads, also served by its mediation networks (InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange, Moloco, Meta Audience Network, Unity Ads, Liftoff, PubMatic, LY Ads (LINE), i-mobile, maio): a banner, a short rewarded video ad while your photo is analysed (under the take-photo button it says "Includes a short ad"; there are never ads before the photo is taken; everyone sees it, Pro included) and an app-open ad on one of every four opens (never the first). In the European Economic Area, the United Kingdom and Switzerland, Google asks for your consent before showing ads; then iOS asks whether you allow tracking (App Tracking Transparency). You can change your answer whenever you like, and the "Ad privacy options" item in Settings lets you reopen the form where Google requires it. If you do not allow tracking, you still see ads, but not personalised ones. Google may receive data from your device and the ads according to its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">privacy policy</a>.</p>
   <p><strong>Pro</strong> is a monthly or yearly subscription managed by Apple's App Store, with <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> to verify your purchase: RevenueCat receives the anonymous identifier of your account and your purchases, not your name or your location. With Pro the banner and the app-open ad are not shown; the short ad while your photo is analysed still plays.</p>
 
   <h2>Usage statistics</h2>
