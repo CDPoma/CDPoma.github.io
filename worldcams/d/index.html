@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>WorldCams</title>
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#020617;color:#e2e8f0;font:17px/1.5 -apple-system,system-ui,sans-serif;text-align:center}
+  main{padding:24px;max-width:360px}
+  a{display:block;margin-top:24px;padding:14px;border-radius:12px;background:#0ea5e9;color:#fff;font-weight:600;text-decoration:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>WorldCams</h1>
+  <p id="text"></p>
+  <a id="open" hidden></a>
+</main>
+<script>
+  // El identificador viaja tras «#» para que no llegue a ningún servidor web.
+  var T = {
+    es: ['Abre WorldCams en este iPhone para ver el anuncio. La cámara se abrirá en tu Mac.', 'Abrir WorldCams', 'Este código no es válido. Escanea el que enseña ahora tu Mac.'],
+    en: ['Open WorldCams on this iPhone to watch the ad. The camera will open on your Mac.', 'Open WorldCams', 'This code is not valid. Scan the one your Mac shows now.'],
+    pt: ['Abra o WorldCams neste iPhone para ver o anúncio. A câmera abrirá no seu Mac.', 'Abrir o WorldCams', 'Este código não é válido. Leia o que o Mac mostra agora.'],
+    de: ['Öffne WorldCams auf diesem iPhone, um die Werbung anzusehen. Die Kamera öffnet sich auf deinem Mac.', 'WorldCams öffnen', 'Dieser Code ist ungültig. Scanne den, den dein Mac jetzt zeigt.'],
+    fr: ['Ouvrez WorldCams sur cet iPhone pour voir la publicité. La caméra s’ouvrira sur votre Mac.', 'Ouvrir WorldCams', 'Ce code n’est pas valide. Scannez celui que votre Mac affiche maintenant.'],
+    it: ['Apri WorldCams su questo iPhone per guardare l’annuncio. La telecamera si aprirà sul Mac.', 'Apri WorldCams', 'Questo codice non è valido. Scansiona quello che il Mac mostra ora.'],
+    ja: ['このiPhoneでWorldCamsを開いて広告をご覧ください。カメラはMacで開きます。', 'WorldCamsを開く', 'このコードは無効です。Macに今表示されているコードを読み取ってください。'],
+    ko: ['이 iPhone에서 WorldCams를 열어 광고를 보세요. 카메라는 Mac에서 열립니다.', 'WorldCams 열기', '유효하지 않은 코드입니다. Mac에 지금 표시된 코드를 스캔하세요.']
+  };
+  var lang = (navigator.language || 'en').slice(0, 2);
+  var words = T[lang] || T.en;
+  var id = location.hash.slice(1);
+  var valid = /^[0-9a-f]{32}$/.test(id);
+  document.documentElement.lang = T[lang] ? lang : 'en';
+  document.getElementById('text').textContent = valid ? words[0] : words[2];
+  if (valid) {
+    var open = document.getElementById('open');
+    open.textContent = words[1];
+    open.href = 'worldcams://d#' + id;
+    open.hidden = false;
+  }
+</script>
+</body>
+</html>

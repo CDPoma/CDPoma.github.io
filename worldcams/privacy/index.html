@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WorldCams — Privacy Policy / Política de privacidad</title>
+<meta name="description" content="Privacy policy of WorldCams. Política de privacidad de WorldCams.">
+<link rel="canonical" href="https://cdpoma.github.io/worldcams/privacy/">
+<link rel="alternate" hreflang="en" href="https://cdpoma.github.io/worldcams/privacy/#en">
+<link rel="alternate" hreflang="es" href="https://cdpoma.github.io/worldcams/privacy/#es">
+<link rel="alternate" hreflang="x-default" href="https://cdpoma.github.io/worldcams/privacy/">
+<style>
+:root{--bg:#f6f8fc;--surface:#fff;--ink:#12182b;--ink-light:#5b6580;--accent:#0c74c9;--line:#e4e9f4;--card:#eef3fb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0f1c;--surface:#111827;--ink:#e7ecf7;--ink-light:#8b96b5;--accent:#4fb6fa;--line:#1d2842;--card:#16213a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+.wrap{max-width:680px;margin:0 auto;padding:3rem 1.5rem 5rem}
+h1{font-size:2.4rem;font-weight:800;line-height:1.15;margin:.2rem 0}
+.sub{color:var(--ink-light);margin:0 0 1.5rem}
+h2{font-size:1.3rem;margin:2.2rem 0 .6rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .4rem}
+a{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.4rem 1.2rem}
+.idioma{float:right;font-size:.95rem}
+nav.enlaces{margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem}
+li{margin:.3rem 0}
+section.lengua+section.lengua{border-top:2px solid var(--line);margin-top:3rem;padding-top:2rem}
+.foot{margin-top:2.5rem;border-top:1px solid var(--line);padding-top:1rem;color:var(--ink-light);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="lengua" id="en" lang="en">
+<a class="idioma" href="#es">Español</a>
+<h1>Privacy Policy</h1>
+<p class="sub">WorldCams for iPhone, iPad and Macs with Apple silicon</p>
+<div class="card">
+<p>WorldCams has no user accounts. It does not ask for your name or email and does not use your device location. It does share technical data with the services listed below: advertising (free version on iPhone and iPad), usage analytics, purchases, the camera sources and map services, and our own server for the Mac QR unlock and Windy cameras.</p>
+</div>
+<p>The controller is the developer of WorldCams. Contact: <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a></p>
+
+<h2>What stays on your device</h2>
+<ul>
+<li>Your favorites, the free camera counter, your Pro status and your ad consent choice.</li>
+<li>The cameras you add in "My cameras": address, username and password. They are stored in the app preferences on your device, not in the Keychain and without additional encryption by the app, so they can be included in your device backups. We never receive them.</li>
+<li>On a Mac, a random code that identifies that installation for the QR unlock.</li>
+</ul>
+
+<h2>Your own cameras, local network, camera and photos</h2>
+<ul>
+<li><b>Local network:</b> used to find compatible (ONVIF or RTSP) cameras on your Wi-Fi and to connect to the cameras you add. The app talks to them directly; their video and credentials do not go through our servers. If you add an address outside your network, the app connects to that address.</li>
+<li><b>Device camera:</b> only to read the QR code shown by WorldCams on your Mac. No images are saved or sent.</li>
+<li><b>Photos:</b> add-only permission, to save the snapshots you take of your cameras (a Pro feature). The app does not read your photo library.</li>
+<li><b>Location and calendar:</b> the app itself does not use them. The system may show these permissions because of the advertising libraries; the app never asks for your location, and the calendar would only be used if you tap an ad to save an event.</li>
+</ul>
+
+<h2>Public cameras, map and live layers</h2>
+<p>Your device requests photos and video <b>directly</b> from the public administrations and organisations that publish them (and from the hosting providers they use). Like any website, they receive your IP address and technical data of the request, and apply their own policies. The current sources are: Transport for London, Fintraffic, DriveBC, Caltrans, DGT, Gobierno Vasco–Trafiko, the cities of Toronto, Calgary, Austin, Arlington (Texas) and Surrey (BC), Delaware, Iowa, Illinois, Louisiana, Oregon and Washington State transport departments, Transport Department Hong Kong, Vegagerðin, Autostrada del Brennero, 511 Alaska, 511 Alberta, AZ511, Servei Català de Trànsit, FL511, 511 Georgia, Houston TranStar, Idaho 511, MLIT Japan, CITA Luxembourg, Métropole de Lyon, Nevada Roads, Statens vegvesen, Transport for NSW, NZTA, OHGO, Ontario 511, 511PA, PhenoCam, NOAA, NASA, SpaceX and USGS, plus Singapore (LTA, through api.data.gov.sg).</p>
+<ul>
+<li><b>Map:</b> tiles are downloaded from OpenFreeMap and EOX (satellite imagery). The map, search and layer services receive your IP address and the data of each request.</li>
+<li><b>Search:</b> done inside the app. Only if you ask to search worldwide, the text you typed and the language are sent to Photon (photon.komoot.io).</li>
+<li><b>Layers:</b> when you turn them on, data is requested from adsb.lol (flights; it receives the coordinates of the <b>map center</b>, not your location), Fintraffic Digitraffic (ships), USGS (earthquakes), NASA EONET (fires) and CelesTrak (satellites).</li>
+<li><b>Windy cameras:</b> when you zoom in on the map, the app sends the coordinates of the visible area (or the identifiers of your Windy favorites) to our server, hosted on Supabase, which forwards the query to Windy. Our function does not record who asked or which area, although the logs of the hosting infrastructure may include your IP address and the request, coordinates included. Images are then loaded directly from Windy, which receives your IP address.</li>
+<li><b>YouTube and external links</b> open outside the app and follow the policy of that service.</li>
+</ul>
+
+<h2>Mac unlock with a QR code</h2>
+<p>On a Mac you can open one more camera by scanning a QR code with your iPhone and watching an ad there. Our server (Supabase) handles: a request identifier, a cryptographic fingerprint (hash) of the Mac installation code, dates and state of the request, and the confirmation that Google AdMob sends when the ad has been watched (transaction and request identifiers, date and result). The code itself travels over HTTPS so the server can check it, but only its hash is stored. Our tables do not record IP addresses or device data, although the hosting infrastructure necessarily sees the IP address. Requests expire after 10 minutes; they are deleted about one day later, and ad confirmations after about seven days (the clean-up runs when there is new activity).</p>
+
+<h2>Advertising (free version on iPhone and iPad)</h2>
+<p>We show a banner and rewarded ads with <b>Google AdMob</b> and mediation partners: InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange, Moloco, Meta, Unity Ads, Liftoff (Vungle), PubMatic, LY Ads (LINE), i-mobile, maio and Vpon; AdMob may also use other demand partners. They may collect the IP address (which gives an approximate location), device and app data, identifiers and ad interactions. Where required (European Economic Area, United Kingdom, Switzerland and others) a Google consent message is shown first. Apple's tracking prompt (App Tracking Transparency) is shown where your consent allows it; without your permission the advertising identifier is not available. You can change your choice in "Ad privacy" inside the app (where available) and in iOS Settings, Privacy &amp; Security, Tracking. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. Pro removes ads. The Mac version does not load ads.</p>
+
+<h2>Usage analytics</h2>
+<p>We use <b>Google Analytics for Firebase</b> to count usage with its automatic events (first opening, sessions, screens, app version, device model, system, language, approximate country and an installation identifier). It is built without the advertising identifier and with advertising storage, ad user data and ad personalisation denied. In regions with consent rules, unless you consent it does not store the installation identifier and may only send limited measurements without identifiers; elsewhere analytics storage is on by default. It also applies to Pro users and on Mac.</p>
+
+<h2>Purchases</h2>
+<p>Subscriptions are charged by Apple; we never see your card. <b>RevenueCat</b> validates the purchase using an anonymous user identifier, purchase history and technical data.</p>
+
+<h2>Update check</h2>
+<p>On start, the app asks Apple's public App Store lookup service which is the latest version, to warn you if you must update. Apple receives your IP address.</p>
+
+<h2>Purposes, legal basis and transfers</h2>
+<p>We process data to provide the features you request and your subscription (performance of the contract), to keep the app and the unlock secure (legitimate interest), and for advertising and analytics (consent where the law requires it; otherwise legitimate interest). We do not sell your data for money. Some providers process data outside your country, including the United States, under their own safeguards.</p>
+
+<h2>Retention, deletion and your rights</h2>
+<p>Data on your device is deleted by deleting the app (copies in device backups follow your backup settings). Data held by Google, the ad partners and RevenueCat is kept according to their policies. You may ask for access, rectification, erasure, objection, restriction or portability by writing to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>; as there are no accounts, we may need information to locate your data. You may withdraw consent at any time and complain to your data protection authority (in Spain, <a href="https://www.aepd.es">AEPD</a>).</p>
+
+<h2>Children</h2>
+<p>WorldCams is not directed at children under 14, and we do not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>If the app changes what it does with data, we will update this page and its date.</p>
+<nav class="enlaces"><a href="../support.html">Support</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use (Apple standard EULA)</a></nav>
+<p class="foot">Effective date: 2 January 2027</p>
+</section>
+<section class="lengua" id="es" lang="es">
+<a class="idioma" href="#en">English</a>
+<h1>Política de privacidad</h1>
+<p class="sub">WorldCams para iPhone, iPad y Mac con Apple Silicon</p>
+<div class="card">
+<p>WorldCams no tiene cuentas de usuario. No te pide nombre ni correo y no usa la ubicación de tu aparato. Sí comparte datos técnicos con los servicios que se detallan aquí: publicidad (versión gratuita en iPhone y iPad), estadísticas de uso, compras, las fuentes de cámaras y mapas, y nuestro servidor para el desbloqueo por QR del Mac y las cámaras de Windy.</p>
+</div>
+<p>El responsable es el desarrollador de WorldCams. Contacto: <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a></p>
+
+<h2>Lo que se queda en tu aparato</h2>
+<ul>
+<li>Tus favoritos, el contador de cámaras gratis, tu estado Pro y tu elección sobre los anuncios.</li>
+<li>Las cámaras que añades en «Mis cámaras»: dirección, usuario y contraseña. Se guardan en las preferencias de la app en tu aparato, no en el Llavero y sin cifrado adicional de la app, así que pueden ir incluidas en las copias de seguridad del aparato. Nosotros no las recibimos.</li>
+<li>En un Mac, un código aleatorio que identifica esa instalación para el desbloqueo por QR.</li>
+</ul>
+
+<h2>Tus cámaras, red local, cámara del aparato y fotos</h2>
+<ul>
+<li><b>Red local:</b> para buscar cámaras compatibles (ONVIF o RTSP) en tu wifi y conectar con las que añadas. La app habla directamente con ellas; ni su vídeo ni sus claves pasan por nuestros servidores. Si añades una dirección de fuera de tu red, la app se conecta a esa dirección.</li>
+<li><b>Cámara del aparato:</b> solo para leer el código QR que enseña WorldCams en tu Mac. No se guardan ni se envían imágenes.</li>
+<li><b>Fotos:</b> permiso solo para añadir, para guardar las capturas que hagas de tus cámaras (función Pro). La app no lee tu fototeca.</li>
+<li><b>Ubicación y calendario:</b> la app no los usa. El sistema puede mostrar estos permisos por las librerías de publicidad; la app nunca pide tu ubicación, y el calendario solo se usaría si tocas un anuncio para guardar un evento.</li>
+</ul>
+
+<h2>Cámaras públicas, mapa y capas en directo</h2>
+<p>Tu aparato pide las fotos y los vídeos <b>directamente</b> a las administraciones y organismos que los publican (y a los proveedores donde los alojan). Como cualquier web, reciben tu dirección IP y los datos técnicos de la petición, y aplican sus propias políticas. Las fuentes actuales son: Transport for London, Fintraffic, DriveBC, Caltrans, DGT, Gobierno Vasco–Trafiko, las ciudades de Toronto, Calgary, Austin, Arlington (Texas) y Surrey (Columbia Británica), los departamentos de transporte de Delaware, Iowa, Illinois, Luisiana, Oregón y el estado de Washington, Transport Department de Hong Kong, Vegagerðin, Autostrada del Brennero, 511 Alaska, 511 Alberta, AZ511, Servei Català de Trànsit, FL511, 511 Georgia, Houston TranStar, Idaho 511, MLIT de Japón, CITA Luxemburgo, Métropole de Lyon, Nevada Roads, Statens vegvesen, Transport for NSW, NZTA, OHGO, Ontario 511, 511PA, PhenoCam, NOAA, NASA, SpaceX y USGS, además de Singapur (LTA, a través de api.data.gov.sg).</p>
+<ul>
+<li><b>Mapa:</b> las teselas se descargan de OpenFreeMap y EOX (imagen de satélite). Los servicios de mapa, buscador y capas reciben tu dirección IP y los datos de cada petición.</li>
+<li><b>Buscador:</b> funciona dentro de la app. Solo si pides buscar en todo el mundo se envían el texto escrito y el idioma a Photon (photon.komoot.io).</li>
+<li><b>Capas:</b> al activarlas se piden datos a adsb.lol (vuelos; recibe las coordenadas del <b>centro del mapa</b>, no tu ubicación), Fintraffic Digitraffic (barcos), USGS (terremotos), NASA EONET (incendios) y CelesTrak (satélites).</li>
+<li><b>Cámaras de Windy:</b> al acercar el mapa, la app envía las coordenadas de la zona visible (o los identificadores de tus favoritas de Windy) a nuestro servidor, alojado en Supabase, que traslada la consulta a Windy. Nuestra función no registra quién pregunta ni por qué zona, aunque los registros de la infraestructura de alojamiento pueden incluir tu IP y la petición, coordenadas incluidas. Las imágenes se cargan después directamente de Windy, que recibe tu IP.</li>
+<li><b>YouTube y los enlaces externos</b> se abren fuera de la app y se rigen por la política de ese servicio.</li>
+</ul>
+
+<h2>Desbloqueo en el Mac con un código QR</h2>
+<p>En un Mac puedes abrir una cámara más escaneando un QR con el iPhone y viendo allí un anuncio. Nuestro servidor (Supabase) trata: un identificador de la petición, una huella criptográfica (hash) del código de instalación del Mac, las fechas y el estado de la petición, y la confirmación que envía Google AdMob cuando el anuncio se ha visto (identificadores de la transacción y de la petición, fecha y resultado). El código viaja cifrado por HTTPS para que el servidor lo compruebe, pero solo se guarda su huella. Nuestras tablas no registran direcciones IP ni datos del aparato, aunque la infraestructura de alojamiento ve necesariamente la IP. Las peticiones caducan a los 10 minutos; se borran aproximadamente un día después, y las confirmaciones de anuncio a los siete días aproximadamente (la limpieza se ejecuta cuando entra actividad nueva).</p>
+
+<h2>Publicidad (versión gratuita en iPhone y iPad)</h2>
+<p>Mostramos un banner y anuncios bonificados con <b>Google AdMob</b> y redes de mediación: InMobi, Pangle, BIGO Ads, BidMachine, Chartboost, DT Exchange, Moloco, Meta, Unity Ads, Liftoff (Vungle), PubMatic, LY Ads (LINE), i-mobile, maio y Vpon; AdMob puede usar además otros socios de demanda. Pueden recoger la dirección IP (de la que se deduce una ubicación aproximada), datos del aparato y de la app, identificadores e interacciones con los anuncios. Donde la ley lo exige (Espacio Económico Europeo, Reino Unido, Suiza y otros) se muestra antes el mensaje de consentimiento de Google. El aviso de seguimiento de Apple (App Tracking Transparency) se muestra cuando tu consentimiento lo permite; sin tu permiso el identificador publicitario no está disponible. Puedes cambiar tu elección en «Privacidad de los anuncios» dentro de la app (cuando esté disponible) y en Ajustes de iOS, Privacidad y seguridad, Rastreo. Consulta <a href="https://policies.google.com/technologies/partner-sites?hl=es">cómo usa Google la información de las apps que usan sus servicios</a>. Pro quita los anuncios. La versión de Mac no carga anuncios.</p>
+
+<h2>Estadísticas de uso</h2>
+<p>Usamos <b>Google Analytics para Firebase</b> para medir el uso con sus eventos automáticos (primera apertura, sesiones, pantallas, versión de la app, modelo de aparato, sistema, idioma, país aproximado y un identificador de instalación). Va sin identificador publicitario y con el almacenamiento publicitario, los datos de usuario para anuncios y la personalización de anuncios denegados. En las regiones con normas de consentimiento, si no consientes no guarda el identificador de instalación y solo puede enviar mediciones limitadas sin identificadores; en el resto, el almacenamiento de estadísticas está activado por defecto. Se aplica también a usuarios Pro y en Mac.</p>
+
+<h2>Compras</h2>
+<p>Las suscripciones las cobra Apple; nunca vemos tu tarjeta. <b>RevenueCat</b> valida la compra con un identificador de usuario anónimo, el historial de compras y datos técnicos.</p>
+
+<h2>Comprobación de versión</h2>
+<p>Al arrancar, la app consulta al servicio público de la App Store de Apple cuál es la última versión, para avisarte si tienes que actualizar. Apple recibe tu dirección IP.</p>
+
+<h2>Finalidades, base legal y transferencias</h2>
+<p>Tratamos los datos para darte las funciones que pides y tu suscripción (ejecución del contrato), para proteger la app y el desbloqueo (interés legítimo), y para publicidad y estadísticas (consentimiento donde la ley lo exige; en el resto, interés legítimo). No vendemos tus datos por dinero. Algunos proveedores tratan datos fuera de tu país, incluido Estados Unidos, con sus propias garantías.</p>
+
+<h2>Conservación, borrado y tus derechos</h2>
+<p>Los datos de tu aparato se borran al eliminar la app (las copias de seguridad del aparato siguen tus ajustes de copia). Los datos que tienen Google, las redes de publicidad y RevenueCat se conservan según sus políticas. Puedes pedir acceso, rectificación, supresión, oposición, limitación o portabilidad escribiendo a <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>; como no hay cuentas, quizá necesitemos información para localizar tus datos. Puedes retirar tu consentimiento en cualquier momento y reclamar ante tu autoridad de protección de datos (en España, la <a href="https://www.aepd.es">AEPD</a>).</p>
+
+<h2>Menores</h2>
+<p>WorldCams no está dirigida a menores de 14 años y no recogemos sus datos a sabiendas.</p>
+
+<h2>Cambios</h2>
+<p>Si la app cambia lo que hace con los datos, actualizaremos esta página y su fecha.</p>
+<nav class="enlaces"><a href="../soporte.html">Soporte</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Condiciones de uso (EULA estándar de Apple)</a></nav>
+<p class="foot">Fecha de entrada en vigor: 2 de enero de 2027</p>
+</section>
+</div>
+</body>
+</html>
