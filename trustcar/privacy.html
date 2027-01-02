@@ -33,7 +33,7 @@ footer{color:var(--s);font-size:.9rem;border-top:1px solid var(--l);margin-top:2
 <p><strong>Summary.</strong></p>
 <ul>
 <li>TrustCar is free with ads and has an optional “No ads” subscription that removes them. Your car files (including number plate, VIN and notes) are stored on your iPhone or iPad.</li>
-<li>An anonymous account with no name or email on our server is used for the AI analysis and the subscription.</li>
+<li>An anonymous account with no name or email on our server is used for the AI analysis. The subscription is separate, with a random app identifier.</li>
 <li>The AI analysis is done by Claude, by Anthropic, only when you ask for it and accept it. Faces and number plates detected in photos are covered on your phone before they are sent.</li>
 <li>The app is free with ads from Google AdMob and its mediation networks and, if consent allows, uses Firebase usage statistics, without your name or email.</li>
 <li>You can delete your data from our server in the app. We do not sell your data.</li>
@@ -67,7 +67,7 @@ Privacy and support contact: <a href="mailto:contactohablemosde.net@gmail.com">c
 
 <h2>4. Anonymous account and server</h2>
 
-<p>For the AI analysis and the subscription, an anonymous account with a random ID and no name or email is created, possibly when you open the app, on our server (Supabase, eu-central-1 region, Frankfurt, European Union). The session is kept in the iPhone keychain: it survives reinstalling the app and moves to another iPhone with an encrypted backup or direct transfer, but it is not synced through iCloud.</p>
+<p>For the AI analysis, an anonymous account with a random ID and no name or email is created, possibly when you open the app, on our server (Supabase, eu-central-1 region, Frankfurt, European Union). The session is kept in the iPhone keychain: it survives reinstalling the app and moves to another iPhone with an encrypted backup or direct transfer, but it is not synced through iCloud.</p>
 <p>The server keeps the analyses (with the car details used to make them), confirmed watched ads and a technical record of analysis requests used to apply usage limits. The number plate, the VIN and your notes are not sent.</p>
 
 <h2>5. AI analysis</h2>
@@ -95,10 +95,10 @@ Privacy and support contact: <a href="mailto:contactohablemosde.net@gmail.com">c
 
 <h2>7. Usage statistics</h2>
 
-<p>The app uses Firebase Analytics, by Google, without the advertising identifier and, where consent is required, only if you give it. It counts which tools are used and rewarded ads watched, along with Firebase’s usual technical data (sessions, device type, approximate country and installation ID). It also counts subscription purchases. To measure them, the Firebase installation ID is joined to your anonymous account in RevenueCat. The number plate, VIN, car price, mileage and any text you type are never sent to it.</p>
+<p>The app uses Firebase Analytics, by Google, without the advertising identifier and, where consent is required, only if you give it. It counts which tools are used and rewarded ads watched, along with Firebase’s usual technical data (sessions, device type, approximate country and installation ID). It also counts subscription purchases. To measure them, the Firebase installation ID is joined to that random app identifier in RevenueCat. The number plate, VIN, car price, mileage and any text you type are never sent to it.</p>
 
 <h2>8. “No ads” subscription</h2>
-<p>It is optional and only removes the ads. Apple charges it: we never see your card details. RevenueCat keeps the purchase record with your anonymous account ID, the purchase history and technical device data, and our server asks it whether your subscription is active.</p>
+<p>It is optional and only removes the ads. Apple charges it: we never see your card details. RevenueCat keeps the purchase record with a random app identifier (not your account ID), the purchase history and technical device data. That identifier is also sent to our server when you request an analysis, so it can ask RevenueCat whether the subscription is active.</p>
 <p>It renews automatically unless you cancel at least 24 hours before the period or free trial ends, in Settings > your name > Subscriptions. Terms: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s Terms of Use (EULA)</a>.</p>
 
 <h2>9. Data summary</h2>
@@ -109,8 +109,8 @@ Privacy and support contact: <a href="mailto:contactohablemosde.net@gmail.com">c
 <tr><td>Car and ad details</td><td>App functionality</td><td>Yes</td></tr>
 <tr><td>User ID of the anonymous account</td><td>App functionality</td><td>Yes</td></tr>
 <tr><td>Device ID (random code against rewarded ad abuse)</td><td>App functionality</td><td>Yes</td></tr>
-<tr><td>Purchase history (subscription)</td><td>App functionality and analytics (RevenueCat)</td><td>Yes, to your anonymous account</td></tr>
-<tr><td>App interaction, purchases and installation ID</td><td>Analytics (Firebase)</td><td>Yes, to your anonymous account in RevenueCat</td></tr>
+<tr><td>Purchase history (subscription)</td><td>App functionality and analytics (RevenueCat)</td><td>Yes, to a random app identifier</td></tr>
+<tr><td>App interaction, purchases and installation ID</td><td>Analytics (Firebase)</td><td>Yes, to the random app identifier in RevenueCat</td></tr>
 <tr><td>Device ID, interaction, approximate location, diagnostics and advertising data</td><td>Third-party ads (Google AdMob and its mediation networks)</td><td>No</td></tr>
 <tr><td>Device ID</td><td>Tracking, only if you allow it in the iOS prompt</td><td>Only if you allow it</td></tr>
 </table></div>
@@ -144,7 +144,7 @@ Privacy and support contact: <a href="mailto:contactohablemosde.net@gmail.com">c
 <h2>12. Retention and deleting your data</h2>
 
 <p>Your account data is kept until you delete it. In the app: “Privacy” tab, “Delete my data”. Your anonymous account and its analyses are removed from our server. The record of watched ads and analysis requests is kept, no longer linked to your account, so they cannot be used twice or used to skip the limits. If that same user had data in another of our apps, only the TrustCar data is deleted.</p>
-<p>Deleting your data does not cancel the subscription (cancel it in Apple’s settings) nor delete what Apple, Google, RevenueCat or Anthropic keep under their terms. The car files on your iPhone are not deleted with it: delete them in the app or uninstall it. Deleting only the app does not delete the server account.</p>
+<p>Deleting your data does not cancel the subscription, which stays active on your iPhone (cancel it in Apple’s settings), nor delete what Apple, Google, RevenueCat or Anthropic keep under their terms. The car files on your iPhone are not deleted with it: delete them in the app or uninstall it. Deleting only the app does not delete the server account.</p>
 
 <h2>13. Your rights</h2>
 

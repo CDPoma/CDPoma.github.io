@@ -33,7 +33,7 @@ footer{color:var(--s);font-size:.9rem;border-top:1px solid var(--l);margin-top:2
 <p><strong>Resumen.</strong></p>
 <ul>
 <li>TrustCar es gratis con anuncios y tiene una suscripción opcional, «Sin anuncios», que los quita. Tus fichas de coches (matrícula, número de bastidor y notas incluidas) se guardan en tu iPhone o iPad.</li>
-<li>Para el análisis con IA y la suscripción se usa una cuenta anónima en nuestro servidor, sin nombre ni correo.</li>
+<li>Para el análisis con IA se usa una cuenta anónima en nuestro servidor, sin nombre ni correo. La suscripción va aparte, con un identificador al azar de la app.</li>
 <li>El análisis con IA lo hace Claude, de Anthropic, y solo cuando tú lo pides y lo aceptas. Las caras y matrículas que se detectan en las fotos se tapan en el teléfono antes de enviarlas.</li>
 <li>La app es gratis con anuncios de Google AdMob y sus redes de mediación y, si el consentimiento lo permite, usa estadísticas de uso de Firebase, sin tu nombre ni tu correo.</li>
 <li>Puedes borrar tus datos del servidor desde la propia app. No vendemos tus datos.</li>
@@ -67,7 +67,7 @@ Contacto de privacidad y soporte: <a href="mailto:contactohablemosde.net@gmail.c
 
 <h2>4. Cuenta anónima y servidor</h2>
 
-<p>Para el análisis con IA y la suscripción se crea en nuestro servidor (Supabase, región eu-central-1, Fráncfort, Unión Europea), posiblemente al abrir la app, una cuenta anónima con un identificador al azar, sin nombre ni correo. La sesión se guarda en el llavero del iPhone: sigue ahí si reinstalas la app y pasa a otro iPhone con la copia cifrada o el traspaso directo, pero no se sincroniza con iCloud.</p>
+<p>Para el análisis con IA se crea en nuestro servidor (Supabase, región eu-central-1, Fráncfort, Unión Europea), posiblemente al abrir la app, una cuenta anónima con un identificador al azar, sin nombre ni correo. La sesión se guarda en el llavero del iPhone: sigue ahí si reinstalas la app y pasa a otro iPhone con la copia cifrada o el traspaso directo, pero no se sincroniza con iCloud.</p>
 <p>En el servidor quedan los análisis (con los datos del coche usados para hacerlos), los anuncios vistos confirmados y un registro técnico de las peticiones de análisis para aplicar los límites de uso. La matrícula, el número de bastidor y tus notas no se envían.</p>
 
 <h2>5. Análisis con inteligencia artificial</h2>
@@ -95,10 +95,10 @@ Contacto de privacidad y soporte: <a href="mailto:contactohablemosde.net@gmail.c
 
 <h2>7. Estadísticas de uso</h2>
 
-<p>La app usa Firebase Analytics, de Google, sin el identificador de publicidad y, donde hace falta consentimiento, solo si lo das. Cuenta qué herramientas se usan y los anuncios con premio vistos, junto con los datos técnicos habituales de Firebase (sesiones, tipo de aparato, país aproximado e identificador de la instalación). Cuenta también las compras de la suscripción. Para medirlas, el identificador de la instalación de Firebase se une en RevenueCat a tu cuenta anónima. Nunca se le envían la matrícula, el bastidor, el precio del coche, los kilómetros ni el texto que escribas.</p>
+<p>La app usa Firebase Analytics, de Google, sin el identificador de publicidad y, donde hace falta consentimiento, solo si lo das. Cuenta qué herramientas se usan y los anuncios con premio vistos, junto con los datos técnicos habituales de Firebase (sesiones, tipo de aparato, país aproximado e identificador de la instalación). Cuenta también las compras de la suscripción. Para medirlas, el identificador de la instalación de Firebase se une en RevenueCat a ese identificador al azar de la app. Nunca se le envían la matrícula, el bastidor, el precio del coche, los kilómetros ni el texto que escribas.</p>
 
 <h2>8. Suscripción «Sin anuncios»</h2>
-<p>Es opcional y solo quita los anuncios. La cobra Apple: no vemos los datos de tu tarjeta. RevenueCat lleva el registro de la compra con el identificador de tu cuenta anónima, el historial de compras y datos técnicos del aparato, y nuestro servidor le pregunta si tu suscripción está activa.</p>
+<p>Es opcional y solo quita los anuncios. La cobra Apple: no vemos los datos de tu tarjeta. RevenueCat lleva el registro de la compra con un identificador al azar de la app (distinto del de tu cuenta), el historial de compras y datos técnicos del aparato. Ese identificador se manda también a nuestro servidor cuando pides un análisis, para preguntar a RevenueCat si la suscripción está activa.</p>
 <p>Se renueva sola salvo que la canceles al menos 24 horas antes de que acabe el periodo o la prueba gratis, en Ajustes > tu nombre > Suscripciones. Condiciones: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Términos de uso (EULA) de Apple</a>.</p>
 
 <h2>9. Resumen de los datos</h2>
@@ -109,8 +109,8 @@ Contacto de privacidad y soporte: <a href="mailto:contactohablemosde.net@gmail.c
 <tr><td>Datos del coche y del anuncio</td><td>Funcionamiento de la app</td><td>Sí</td></tr>
 <tr><td>Identificador de usuario de la cuenta anónima</td><td>Funcionamiento de la app</td><td>Sí</td></tr>
 <tr><td>Identificador de aparato (código aleatorio contra el abuso de anuncios con premio)</td><td>Funcionamiento de la app</td><td>Sí</td></tr>
-<tr><td>Historial de compras (suscripción)</td><td>Funcionamiento de la app y analítica (RevenueCat)</td><td>Sí, a tu cuenta anónima</td></tr>
-<tr><td>Interacción con la app, compras e identificador de la instalación</td><td>Analítica (Firebase)</td><td>Sí, a tu cuenta anónima en RevenueCat</td></tr>
+<tr><td>Historial de compras (suscripción)</td><td>Funcionamiento de la app y analítica (RevenueCat)</td><td>Sí, a un identificador al azar de la app</td></tr>
+<tr><td>Interacción con la app, compras e identificador de la instalación</td><td>Analítica (Firebase)</td><td>Sí, al identificador al azar de la app en RevenueCat</td></tr>
 <tr><td>Identificador de aparato, interacción, ubicación aproximada, diagnóstico y datos de publicidad</td><td>Anuncios de terceros (Google AdMob y sus redes de mediación)</td><td>No</td></tr>
 <tr><td>Identificador de aparato</td><td>Seguimiento, solo si lo permites en el aviso de iOS</td><td>Solo si lo permites</td></tr>
 </table></div>
@@ -144,7 +144,7 @@ Contacto de privacidad y soporte: <a href="mailto:contactohablemosde.net@gmail.c
 <h2>12. Conservación y borrado de tus datos</h2>
 
 <p>Los datos de tu cuenta se guardan hasta que los borres. En la app: pestaña «Privacidad», «Borrar mis datos». Se eliminan de nuestro servidor tu cuenta anónima y sus análisis. Se conserva, ya sin tu cuenta, el registro de los anuncios vistos y de las peticiones de análisis para que no se usen dos veces ni se salten los límites. Si ese mismo usuario tuviera datos en otra de nuestras apps, se borran solo los de TrustCar.</p>
-<p>Borrar tus datos no cancela la suscripción (se cancela en los ajustes de Apple) ni borra lo que Apple, Google, RevenueCat o Anthropic guardan según sus condiciones. Las fichas del iPhone no se borran con ello: bórralas en la app o desinstálala. Borrar solo la app no borra la cuenta del servidor.</p>
+<p>Borrar tus datos no cancela la suscripción, que sigue activa en tu iPhone (se cancela en los ajustes de Apple), ni borra lo que Apple, Google, RevenueCat o Anthropic guardan según sus condiciones. Las fichas del iPhone no se borran con ello: bórralas en la app o desinstálala. Borrar solo la app no borra la cuenta del servidor.</p>
 
 <h2>13. Tus derechos</h2>
 
