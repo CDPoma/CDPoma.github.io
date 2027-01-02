@@ -10,9 +10,10 @@ MyThree es una app para iPhone y iPad con la que creas tu árbol genealógico, g
 - ¿Necesito una prueba de ADN? No. MyThree trabaja con lo que sabes de tu familia, tus fotos y archivos públicos.
 - ¿Se suben mis fotos a internet? No. Se procesan en tu iPhone o iPad.
 - ¿Puedo traer un árbol que ya tengo? Sí, con un archivo GEDCOM o GEDZIP, y también puedes exportar el tuyo.
-- ¿Es gratis? El árbol, la búsqueda, restaurar y colorear son gratis con anuncios. Animar retratos y quitar anuncios es MyThree Pro.
+- ¿Es gratis? El árbol, la búsqueda, Pistas con una persona, restaurar y colorear son gratis con anuncios. MyThree Pro añade Pistas en todo el árbol y la animación de retratos, y quita los anuncios.
 - ¿Hace falta crear una cuenta? No.
 - ¿Dónde busca antepasados? En archivos y registros públicos de varios países, como WikiTree, Wikidata y Europeana. De España consulta los registros de Cataluña y Euskadi sobre la Guerra Civil y la represión. También registros de víctimas del terrorismo de Estado en Argentina, fallecidos en Francia desde 1970, actas de nacimiento de Suecia, caídos finlandeses de 1939 a 1945 y registros de Canadá y Australia. Ofrece además accesos directos a FamilySearch, Find a Grave, PARES y otros archivos, que se abren en el navegador. Los registros de Euskadi y Argentina van dentro de la app.
+- ¿Qué son las Pistas? Registros de archivos públicos que encajan con personas de tu árbol fallecidas o nacidas hace más de 100 años. Nada se añade solo: tú aceptas o descartas cada uno. No siempre hay registros y la búsqueda va despacio para no saturar los archivos. Gratis con una persona; con MyThree Pro, en todo el árbol.
 - Qué no hace: No hace pruebas de ADN. No garantiza encontrar a una persona: depende de lo que tengan publicado los archivos. No sube tus fotos a un servidor.
 
 ## MyThree: family tree and old photos on iPhone and iPad
@@ -25,9 +26,10 @@ MyThree is an iPhone and iPad app to build your family tree, keep each person’
 - Do I need a DNA test? No. MyThree works with what you know about your family, your photos and public archives.
 - Are my photos uploaded? No. They are processed on your iPhone or iPad.
 - Can I bring a tree I already have? Yes, with a GEDCOM or GEDZIP file, and you can export yours too.
-- Is it free? Tree, search, restore and colorize are free with ads. Animating portraits and removing ads is MyThree Pro.
+- Is it free? Tree, search, Hints for one person, restore and colorize are free with ads. MyThree Pro adds Hints across the whole tree and portrait animation, and removes ads.
 - Do I need an account? No.
 - Where does it search for ancestors? In public archives and records from several countries, such as WikiTree, Wikidata and Europeana. For Spain it queries records from Catalonia and the Basque Country on the Civil War and repression. It also covers victims of state terrorism in Argentina, deaths in France since 1970, Swedish birth records, Finnish war dead of 1939–1945 and records from Canada and Australia. It offers shortcuts to FamilySearch, Find a Grave, PARES and other archives, which open in your browser. The Basque Country and Argentina records are inside the app.
+- What are Hints? Records from public archives that fit people in your tree who have died or were born more than 100 years ago. Nothing is added on its own: you accept or dismiss each one. There are not records for everyone, and the search goes slowly to be kind to the archives. Free for one person; with MyThree Pro, across the whole tree.
 - What it does not do: It does not do DNA tests. It cannot guarantee finding a person: that depends on what archives have published. It does not upload your photos to a server.
 
 ## Páginas / Pages
