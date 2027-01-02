@@ -44,7 +44,7 @@
       "name": "TrustCar: check a used car before you buy it",
       "description": "Free iPhone and iPad app for buying a used car: a car file with checklist, car ad search, side-by-side comparison and an optional AI analysis of the car.",
       "inLanguage": "en",
-      "dateModified": "2027-01-01",
+      "dateModified": "2027-01-02",
       "about": {
         "@id": "https://cdpoma.github.io/trustcar/#app"
       },
@@ -86,7 +86,7 @@
         "ko",
         "zh-Hans"
       ],
-      "dateModified": "2027-01-01",
+      "dateModified": "2027-01-02",
       "description": "TrustCar is a free iPhone and iPad app that helps you check a used car before buying it. You create a car file, note price, mileage and doubts and tick what you have checked. It includes mileage per year, model recalls, Spanish tax authority value, comparable ads and price, negotiation arguments and a PDF of the file. Ad search queries public car websites in Spain directly from your phone; for other countries it opens a prepared search on websites of that country, without reading their ads. The AI analysis is short, optional and does not replace a mechanic.",
       "keywords": "used car check, car buying checklist, compare used cars, used car inspection list",
       "audience": {
@@ -114,6 +114,42 @@
           "eligibleRegion": {
             "@type": "Country",
             "name": "ES"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "No ads monthly",
+          "price": "2.99",
+          "priceCurrency": "EUR",
+          "description": "Monthly subscription that removes ads",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "2.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1M",
+            "unitCode": "MON"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "No ads yearly",
+          "price": "24.99",
+          "priceCurrency": "EUR",
+          "description": "Yearly subscription that removes ads",
+          "eligibleRegion": {
+            "@type": "Country",
+            "name": "ES"
+          },
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "24.99",
+            "priceCurrency": "EUR",
+            "billingDuration": "P1Y",
+            "unitCode": "ANN"
           }
         }
       ],
@@ -161,7 +197,7 @@
           "name": "Does TrustCar cost anything?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It is a free download, has no in-app purchases and its features are free with ads."
+            "text": "It is a free download and every feature is free with ads. There is an optional No ads subscription that only removes them: €2.99 a month or €24.99 a year in the euro area, with a 7-day free trial for new subscribers."
           }
         },
         {
@@ -240,7 +276,7 @@
   <a class="idioma" href="./" hreflang="es" lang="es">Español</a>
   <div class="marca"><img src="icon.png" alt="TrustCar" width="64" height="64"></div>
   <h1>TrustCar: check the car before you buy it</h1>
-  <p class="sub">One file per car: what to check, what others ask, how they compare and what an AI thinks.<br><small>Updated <time datetime="2027-01-01">January 1, 2027</time></small></p>
+  <p class="sub">One file per car: what to check, what others ask, how they compare and what an AI thinks.<br><small>Updated <time datetime="2027-01-02">January 2, 2027</time></small></p>
   <div class="tiendas">
     
   </div>
@@ -252,7 +288,7 @@
   <div class="card"><dl class="resumen">
     <dt>What it solves</dt><dd>Buying a used car on the strength of the ad: TrustCar organises what to check before paying.</dd>
     <dt>Who it is for</dt><dd>For anyone buying a used car who wants to compare candidates.</dd>
-    <dt>What sets it apart</dt><dd>It is free with ads and brings together your checks, car ad search, comparison between files and an AI analysis that does not pose as a mechanical inspection.</dd>
+    <dt>What sets it apart</dt><dd>It is free with ads (which a subscription removes) and brings together your checks, car ad search, comparison between files and an AI analysis that does not pose as a mechanical inspection.</dd>
   </dl></div>
 
   <h2 id="what">What is TrustCar</h2>
@@ -273,21 +309,26 @@
     <li><strong>AI analysis:</strong> a short guidance analysis by Claude (Anthropic), with up to 4 photos whose faces and number plates are covered before sending.</li>
   </ul>
 
-  <h2 id="pricing">Free with ads</h2>
+  <h2 id="pricing">Free with ads, or the No ads subscription</h2>
   <div class="tabla">
   <table>
-    <thead><tr><th scope="col"></th><th scope="col">Included</th></tr></thead>
+    <thead><tr><th scope="col"></th><th scope="col">Free</th><th scope="col">No ads</th></tr></thead>
     <tbody>
-      <tr><th scope="row">Car file, notes and checklist</th><td>Yes</td></tr>
-      <tr><th scope="row">Compare files</th><td>Yes</td></tr>
-      <tr><th scope="row">Ad search</th><td>Yes, free with ads</td></tr>
-      <tr><th scope="row">Mileage per year, model recalls, tax authority value</th><td>Yes</td></tr>
-      <tr><th scope="row">Comparable ads and price, negotiation arguments, PDF</th><td>Yes</td></tr>
-      <tr><th scope="row">Short AI analysis</th><td>Yes, free with ads, up to 4 photos</td></tr>
+      <tr><th scope="row">Car file, notes and checklist</th><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Compare files</th><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Ad search</th><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Mileage per year, model recalls, tax authority value</th><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Comparable ads and price, negotiation arguments, PDF</th><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Short AI analysis</th><td>Yes</td><td>Yes</td></tr>
+      <tr><th scope="row">Rewarded ads</th><td>Before each search and AI analysis</td><td>None</td></tr>
+      <tr><th scope="row">Price</th><td>€0</td><td>€2.99/month or €24.99/year</td></tr>
     </tbody>
   </table>
   </div>
-  <p>TrustCar is a free download with no in-app purchases.</p>
+  <p>The No ads subscription (“Sin anuncios”) only removes the ads: it adds no features and does not change usage limits.</p>
+  <p>7-day free trial for new subscribers. It is charged to your Apple account and renews automatically unless you cancel at least 24 hours before the period or trial ends, in Settings &gt; your name &gt; Subscriptions.</p>
+  <p>Euro-area prices; elsewhere the app shows the price.</p>
+  <p>Terms of use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</p>
 
   <h2 id="platforms">Platforms and requirements</h2>
   <ul>
@@ -298,7 +339,7 @@
   <p>Car files stay on your device. For the AI analysis an anonymous account with no name or email is created on the server, and you can delete your data in the app. This page uses no cookies or tracking. Full details in the <a href="privacy.html">privacy policy</a>.</p>
 
   <h2 id="support">Support</h2>
-  <p>Questions about search, the AI analysis, ads and your data. User guide and technical questions on the <a href="support.html">support page</a>. Write to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>.</p>
+  <p>Questions about search, the AI analysis, ads, the No ads subscription (how to cancel it) and your data. User guide and technical questions on the <a href="support.html">support page</a>. Write to <a href="mailto:contactohablemosde.net@gmail.com">contactohablemosde.net@gmail.com</a>.</p>
 
   <h2 id="no">What TrustCar does not do</h2>
   <ul>
@@ -311,7 +352,7 @@
   <h2 id="faq">Frequently asked questions</h2>
   <details><summary>Does TrustCar’s AI inspect the car?</summary><p>No. It gives an opinion on what you noted and what shows in the photos; it is not a mechanical inspection.</p></details>
   <details><summary>Does TrustCar check registers about the car?</summary><p>No. The car file holds what you note and public data about the model, such as recalls or the Spanish tax authority value. None of that certifies the condition of that car.</p></details>
-  <details><summary>Does TrustCar cost anything?</summary><p>No. It is a free download, has no in-app purchases and its features are free with ads.</p></details>
+  <details><summary>Does TrustCar cost anything?</summary><p>It is a free download and every feature is free with ads. There is an optional No ads subscription that only removes them: €2.99 a month or €24.99 a year in the euro area, with a 7-day free trial for new subscribers.</p></details>
   <details><summary>Do I need an account?</summary><p>Not to create car files. If you ask for an AI analysis, an anonymous account with no name or email is created.</p></details>
   <details><summary>What happens to my photos in the AI analysis?</summary><p>Detected faces and number plates are covered on the phone before sending. Our server does not store the photos; Anthropic may keep them for up to 30 days.</p></details>
   <details><summary>How do I delete my data?</summary><p>In the Privacy tab, with “Delete my data”. It removes your anonymous account and its analyses from our server; the car files on your iPhone stay.</p></details>
